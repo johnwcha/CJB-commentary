@@ -421,3 +421,16 @@
 | v16 註 | `каГ` | kai | 西里爾字母誤植 |
 | v18 註 | `Дотел` | Amen（阿們） | OCR 亂碼 |
 | 全文 | `掃羅` | 保羅（Sha'ul） | 統一依術語表 |
+
+## 帖撒羅尼迦前書 第 1–5 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 2:2 註 | `sulTered` | suffered | OCR 誤植 |
+| 2:14 註 | `loudaion`、`antiseraitic` | Ioudaiōn、antisemitic | OCR 誤植 |
+| 2:15 註 | `ГогаА-teachers`、`lC 1:8` | Torah-teachers、林前 1:8 | OCR 與西里爾字母誤植 |
+| 3:10 註 | `Ma 'ariv`、`Shacharii` | Ma'ariv、Shacharit | OCR 誤植 |
+| 4:5 註 | `skews`、`Bui` | skeuos、But | OCR 誤植 |
+| 4:16 註 | `anhangelos` | archangelos | OCR 誤植 |
+| 4:17 註 | `rale`、`lakes` | rule、takes | OCR 誤植 |
+| 5:3 註 | `lC 1:8` | 林前 1:8 | 西里爾字母誤植 |
