@@ -106,3 +106,31 @@
 | v18 註 | `Lake Kinnerel`、`Ihe River`、`21: i`、`Pelros` | Lake Kinneret、the River、21:1、Petros | OCR 誤植 |
 | v21 註 | `lacobou`、`lacobus` | Iacobou、Iacobus | OCR 誤植 |
 | v24 註 | `noled` | noted | OCR 誤植 |
+
+## 033 馬太福音 第 5 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v1 註 | `tulmid`、`ю Hebrew`、`Adanair` | talmid、to Hebrew、Adonai | OCR 與西里爾字母誤植 |
+| v3 註 | `beams'`、`32N` | beati、3:2N | OCR 誤植 |
+| v5 註 | `Reconstructionisra`、`Reuorationism`、`lhat` | Reconstructionism、Restorationism、that | OCR 誤植 |
+| v5 註 | `Slate of Israel`、`e ge`、`Mt 2:20-21&N}` | State of Israel、hē gē、& | OCR 誤植 |
+| v5 註 | `Tanakli`、`MJ ll:9`、`2C`、`Ga6:16` | Tanakh、來 11:9、林後、加 6:16 | OCR 誤植 |
+| v5 註 | `ihen` | then | OCR 誤植 |
+| v17 註 | `лодки`、`Tamil`、`Oral Toruh` | nomos、Torah、Oral Torah | 西里爾字母與 OCR 誤植 |
+| v17 註 | `plerdxai`、`Yesfaua's`、`teaches thai`、`plerusai` | plērōsai、Yeshua's、teaches that、plērōsai | OCR 誤植 |
+| v17 註 | `die Torah`、`slates`、`Ihe Mount`、`latmidim`、`Gods people` | the Torah、states、the Mount、talmidim、God's people | OCR 誤植 |
+| v17 註 | `Younghughcs` | Younghughes | OCR 誤植 |
+| v18 註 | `ralher`、`a(eithus`、`mean! what`、`serios` | rather、alēthōs、mean what、serious | OCR 誤植 |
+| v18 註 | `и sigh`、`working aut`、`1 have` | a sigh、working out、I have | 西里爾字母與 OCR 誤植 |
+| v19 註 | `iradiliniially`、`I'omh (the I ViikitL-in.ii)`、`lo obey`、`.INT` | traditionally、Torah（the Pentateuch）、to obey、JNT | OCR 亂碼 |
+| v19 註 | `milzvah`、`asrrei-liiulibrot`、`dibroi`、`mitzvoi` | mitzvah、aseret hadibrot、dibrot、mitzvot | OCR 誤植 |
+| v21 註 | `ll is`、`Mortal` | It is、Adonai | OCR 誤植 |
+| v22 註 | `jusl`、`sh'oV`、`ades`、`Ihe above` | just、sh'ol、hadēs、the above | OCR 誤植 |
+| v32 註 | `1С 7:39&N` | 林前 7:39 及註 | 西里爾字母誤植 |
+| v37 註 | `2I:23&N` | 21:23 及註 | OCR 誤植 |
+| v38 註 | `Ms fellow`、`Ihe expenses`、`ski I Is`、`Fal Is`、`Ihe insult` | his fellow、the expenses、skills、falls、the insult | OCR 誤植 |
+| v41 註 | `advice specific` | advice is a specific | 漏字 |
+| v28 註 | `1С 2:15`、`Ro I:24-28&N` | 林前 2:15、羅 1:24–28 及註 | 西里爾字母與 OCR 誤植 |
+| v31 註 | `sefer-k 'rimt` | sefer-k'ritut | OCR 誤植 |
+| v47 註 | `agoy` | a goy | OCR 誤植 |
