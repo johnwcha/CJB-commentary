@@ -434,3 +434,15 @@
 | 4:16 註 | `anhangelos` | archangelos | OCR 誤植 |
 | 4:17 註 | `rale`、`lakes` | rule、takes | OCR 誤植 |
 | 5:3 註 | `lC 1:8` | 林前 1:8 | 西里爾字母誤植 |
+
+## 帖撒羅尼迦後書 第 1–3 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:10 註 | `leaching` | teaching | OCR 誤植 |
+| 2:12 註 | `ё apostasia` | hē apostasia | OCR 誤植 |
+| 2:12 註 | `о anthropos tes anomias`、`Torahl` | ho anthrōpos tēs anomias、Torah | OCR 誤植 |
+| 2:4 註 | `IC 6:19`、`1С 3:16` | 林前 6:19、林前 3:16 | OCR 與西里爾字母誤植 |
+| 2:12 註 | `unscripturaJ` | unscriptural | OCR 誤植 |
+| 2:15 註 | `feel`、`il will` | feet、it will | OCR 誤植 |
+| 2:12 註 | `被称为`、`为` | 被稱為、為 | 簡繁誤植 |
