@@ -1,0 +1,3230 @@
+{
+  "generated": "2026-11-27T10:37:13",
+  "raw_root": "outputs_stern/raw",
+  "clean_root": "outputs_stern/clean",
+  "review_applied": false,
+  "files": [
+    "Stern-JNT-articles_combined-2026-11-27.txt",
+    "stern_session_pages/000_INDEX.md",
+    "stern_session_pages/001_Jewish_New_Testament_and_comments.md",
+    "stern_session_pages/002_Jewish_New_Testament_and_comments.md",
+    "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+    "stern_session_pages/004_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/005_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/006_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/007_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/008_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/009_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/010_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/011_Galatians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/012_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/013_Philippians_Jewish_New_Testament_and_comments_of_D.md",
+    "stern_session_pages/014_Colossians_Jewish_New_Testament_and_comments_of_Da.md",
+    "stern_session_pages/015_1_Thessalonians_Jewish_New_Testament_and_comments_.md",
+    "stern_session_pages/016_2_Thessalonians_Jewish_Bible_New_Testament_and_com.md",
+    "stern_session_pages/017_1_Timothy_Jewish_New_Testament_and_comment_David_H.md",
+    "stern_session_pages/018_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/019_Titus_Jewish_New_Testament_and_comment_David_H_Ste.md",
+    "stern_session_pages/020_Phelemon_Jewish_New_Testament_and_comment_David_H_.md",
+    "stern_session_pages/021_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/022_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md",
+    "stern_session_pages/023_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md",
+    "stern_session_pages/024_2_Kefa_Jewish_New_Testament_and_comment_David_H_St.md",
+    "stern_session_pages/025_1_Yochanan_Jewish_New_Testament_and_comment_David_.md",
+    "stern_session_pages/026_2_Yochanan_Jewish_New_Testament_and_comment_David_.md",
+    "stern_session_pages/027_3_Yochanan_Jewish_New_Testament_and_comment_David_.md",
+    "stern_session_pages/028_Yhudah_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/029_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/030_Mattityahu_Jewish_New_Testament_chapter_2.md",
+    "stern_session_pages/031_Mattityahu_Jewish_New_Testament_chapter_3.md",
+    "stern_session_pages/032_Mattityahu_Jewish_New_Testament_chapter_4.md",
+    "stern_session_pages/033_Mattityahu_Jewish_New_Testament_chapter_5.md",
+    "stern_session_pages/034_Mattityahu_Jewish_New_Testament_chapter_6.md",
+    "stern_session_pages/035_Mattityahu_Jewish_New_Testament_chapter_7.md",
+    "stern_session_pages/036_Mattityahu_Jewish_New_Testament_chapter_8.md",
+    "stern_session_pages/037_Mattityahu_Jewish_New_Testament_chapter_9.md",
+    "stern_session_pages/038_Mattityahu_Jewish_New_Testament_chapter_10.md",
+    "stern_session_pages/039_Mattityahu_Jewish_New_Testament_chapter_11.md",
+    "stern_session_pages/040_Mattityahu_Jewish_New_Testament_chapter_12.md",
+    "stern_session_pages/041_Mattityahu_Jewish_New_Testament_chapter_13.md",
+    "stern_session_pages/042_Mattityahu_Jewish_New_Testament_chapter_14.md",
+    "stern_session_pages/043_Mattityahu_Jewish_New_Testament_chapter_15.md",
+    "stern_session_pages/044_Mattityahu_Jewish_New_Testament_chapter_16.md",
+    "stern_session_pages/045_Mattityahu_Jewish_New_Testament_chapter_17.md",
+    "stern_session_pages/046_Mattityahu_Jewish_New_Testament_chapter_18.md",
+    "stern_session_pages/047_Mattityahu_Jewish_New_Testament_chapter_19.md",
+    "stern_session_pages/048_Mattityahu_Jewish_New_Testament_chapter_20.md",
+    "stern_session_pages/049_Mattityahu_Jewish_New_Testament_chapter_21.md",
+    "stern_session_pages/050_Mattityahu_Jewish_New_Testament_chapter_22.md",
+    "stern_session_pages/051_Mattityahu_Jewish_New_Testament_chapter_23.md",
+    "stern_session_pages/052_Mattityahu_Jewish_New_Testament_chapter_24.md",
+    "stern_session_pages/053_Mattityahu_Jewish_New_Testament_chapter_25.md",
+    "stern_session_pages/054_Mattityahu_Jewish_New_Testament_chapter_26.md",
+    "stern_session_pages/055_Mattityahu_Jewish_New_Testament_chapter_27.md",
+    "stern_session_pages/056_Mattityahu_Jewish_New_Testament_chapter_28.md",
+    "stern_session_pages/057_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/058_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/059_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/060_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/061_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/062_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/063_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/064_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/065_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/066_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/067_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/068_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/069_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/070_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/071_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/072_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/073_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/074_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/075_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/076_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/077_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/078_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/079_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/080_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/081_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/082_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/083_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/084_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/085_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/086_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/087_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/088_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/089_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/090_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/091_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/092_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/093_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/094_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md",
+    "stern_session_pages/095_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/096_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/097_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/098_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/099_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/100_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/101_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/102_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/103_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/104_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/105_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/106_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/107_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/108_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/109_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/110_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/111_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/112_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/113_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/114_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+    "stern_session_pages/115_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/116_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/117_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/118_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/119_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/120_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/121_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/122_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/123_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/124_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/125_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/126_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/127_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/128_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/129_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/130_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/131_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/132_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/133_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/134_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/135_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/136_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/137_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/138_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/139_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/140_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/141_Acts_Jewish_New_Testament_and_comments_of_David_H_.md",
+    "stern_session_pages/142_Римлянам_Еврейский_Новый_Завет_перевод_и_комментар.md",
+    "stern_session_pages/143_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/144_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/145_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/146_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/147_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/148_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/149_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/150_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/151_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/152_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/153_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/154_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/155_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/156_Romans_Jewish_New_Testament_and_comments_of_David_.md",
+    "stern_session_pages/157_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/158_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/159_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/160_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/161_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/162_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/163_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/164_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/165_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/166_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/167_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/168_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/169_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/170_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/171_1_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/172_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/173_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/174_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/175_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/176_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/177_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/178_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/179_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/180_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/181_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/182_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/183_2_Corinthians_Jewish_New_Testament_and_comments_of.md",
+    "stern_session_pages/184_Galatians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/185_Galatians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/186_Galatians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/187_Galatians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/188_Галатам_Еврейский_Новый_Завет_перевод_и_комментари.md",
+    "stern_session_pages/189_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/190_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/191_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/192_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/193_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/194_Philippians_Jewish_New_Testament_and_comments_of_D.md",
+    "stern_session_pages/195_Philippians_Jewish_New_Testament_and_comments_of_D.md",
+    "stern_session_pages/196_Philippians_Jewish_New_Testament_and_comments_of_D.md",
+    "stern_session_pages/197_Colossians_Jewish_New_Testament_and_comments_of_Da.md",
+    "stern_session_pages/198_Colossians_Jewish_New_Testament_and_comments_of_Da.md",
+    "stern_session_pages/199_Colossians_Jewish_New_Testament_and_comments_of_Da.md",
+    "stern_session_pages/200_1_Thessalonians_Jewish_New_Testament_and_comments_.md",
+    "stern_session_pages/201_1_Thessalonians_Jewish_New_Testament_and_comments_.md",
+    "stern_session_pages/202_1_Thessalonians_Jewish_New_Testament_and_comments_.md",
+    "stern_session_pages/203_1_Thessalonians_Jewish_New_Testament_and_comments_.md",
+    "stern_session_pages/204_2_Thessalonians_Jewish_Bible_New_Testament_and_com.md",
+    "stern_session_pages/205_2_Thessalonians_Jewish_Bible_New_Testament_and_com.md",
+    "stern_session_pages/206_1_Timothy_Jewish_New_Testament_and_comment_David_H.md",
+    "stern_session_pages/207_1_Timothy_Jewish_New_Testament_and_comment_David_H.md",
+    "stern_session_pages/208_1_Timothy_Jewish_New_Testament_and_comment_David_H.md",
+    "stern_session_pages/209_1_Timothy_Jewish_New_Testament_and_comment_David_H.md",
+    "stern_session_pages/210_1_Timothy_Jewish_New_Testament_and_comment_David_H.md",
+    "stern_session_pages/211_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/212_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/213_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md",
+    "stern_session_pages/214_Titus_Jewish_New_Testament_and_comment_David_H_Ste.md",
+    "stern_session_pages/215_Titus_Jewish_New_Testament_and_comment_David_H_Ste.md",
+    "stern_session_pages/216_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/217_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/218_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/219_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/220_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/221_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/222_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/223_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/224_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/225_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/226_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/227_Messianic_jews_Jewish_New_Testament_and_comments_o.md",
+    "stern_session_pages/228_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md",
+    "stern_session_pages/229_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md",
+    "stern_session_pages/230_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md",
+    "stern_session_pages/231_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md",
+    "stern_session_pages/232_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md",
+    "stern_session_pages/233_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md",
+    "stern_session_pages/234_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md",
+    "stern_session_pages/235_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md",
+    "stern_session_pages/236_2_Kefa_Jewish_New_Testament_and_comment_David_H_St.md",
+    "stern_session_pages/237_2_Kefa_Jewish_New_Testament_and_comment_David_H_St.md",
+    "stern_session_pages/238_1_Yochanan_Jewish_New_Testament_and_comment_David_.md",
+    "stern_session_pages/239_1_Yochanan_Jewish_New_Testament_and_comment_David_.md",
+    "stern_session_pages/240_1_Yochanan_Jewish_New_Testament_and_comment_David_.md",
+    "stern_session_pages/241_1_Yochanan_Jewish_New_Testament_and_comment_David_.md",
+    "stern_session_pages/242_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/243_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/244_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/245_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/246_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/247_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/248_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/249_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/250_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/251_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/252_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/253_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/254_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/255_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/256_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/257_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/258_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/259_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/260_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/261_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md",
+    "stern_session_pages/262_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md"
+  ],
+  "safe_rule_counts": {
+    "yosef_ben_shmuel": 2,
+    "pin_nancy": 2,
+    "holy_spirits": 2,
+    "ihe": 54,
+    "matniyahu": 2,
+    "liaving": 2,
+    "instanse": 2,
+    "carlier": 2,
+    "centies": 2,
+    "detertminedly": 2,
+    "paragraf": 2,
+    "vud_heh": 2,
+    "iimnanu": 2,
+    "lesous": 8,
+    "ml_mt": 88,
+    "arc_are": 18,
+    "yesluu": 2,
+    "tin_sanhedrin": 2,
+    "yeshua1_s": 2,
+    "is_mat_the": 2,
+    "colon_I_digit": 28,
+    "yeshua1_quote": 2,
+    "certain_mat": 2,
+    "dash_mat_is": 2,
+    "paren_mat_miryam": 2,
+    "mis_tradition": 2,
+    "jesus_man": 2,
+    "bom_yeshua": 2,
+    "suspension_hyphen": 14,
+    "yeshua_star_s": 4,
+    "yeshua_quote_star": 2,
+    "jesus_star": 2,
+    "christ_star": 2,
+    "umalkhuto_star": 2,
+    "yosef_s": 4,
+    "miry_am": 2,
+    "ayin_star": 2,
+    "vav_pct": 2,
+    "ben_quote": 2,
+    "verse_l": 16,
+    "digit_in": 38,
+    "decimal_ref": 2,
+    "day_however": 2,
+    "experiments_but": 2,
+    "implies_because": 2,
+    "em_dash_space": 2,
+    "paren_ref_space": 18,
+    "v21_period": 2
+  },
+  "safe_per_file": {
+    "Stern-JNT-articles_combined-2026-11-27.txt": {
+      "yosef_ben_shmuel": [
+        {
+          "before": "Yosefhen-Shmu 'el",
+          "after": "Yosef ben-Shmu'el"
+        }
+      ],
+      "pin_nancy": [
+        {
+          "before": "pin-nancy",
+          "after": "pregnancy"
+        }
+      ],
+      "holy_spirits": [
+        {
+          "before": "Holy Spirits",
+          "after": "Holy Spirit's"
+        }
+      ],
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "matniyahu": [
+        {
+          "before": "Matniyahu",
+          "after": "Mattityahu"
+        }
+      ],
+      "liaving": [
+        {
+          "before": "Liaving in to run",
+          "after": "leaving it to run"
+        }
+      ],
+      "instanse": [
+        {
+          "before": "instanse",
+          "after": "instance"
+        }
+      ],
+      "carlier": [
+        {
+          "before": "carlier",
+          "after": "earlier"
+        }
+      ],
+      "centies": [
+        {
+          "before": "centies",
+          "after": "centuries"
+        }
+      ],
+      "detertminedly": [
+        {
+          "before": "detertminedly",
+          "after": "determinedly"
+        }
+      ],
+      "paragraf": [
+        {
+          "before": "paragraf",
+          "after": "paragraph"
+        }
+      ],
+      "vud_heh": [
+        {
+          "before": "vud-heh-vav-hehy",
+          "after": "yud-heh-vav-heh"
+        }
+      ],
+      "iimnanu": [
+        {
+          "before": "iimnanu El",
+          "after": "immanu El"
+        }
+      ],
+      "lesous": [
+        {
+          "before": "lesous",
+          "after": "Iesous"
+        },
+        {
+          "before": "lesous",
+          "after": "Iesous"
+        },
+        {
+          "before": "lesous",
+          "after": "Iesous"
+        },
+        {
+          "before": "lesous",
+          "after": "Iesous"
+        }
+      ],
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "arc_are": [
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        }
+      ],
+      "yesluu": [
+        {
+          "before": "Yesluu",
+          "after": "Yeshua"
+        }
+      ],
+      "tin_sanhedrin": [
+        {
+          "before": "Tin- sanhedrin",
+          "after": "The Sanhedrin"
+        }
+      ],
+      "yeshua1_s": [
+        {
+          "before": "Yeshua1 s",
+          "after": "Yeshua's"
+        }
+      ],
+      "is_mat_the": [
+        {
+          "before": "is mat the",
+          "after": "is that the"
+        }
+      ],
+      "colon_I_digit": [
+        {
+          "before": "4:I8",
+          "after": "4:18"
+        },
+        {
+          "before": "2:I5",
+          "after": "2:15"
+        },
+        {
+          "before": "2:I4",
+          "after": "2:14"
+        },
+        {
+          "before": "1:I8",
+          "after": "1:18"
+        },
+        {
+          "before": "6:I8",
+          "after": "6:18"
+        },
+        {
+          "before": "6:I3",
+          "after": "6:13"
+        },
+        {
+          "before": "8:I9",
+          "after": "8:19"
+        },
+        {
+          "before": "6:I2",
+          "after": "6:12"
+        },
+        {
+          "before": "1:I7",
+          "after": "1:17"
+        },
+        {
+          "before": "1:I8",
+          "after": "1:18"
+        },
+        {
+          "before": "2:I5",
+          "after": "2:15"
+        },
+        {
+          "before": "3:I6",
+          "after": "3:16"
+        },
+        {
+          "before": "3:I6",
+          "after": "3:16"
+        },
+        {
+          "before": "2:I8",
+          "after": "2:18"
+        }
+      ],
+      "yeshua1_quote": [
+        {
+          "before": "\"Yeshua1\" By using",
+          "after": "\"Yeshua'.\" By using"
+        }
+      ],
+      "certain_mat": [
+        {
+          "before": "certain mat",
+          "after": "certain that"
+        }
+      ],
+      "dash_mat_is": [
+        {
+          "before": "— mat is",
+          "after": "— that is"
+        }
+      ],
+      "paren_mat_miryam": [
+        {
+          "before": ") mat Miryam",
+          "after": ") that Miryam"
+        }
+      ],
+      "mis_tradition": [
+        {
+          "before": "mis tradition",
+          "after": "this tradition"
+        }
+      ],
+      "jesus_man": [
+        {
+          "before": "Jesus man for",
+          "after": "Jesus than for"
+        }
+      ],
+      "bom_yeshua": [
+        {
+          "before": "bom Yeshua",
+          "after": "both Yeshua"
+        }
+      ],
+      "suspension_hyphen": [
+        {
+          "before": "fifth- or",
+          "after": "fifth-or"
+        },
+        {
+          "before": "men- and",
+          "after": "men-and"
+        },
+        {
+          "before": "th- and",
+          "after": "th-and"
+        },
+        {
+          "before": "open- and",
+          "after": "open-and"
+        },
+        {
+          "before": "nineteenth- and",
+          "after": "nineteenth-and"
+        },
+        {
+          "before": "first- and",
+          "after": "first-and"
+        },
+        {
+          "before": "Post- and",
+          "after": "Post-and"
+        }
+      ],
+      "yeshua_star_s": [
+        {
+          "before": "Yeshua*s",
+          "after": "Yeshua's"
+        },
+        {
+          "before": "Yeshua*s",
+          "after": "Yeshua's"
+        }
+      ],
+      "yeshua_quote_star": [
+        {
+          "before": "\"Yeshua\"*",
+          "after": "\"Yeshua's\""
+        }
+      ],
+      "jesus_star": [
+        {
+          "before": "Jesus*",
+          "after": "Jesus'"
+        }
+      ],
+      "christ_star": [
+        {
+          "before": "\"Christ,'*",
+          "after": "\"Christ,'\""
+        }
+      ],
+      "umalkhuto_star": [
+        {
+          "before": "umalkhuto!*",
+          "after": "umalkhuto!\""
+        }
+      ],
+      "yosef_s": [
+        {
+          "before": "Yosef s",
+          "after": "Yosef's"
+        },
+        {
+          "before": "Yosef s",
+          "after": "Yosef's"
+        }
+      ],
+      "miry_am": [
+        {
+          "before": "Miry am",
+          "after": "Miryam"
+        }
+      ],
+      "ayin_star": [
+        {
+          "before": "*ayin",
+          "after": "'ayin"
+        }
+      ],
+      "vav_pct": [
+        {
+          "before": "vav%",
+          "after": "vav"
+        }
+      ],
+      "ben_quote": [
+        {
+          "before": "\"ben'",
+          "after": "\"ben\""
+        }
+      ],
+      "verse_l": [
+        {
+          "before": ": l",
+          "after": ":1"
+        },
+        {
+          "before": ": l",
+          "after": ":1"
+        },
+        {
+          "before": ": l",
+          "after": ":1"
+        },
+        {
+          "before": ": l",
+          "after": ":1"
+        },
+        {
+          "before": ":l",
+          "after": ":1"
+        },
+        {
+          "before": ": l",
+          "after": ":1"
+        },
+        {
+          "before": ": l",
+          "after": ":1"
+        },
+        {
+          "before": ": l",
+          "after": ":1"
+        }
+      ],
+      "digit_in": [
+        {
+          "before": "4IN",
+          "after": "41N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "4IN",
+          "after": "41N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "1IN",
+          "after": "11N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ],
+      "decimal_ref": [
+        {
+          "before": "2.15N",
+          "after": "2:15N"
+        }
+      ],
+      "day_however": [
+        {
+          "before": "day. however,",
+          "after": "day, however,"
+        }
+      ],
+      "experiments_but": [
+        {
+          "before": "experiments But",
+          "after": "experiments. But"
+        }
+      ],
+      "implies_because": [
+        {
+          "before": "implies it. because",
+          "after": "implies it. Because"
+        }
+      ],
+      "em_dash_space": [
+        {
+          "before": "16b— 17",
+          "after": "16b–17"
+        }
+      ],
+      "paren_ref_space": [
+        {
+          "before": "1:13( 11)",
+          "after": "1:13(11)"
+        },
+        {
+          "before": "4:20( 19)",
+          "after": "4:20(19)"
+        },
+        {
+          "before": "9:16( 15)",
+          "after": "9:16(15)"
+        },
+        {
+          "before": "0:13( 14)",
+          "after": "0:13(14)"
+        },
+        {
+          "before": "2:16( 15)",
+          "after": "2:16(15)"
+        },
+        {
+          "before": "8:12( 11)",
+          "after": "8:12(11)"
+        },
+        {
+          "before": "4:15( 14)",
+          "after": "4:15(14)"
+        },
+        {
+          "before": "9:13( 12)",
+          "after": "9:13(12)"
+        },
+        {
+          "before": "1:19( 17)",
+          "after": "1:19(17)"
+        }
+      ],
+      "v21_period": [
+        {
+          "before": "see v. 21  ",
+          "after": "see v. 21."
+        }
+      ]
+    },
+    "stern_session_pages/000_INDEX.md": {},
+    "stern_session_pages/001_Jewish_New_Testament_and_comments.md": {},
+    "stern_session_pages/002_Jewish_New_Testament_and_comments.md": {},
+    "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md": {
+      "yosef_ben_shmuel": [
+        {
+          "before": "Yosefhen-Shmu 'el",
+          "after": "Yosef ben-Shmu'el"
+        }
+      ],
+      "pin_nancy": [
+        {
+          "before": "pin-nancy",
+          "after": "pregnancy"
+        }
+      ],
+      "holy_spirits": [
+        {
+          "before": "Holy Spirits",
+          "after": "Holy Spirit's"
+        }
+      ],
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "matniyahu": [
+        {
+          "before": "Matniyahu",
+          "after": "Mattityahu"
+        }
+      ],
+      "liaving": [
+        {
+          "before": "Liaving in to run",
+          "after": "leaving it to run"
+        }
+      ],
+      "instanse": [
+        {
+          "before": "instanse",
+          "after": "instance"
+        }
+      ],
+      "carlier": [
+        {
+          "before": "carlier",
+          "after": "earlier"
+        }
+      ],
+      "centies": [
+        {
+          "before": "centies",
+          "after": "centuries"
+        }
+      ],
+      "detertminedly": [
+        {
+          "before": "detertminedly",
+          "after": "determinedly"
+        }
+      ],
+      "paragraf": [
+        {
+          "before": "paragraf",
+          "after": "paragraph"
+        }
+      ],
+      "vud_heh": [
+        {
+          "before": "vud-heh-vav-hehy",
+          "after": "yud-heh-vav-heh"
+        }
+      ],
+      "iimnanu": [
+        {
+          "before": "iimnanu El",
+          "after": "immanu El"
+        }
+      ],
+      "lesous": [
+        {
+          "before": "lesous",
+          "after": "Iesous"
+        }
+      ],
+      "arc_are": [
+        {
+          "before": "arc",
+          "after": "are"
+        }
+      ],
+      "yeshua1_quote": [
+        {
+          "before": "\"Yeshua1\" By using",
+          "after": "\"Yeshua'.\" By using"
+        }
+      ],
+      "certain_mat": [
+        {
+          "before": "certain mat",
+          "after": "certain that"
+        }
+      ],
+      "dash_mat_is": [
+        {
+          "before": "— mat is",
+          "after": "— that is"
+        }
+      ],
+      "paren_mat_miryam": [
+        {
+          "before": ") mat Miryam",
+          "after": ") that Miryam"
+        }
+      ],
+      "mis_tradition": [
+        {
+          "before": "mis tradition",
+          "after": "this tradition"
+        }
+      ],
+      "jesus_man": [
+        {
+          "before": "Jesus man for",
+          "after": "Jesus than for"
+        }
+      ],
+      "bom_yeshua": [
+        {
+          "before": "bom Yeshua",
+          "after": "both Yeshua"
+        }
+      ],
+      "yeshua_star_s": [
+        {
+          "before": "Yeshua*s",
+          "after": "Yeshua's"
+        }
+      ],
+      "yeshua_quote_star": [
+        {
+          "before": "\"Yeshua\"*",
+          "after": "\"Yeshua's\""
+        }
+      ],
+      "jesus_star": [
+        {
+          "before": "Jesus*",
+          "after": "Jesus'"
+        }
+      ],
+      "christ_star": [
+        {
+          "before": "\"Christ,'*",
+          "after": "\"Christ,'\""
+        }
+      ],
+      "umalkhuto_star": [
+        {
+          "before": "umalkhuto!*",
+          "after": "umalkhuto!\""
+        }
+      ],
+      "yosef_s": [
+        {
+          "before": "Yosef s",
+          "after": "Yosef's"
+        },
+        {
+          "before": "Yosef s",
+          "after": "Yosef's"
+        }
+      ],
+      "miry_am": [
+        {
+          "before": "Miry am",
+          "after": "Miryam"
+        }
+      ],
+      "ayin_star": [
+        {
+          "before": "*ayin",
+          "after": "'ayin"
+        }
+      ],
+      "vav_pct": [
+        {
+          "before": "vav%",
+          "after": "vav"
+        }
+      ],
+      "ben_quote": [
+        {
+          "before": "\"ben'",
+          "after": "\"ben\""
+        }
+      ],
+      "verse_l": [
+        {
+          "before": ": l",
+          "after": ":1"
+        }
+      ],
+      "digit_in": [
+        {
+          "before": "4IN",
+          "after": "41N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ],
+      "decimal_ref": [
+        {
+          "before": "2.15N",
+          "after": "2:15N"
+        }
+      ],
+      "day_however": [
+        {
+          "before": "day. however,",
+          "after": "day, however,"
+        }
+      ],
+      "experiments_but": [
+        {
+          "before": "experiments But",
+          "after": "experiments. But"
+        }
+      ],
+      "implies_because": [
+        {
+          "before": "implies it. because",
+          "after": "implies it. Because"
+        }
+      ],
+      "em_dash_space": [
+        {
+          "before": "16b— 17",
+          "after": "16b–17"
+        }
+      ],
+      "paren_ref_space": [
+        {
+          "before": "1:13( 11)",
+          "after": "1:13(11)"
+        }
+      ],
+      "v21_period": [
+        {
+          "before": "see v. 21  ",
+          "after": "see v. 21."
+        }
+      ]
+    },
+    "stern_session_pages/004_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/005_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/006_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/007_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/008_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/009_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/010_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "paren_ref_space": [
+        {
+          "before": "4:20( 19)",
+          "after": "4:20(19)"
+        }
+      ]
+    },
+    "stern_session_pages/011_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {
+      "yeshua1_s": [
+        {
+          "before": "Yeshua1 s",
+          "after": "Yeshua's"
+        }
+      ]
+    },
+    "stern_session_pages/012_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "paren_ref_space": [
+        {
+          "before": "9:16( 15)",
+          "after": "9:16(15)"
+        }
+      ]
+    },
+    "stern_session_pages/013_Philippians_Jewish_New_Testament_and_comments_of_D.md": {},
+    "stern_session_pages/014_Colossians_Jewish_New_Testament_and_comments_of_Da.md": {},
+    "stern_session_pages/015_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {},
+    "stern_session_pages/016_2_Thessalonians_Jewish_Bible_New_Testament_and_com.md": {},
+    "stern_session_pages/017_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/018_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/019_Titus_Jewish_New_Testament_and_comment_David_H_Ste.md": {},
+    "stern_session_pages/020_Phelemon_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/021_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/022_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/023_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/024_2_Kefa_Jewish_New_Testament_and_comment_David_H_St.md": {
+      "verse_l": [
+        {
+          "before": ": l",
+          "after": ":1"
+        }
+      ]
+    },
+    "stern_session_pages/025_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        },
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/026_2_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/027_3_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/028_Yhudah_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/029_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/030_Mattityahu_Jewish_New_Testament_chapter_2.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/031_Mattityahu_Jewish_New_Testament_chapter_3.md": {},
+    "stern_session_pages/032_Mattityahu_Jewish_New_Testament_chapter_4.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/033_Mattityahu_Jewish_New_Testament_chapter_5.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "arc_are": [
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        },
+        {
+          "before": "arc",
+          "after": "are"
+        }
+      ],
+      "paren_ref_space": [
+        {
+          "before": "0:13( 14)",
+          "after": "0:13(14)"
+        }
+      ]
+    },
+    "stern_session_pages/034_Mattityahu_Jewish_New_Testament_chapter_6.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/035_Mattityahu_Jewish_New_Testament_chapter_7.md": {},
+    "stern_session_pages/036_Mattityahu_Jewish_New_Testament_chapter_8.md": {},
+    "stern_session_pages/037_Mattityahu_Jewish_New_Testament_chapter_9.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "is_mat_the": [
+        {
+          "before": "is mat the",
+          "after": "is that the"
+        }
+      ]
+    },
+    "stern_session_pages/038_Mattityahu_Jewish_New_Testament_chapter_10.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "colon_I_digit": [
+        {
+          "before": "4:I8",
+          "after": "4:18"
+        }
+      ],
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/039_Mattityahu_Jewish_New_Testament_chapter_11.md": {},
+    "stern_session_pages/040_Mattityahu_Jewish_New_Testament_chapter_12.md": {},
+    "stern_session_pages/041_Mattityahu_Jewish_New_Testament_chapter_13.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/042_Mattityahu_Jewish_New_Testament_chapter_14.md": {},
+    "stern_session_pages/043_Mattityahu_Jewish_New_Testament_chapter_15.md": {},
+    "stern_session_pages/044_Mattityahu_Jewish_New_Testament_chapter_16.md": {},
+    "stern_session_pages/045_Mattityahu_Jewish_New_Testament_chapter_17.md": {},
+    "stern_session_pages/046_Mattityahu_Jewish_New_Testament_chapter_18.md": {},
+    "stern_session_pages/047_Mattityahu_Jewish_New_Testament_chapter_19.md": {},
+    "stern_session_pages/048_Mattityahu_Jewish_New_Testament_chapter_20.md": {},
+    "stern_session_pages/049_Mattityahu_Jewish_New_Testament_chapter_21.md": {},
+    "stern_session_pages/050_Mattityahu_Jewish_New_Testament_chapter_22.md": {},
+    "stern_session_pages/051_Mattityahu_Jewish_New_Testament_chapter_23.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/052_Mattityahu_Jewish_New_Testament_chapter_24.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/053_Mattityahu_Jewish_New_Testament_chapter_25.md": {},
+    "stern_session_pages/054_Mattityahu_Jewish_New_Testament_chapter_26.md": {
+      "verse_l": [
+        {
+          "before": ": l",
+          "after": ":1"
+        }
+      ]
+    },
+    "stern_session_pages/055_Mattityahu_Jewish_New_Testament_chapter_27.md": {},
+    "stern_session_pages/056_Mattityahu_Jewish_New_Testament_chapter_28.md": {},
+    "stern_session_pages/057_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/058_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/059_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/060_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/061_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/062_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/063_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/064_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/065_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/066_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/067_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "colon_I_digit": [
+        {
+          "before": "2:I5",
+          "after": "2:15"
+        },
+        {
+          "before": "2:I4",
+          "after": "2:14"
+        }
+      ]
+    },
+    "stern_session_pages/068_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/069_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/070_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/071_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/072_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/073_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "colon_I_digit": [
+        {
+          "before": "1:I8",
+          "after": "1:18"
+        }
+      ],
+      "suspension_hyphen": [
+        {
+          "before": "fifth- or",
+          "after": "fifth-or"
+        }
+      ]
+    },
+    "stern_session_pages/074_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/075_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "colon_I_digit": [
+        {
+          "before": "6:I8",
+          "after": "6:18"
+        }
+      ]
+    },
+    "stern_session_pages/076_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/077_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/078_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/079_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/080_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/081_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/082_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "suspension_hyphen": [
+        {
+          "before": "men- and",
+          "after": "men-and"
+        }
+      ]
+    },
+    "stern_session_pages/083_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/084_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "suspension_hyphen": [
+        {
+          "before": "th- and",
+          "after": "th-and"
+        }
+      ]
+    },
+    "stern_session_pages/085_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/086_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/087_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/088_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/089_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/090_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/091_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/092_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "yesluu": [
+        {
+          "before": "Yesluu",
+          "after": "Yeshua"
+        }
+      ],
+      "tin_sanhedrin": [
+        {
+          "before": "Tin- sanhedrin",
+          "after": "The Sanhedrin"
+        }
+      ]
+    },
+    "stern_session_pages/093_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/094_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/095_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/096_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/097_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/098_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "verse_l": [
+        {
+          "before": ": l",
+          "after": ":1"
+        }
+      ]
+    },
+    "stern_session_pages/099_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/100_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/101_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/102_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/103_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/104_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/105_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "verse_l": [
+        {
+          "before": ":l",
+          "after": ":1"
+        }
+      ]
+    },
+    "stern_session_pages/106_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/107_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/108_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/109_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/110_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/111_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/112_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        },
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "paren_ref_space": [
+        {
+          "before": "2:16( 15)",
+          "after": "2:16(15)"
+        }
+      ]
+    },
+    "stern_session_pages/113_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/114_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/115_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "paren_ref_space": [
+        {
+          "before": "8:12( 11)",
+          "after": "8:12(11)"
+        }
+      ]
+    },
+    "stern_session_pages/116_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/117_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/118_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/119_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/120_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/121_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/122_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/123_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "verse_l": [
+        {
+          "before": ": l",
+          "after": ":1"
+        }
+      ]
+    },
+    "stern_session_pages/124_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/125_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/126_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/127_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/128_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "colon_I_digit": [
+        {
+          "before": "6:I3",
+          "after": "6:13"
+        }
+      ]
+    },
+    "stern_session_pages/129_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/130_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "suspension_hyphen": [
+        {
+          "before": "open- and",
+          "after": "open-and"
+        }
+      ]
+    },
+    "stern_session_pages/131_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/132_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "colon_I_digit": [
+        {
+          "before": "8:I9",
+          "after": "8:19"
+        }
+      ]
+    },
+    "stern_session_pages/133_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/134_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "colon_I_digit": [
+        {
+          "before": "6:I2",
+          "after": "6:12"
+        }
+      ]
+    },
+    "stern_session_pages/135_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/136_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/137_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/138_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/139_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "digit_in": [
+        {
+          "before": "4IN",
+          "after": "41N"
+        }
+      ]
+    },
+    "stern_session_pages/140_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/141_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/142_Римлянам_Еврейский_Новый_Завет_перевод_и_комментар.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/143_Romans_Jewish_New_Testament_and_comments_of_David_.md": {
+      "yeshua_star_s": [
+        {
+          "before": "Yeshua*s",
+          "after": "Yeshua's"
+        }
+      ]
+    },
+    "stern_session_pages/144_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/145_Romans_Jewish_New_Testament_and_comments_of_David_.md": {
+      "paren_ref_space": [
+        {
+          "before": "4:15( 14)",
+          "after": "4:15(14)"
+        },
+        {
+          "before": "9:13( 12)",
+          "after": "9:13(12)"
+        }
+      ]
+    },
+    "stern_session_pages/146_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/147_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/148_Romans_Jewish_New_Testament_and_comments_of_David_.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/149_Romans_Jewish_New_Testament_and_comments_of_David_.md": {
+      "arc_are": [
+        {
+          "before": "arc",
+          "after": "are"
+        }
+      ]
+    },
+    "stern_session_pages/150_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/151_Romans_Jewish_New_Testament_and_comments_of_David_.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/152_Romans_Jewish_New_Testament_and_comments_of_David_.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "colon_I_digit": [
+        {
+          "before": "1:I7",
+          "after": "1:17"
+        }
+      ]
+    },
+    "stern_session_pages/153_Romans_Jewish_New_Testament_and_comments_of_David_.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/154_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/155_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/156_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/157_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/158_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/159_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/160_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "colon_I_digit": [
+        {
+          "before": "1:I8",
+          "after": "1:18"
+        }
+      ]
+    },
+    "stern_session_pages/161_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/162_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "arc_are": [
+        {
+          "before": "arc",
+          "after": "are"
+        }
+      ]
+    },
+    "stern_session_pages/163_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/164_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/165_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/166_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/167_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/168_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/169_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/170_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        },
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "suspension_hyphen": [
+        {
+          "before": "nineteenth- and",
+          "after": "nineteenth-and"
+        }
+      ]
+    },
+    "stern_session_pages/171_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/172_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/173_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/174_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/175_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/176_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/177_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/178_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/179_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/180_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/181_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/182_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/183_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/184_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/185_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/186_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {
+      "colon_I_digit": [
+        {
+          "before": "2:I5",
+          "after": "2:15"
+        }
+      ]
+    },
+    "stern_session_pages/187_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/188_Галатам_Еврейский_Новый_Завет_перевод_и_комментари.md": {
+      "colon_I_digit": [
+        {
+          "before": "3:I6",
+          "after": "3:16"
+        },
+        {
+          "before": "3:I6",
+          "after": "3:16"
+        }
+      ]
+    },
+    "stern_session_pages/189_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/190_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/191_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/192_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/193_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "verse_l": [
+        {
+          "before": ": l",
+          "after": ":1"
+        }
+      ]
+    },
+    "stern_session_pages/194_Philippians_Jewish_New_Testament_and_comments_of_D.md": {},
+    "stern_session_pages/195_Philippians_Jewish_New_Testament_and_comments_of_D.md": {
+      "suspension_hyphen": [
+        {
+          "before": "first- and",
+          "after": "first-and"
+        }
+      ]
+    },
+    "stern_session_pages/196_Philippians_Jewish_New_Testament_and_comments_of_D.md": {},
+    "stern_session_pages/197_Colossians_Jewish_New_Testament_and_comments_of_Da.md": {},
+    "stern_session_pages/198_Colossians_Jewish_New_Testament_and_comments_of_Da.md": {},
+    "stern_session_pages/199_Colossians_Jewish_New_Testament_and_comments_of_Da.md": {
+      "lesous": [
+        {
+          "before": "lesous",
+          "after": "Iesous"
+        }
+      ],
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/200_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {},
+    "stern_session_pages/201_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {},
+    "stern_session_pages/202_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "suspension_hyphen": [
+        {
+          "before": "Post- and",
+          "after": "Post-and"
+        }
+      ]
+    },
+    "stern_session_pages/203_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {},
+    "stern_session_pages/204_2_Thessalonians_Jewish_Bible_New_Testament_and_com.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ],
+      "colon_I_digit": [
+        {
+          "before": "2:I8",
+          "after": "2:18"
+        }
+      ]
+    },
+    "stern_session_pages/205_2_Thessalonians_Jewish_Bible_New_Testament_and_com.md": {},
+    "stern_session_pages/206_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/207_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/208_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {
+      "arc_are": [
+        {
+          "before": "arc",
+          "after": "are"
+        }
+      ]
+    },
+    "stern_session_pages/209_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/210_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/211_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md": {
+      "arc_are": [
+        {
+          "before": "arc",
+          "after": "are"
+        }
+      ]
+    },
+    "stern_session_pages/212_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/213_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    },
+    "stern_session_pages/214_Titus_Jewish_New_Testament_and_comment_David_H_Ste.md": {},
+    "stern_session_pages/215_Titus_Jewish_New_Testament_and_comment_David_H_Ste.md": {},
+    "stern_session_pages/216_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/217_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/218_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {
+      "lesous": [
+        {
+          "before": "lesous",
+          "after": "Iesous"
+        }
+      ],
+      "verse_l": [
+        {
+          "before": ": l",
+          "after": ":1"
+        }
+      ]
+    },
+    "stern_session_pages/219_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/220_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/221_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/222_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {
+      "ihe": [
+        {
+          "before": "ihe",
+          "after": "the"
+        }
+      ]
+    },
+    "stern_session_pages/223_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "arc_are": [
+        {
+          "before": "arc",
+          "after": "are"
+        }
+      ]
+    },
+    "stern_session_pages/224_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/225_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/226_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/227_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ],
+      "paren_ref_space": [
+        {
+          "before": "1:19( 17)",
+          "after": "1:19(17)"
+        }
+      ]
+    },
+    "stern_session_pages/228_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/229_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/230_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {
+      "digit_in": [
+        {
+          "before": "1IN",
+          "after": "11N"
+        }
+      ]
+    },
+    "stern_session_pages/231_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/232_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/233_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/234_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/235_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/236_2_Kefa_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/237_2_Kefa_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/238_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/239_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/240_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/241_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/242_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/243_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/244_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/245_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/246_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/247_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/248_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/249_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/250_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/251_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {
+      "ml_mt": [
+        {
+          "before": "Ml",
+          "after": "Mt"
+        }
+      ]
+    },
+    "stern_session_pages/252_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/253_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {
+      "lesous": [
+        {
+          "before": "lesous",
+          "after": "Iesous"
+        }
+      ]
+    },
+    "stern_session_pages/254_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/255_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/256_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/257_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/258_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/259_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/260_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/261_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/262_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {
+      "digit_in": [
+        {
+          "before": "2IN",
+          "after": "21N"
+        }
+      ]
+    }
+  },
+  "review_rule_counts": {
+    "hureh_bathers": 2,
+    "exodus_ref": 2,
+    "caret_range": 22,
+    "english_speakers": 2
+  },
+  "review_per_file": {
+    "Stern-JNT-articles_combined-2026-11-27.txt": {
+      "hureh_bathers": [
+        {
+          "before": "( hureh bathers)",
+          "after": "(Church Fathers)"
+        }
+      ],
+      "exodus_ref": [
+        {
+          "before": "(Exodus 3:13)",
+          "after": "(Exodus 23:13)"
+        }
+      ],
+      "caret_range": [
+        {
+          "before": "1^1",
+          "after": "1-1"
+        },
+        {
+          "before": "7^9",
+          "after": "7-9"
+        },
+        {
+          "before": "2^4",
+          "after": "2-4"
+        },
+        {
+          "before": "9^0",
+          "after": "9-0"
+        },
+        {
+          "before": "1^5",
+          "after": "1-5"
+        },
+        {
+          "before": "9^1",
+          "after": "9-1"
+        },
+        {
+          "before": "2^4",
+          "after": "2-4"
+        },
+        {
+          "before": "1^6",
+          "after": "1-6"
+        },
+        {
+          "before": "2^4",
+          "after": "2-4"
+        },
+        {
+          "before": "7^8",
+          "after": "7-8"
+        },
+        {
+          "before": "1^1",
+          "after": "1-1"
+        }
+      ],
+      "english_speakers": [
+        {
+          "before": "English- speakers",
+          "after": "English speakers"
+        }
+      ]
+    },
+    "stern_session_pages/000_INDEX.md": {},
+    "stern_session_pages/001_Jewish_New_Testament_and_comments.md": {},
+    "stern_session_pages/002_Jewish_New_Testament_and_comments.md": {},
+    "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md": {
+      "hureh_bathers": [
+        {
+          "before": "( hureh bathers)",
+          "after": "(Church Fathers)"
+        }
+      ],
+      "exodus_ref": [
+        {
+          "before": "(Exodus 3:13)",
+          "after": "(Exodus 23:13)"
+        }
+      ],
+      "caret_range": [
+        {
+          "before": "1^1",
+          "after": "1-1"
+        }
+      ],
+      "english_speakers": [
+        {
+          "before": "English- speakers",
+          "after": "English speakers"
+        }
+      ]
+    },
+    "stern_session_pages/004_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/005_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/006_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/007_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {
+      "caret_range": [
+        {
+          "before": "7^9",
+          "after": "7-9"
+        }
+      ]
+    },
+    "stern_session_pages/008_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/009_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/010_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/011_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/012_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/013_Philippians_Jewish_New_Testament_and_comments_of_D.md": {},
+    "stern_session_pages/014_Colossians_Jewish_New_Testament_and_comments_of_Da.md": {},
+    "stern_session_pages/015_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {},
+    "stern_session_pages/016_2_Thessalonians_Jewish_Bible_New_Testament_and_com.md": {},
+    "stern_session_pages/017_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/018_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/019_Titus_Jewish_New_Testament_and_comment_David_H_Ste.md": {},
+    "stern_session_pages/020_Phelemon_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/021_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/022_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/023_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/024_2_Kefa_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/025_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {
+      "caret_range": [
+        {
+          "before": "2^4",
+          "after": "2-4"
+        }
+      ]
+    },
+    "stern_session_pages/026_2_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/027_3_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/028_Yhudah_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/029_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {
+      "caret_range": [
+        {
+          "before": "9^0",
+          "after": "9-0"
+        }
+      ]
+    },
+    "stern_session_pages/030_Mattityahu_Jewish_New_Testament_chapter_2.md": {},
+    "stern_session_pages/031_Mattityahu_Jewish_New_Testament_chapter_3.md": {},
+    "stern_session_pages/032_Mattityahu_Jewish_New_Testament_chapter_4.md": {},
+    "stern_session_pages/033_Mattityahu_Jewish_New_Testament_chapter_5.md": {
+      "caret_range": [
+        {
+          "before": "1^5",
+          "after": "1-5"
+        }
+      ]
+    },
+    "stern_session_pages/034_Mattityahu_Jewish_New_Testament_chapter_6.md": {},
+    "stern_session_pages/035_Mattityahu_Jewish_New_Testament_chapter_7.md": {},
+    "stern_session_pages/036_Mattityahu_Jewish_New_Testament_chapter_8.md": {},
+    "stern_session_pages/037_Mattityahu_Jewish_New_Testament_chapter_9.md": {},
+    "stern_session_pages/038_Mattityahu_Jewish_New_Testament_chapter_10.md": {},
+    "stern_session_pages/039_Mattityahu_Jewish_New_Testament_chapter_11.md": {},
+    "stern_session_pages/040_Mattityahu_Jewish_New_Testament_chapter_12.md": {},
+    "stern_session_pages/041_Mattityahu_Jewish_New_Testament_chapter_13.md": {},
+    "stern_session_pages/042_Mattityahu_Jewish_New_Testament_chapter_14.md": {},
+    "stern_session_pages/043_Mattityahu_Jewish_New_Testament_chapter_15.md": {},
+    "stern_session_pages/044_Mattityahu_Jewish_New_Testament_chapter_16.md": {},
+    "stern_session_pages/045_Mattityahu_Jewish_New_Testament_chapter_17.md": {},
+    "stern_session_pages/046_Mattityahu_Jewish_New_Testament_chapter_18.md": {},
+    "stern_session_pages/047_Mattityahu_Jewish_New_Testament_chapter_19.md": {},
+    "stern_session_pages/048_Mattityahu_Jewish_New_Testament_chapter_20.md": {},
+    "stern_session_pages/049_Mattityahu_Jewish_New_Testament_chapter_21.md": {},
+    "stern_session_pages/050_Mattityahu_Jewish_New_Testament_chapter_22.md": {},
+    "stern_session_pages/051_Mattityahu_Jewish_New_Testament_chapter_23.md": {},
+    "stern_session_pages/052_Mattityahu_Jewish_New_Testament_chapter_24.md": {},
+    "stern_session_pages/053_Mattityahu_Jewish_New_Testament_chapter_25.md": {},
+    "stern_session_pages/054_Mattityahu_Jewish_New_Testament_chapter_26.md": {},
+    "stern_session_pages/055_Mattityahu_Jewish_New_Testament_chapter_27.md": {},
+    "stern_session_pages/056_Mattityahu_Jewish_New_Testament_chapter_28.md": {},
+    "stern_session_pages/057_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/058_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/059_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/060_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/061_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/062_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/063_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/064_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/065_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/066_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/067_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/068_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/069_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/070_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/071_Mark_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/072_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/073_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/074_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/075_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/076_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/077_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/078_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/079_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/080_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/081_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/082_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/083_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/084_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/085_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/086_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/087_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/088_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/089_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/090_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/091_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/092_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/093_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/094_Luke_Jewish_New_Testament_and_comment_David_H_Ster.md": {},
+    "stern_session_pages/095_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "caret_range": [
+        {
+          "before": "9^1",
+          "after": "9-1"
+        }
+      ]
+    },
+    "stern_session_pages/096_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/097_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/098_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/099_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "caret_range": [
+        {
+          "before": "2^4",
+          "after": "2-4"
+        }
+      ]
+    },
+    "stern_session_pages/100_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/101_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/102_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/103_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {
+      "caret_range": [
+        {
+          "before": "1^6",
+          "after": "1-6"
+        }
+      ]
+    },
+    "stern_session_pages/104_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/105_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/106_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/107_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/108_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/109_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/110_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/111_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/112_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/113_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/114_Yohanan_Jewish_New_Testament_and_comments_of_David.md": {},
+    "stern_session_pages/115_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/116_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/117_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/118_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/119_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/120_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/121_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/122_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/123_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/124_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/125_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/126_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/127_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/128_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/129_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/130_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/131_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/132_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/133_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/134_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/135_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/136_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/137_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/138_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/139_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/140_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/141_Acts_Jewish_New_Testament_and_comments_of_David_H_.md": {},
+    "stern_session_pages/142_Римлянам_Еврейский_Новый_Завет_перевод_и_комментар.md": {},
+    "stern_session_pages/143_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/144_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/145_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/146_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/147_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/148_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/149_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/150_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/151_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/152_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/153_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/154_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/155_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/156_Romans_Jewish_New_Testament_and_comments_of_David_.md": {},
+    "stern_session_pages/157_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/158_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/159_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/160_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/161_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/162_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/163_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/164_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/165_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/166_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/167_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/168_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/169_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/170_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/171_1_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/172_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/173_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/174_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {
+      "caret_range": [
+        {
+          "before": "2^4",
+          "after": "2-4"
+        }
+      ]
+    },
+    "stern_session_pages/175_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/176_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/177_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/178_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/179_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/180_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/181_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/182_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/183_2_Corinthians_Jewish_New_Testament_and_comments_of.md": {},
+    "stern_session_pages/184_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/185_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/186_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/187_Galatians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/188_Галатам_Еврейский_Новый_Завет_перевод_и_комментари.md": {},
+    "stern_session_pages/189_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/190_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/191_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/192_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/193_Ephesians_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/194_Philippians_Jewish_New_Testament_and_comments_of_D.md": {},
+    "stern_session_pages/195_Philippians_Jewish_New_Testament_and_comments_of_D.md": {},
+    "stern_session_pages/196_Philippians_Jewish_New_Testament_and_comments_of_D.md": {},
+    "stern_session_pages/197_Colossians_Jewish_New_Testament_and_comments_of_Da.md": {},
+    "stern_session_pages/198_Colossians_Jewish_New_Testament_and_comments_of_Da.md": {},
+    "stern_session_pages/199_Colossians_Jewish_New_Testament_and_comments_of_Da.md": {},
+    "stern_session_pages/200_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {
+      "caret_range": [
+        {
+          "before": "7^8",
+          "after": "7-8"
+        }
+      ]
+    },
+    "stern_session_pages/201_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {},
+    "stern_session_pages/202_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {},
+    "stern_session_pages/203_1_Thessalonians_Jewish_New_Testament_and_comments_.md": {},
+    "stern_session_pages/204_2_Thessalonians_Jewish_Bible_New_Testament_and_com.md": {},
+    "stern_session_pages/205_2_Thessalonians_Jewish_Bible_New_Testament_and_com.md": {},
+    "stern_session_pages/206_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/207_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/208_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/209_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/210_1_Timothy_Jewish_New_Testament_and_comment_David_H.md": {},
+    "stern_session_pages/211_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/212_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/213_2_Timothy_Jewish_New_Testament_and_comments_of_Dav.md": {},
+    "stern_session_pages/214_Titus_Jewish_New_Testament_and_comment_David_H_Ste.md": {},
+    "stern_session_pages/215_Titus_Jewish_New_Testament_and_comment_David_H_Ste.md": {},
+    "stern_session_pages/216_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/217_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/218_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/219_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/220_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/221_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/222_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/223_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/224_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/225_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/226_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/227_Messianic_jews_Jewish_New_Testament_and_comments_o.md": {},
+    "stern_session_pages/228_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/229_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/230_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/231_Yaakov_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/232_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/233_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/234_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/235_1th_Kefa_Jewish_New_Testament_and_comment_David_H_.md": {},
+    "stern_session_pages/236_2_Kefa_Jewish_New_Testament_and_comment_David_H_St.md": {},
+    "stern_session_pages/237_2_Kefa_Jewish_New_Testament_and_comment_David_H_St.md": {
+      "caret_range": [
+        {
+          "before": "1^1",
+          "after": "1-1"
+        }
+      ]
+    },
+    "stern_session_pages/238_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/239_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/240_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/241_1_Yochanan_Jewish_New_Testament_and_comment_David_.md": {},
+    "stern_session_pages/242_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/243_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/244_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/245_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/246_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/247_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/248_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/249_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/250_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/251_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/252_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/253_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/254_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/255_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/256_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/257_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/258_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/259_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/260_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/261_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {},
+    "stern_session_pages/262_Revelation_Jewish_New_Testament_JNT_CJNT_David_H_S.md": {}
+  },
+  "hyphenation_resolved": [
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "an- cient",
+      "replacement": "ancient",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "specifi- cally",
+      "replacement": "specifically",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "equiva- lently",
+      "replacement": "equivalently",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "conno- tation",
+      "replacement": "connotation",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "fol- lowers",
+      "replacement": "followers",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "distinc- tion",
+      "replacement": "distinction",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "ha- loes",
+      "replacement": "haloes",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "super- natural",
+      "replacement": "supernatural",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "read- ing",
+      "replacement": "reading",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "Ger- man",
+      "replacement": "German",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "con- traction",
+      "replacement": "contraction",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "pro- nounce",
+      "replacement": "pronounce",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "evan- gelism",
+      "replacement": "evangelism",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "be- cause",
+      "replacement": "because",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "King- dom",
+      "replacement": "Kingdom",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "singu- lar",
+      "replacement": "singular",
+      "mode": "join"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "point- ing",
+      "replacement": "pointing",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "an- cient",
+      "replacement": "ancient",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "specifi- cally",
+      "replacement": "specifically",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "equiva- lently",
+      "replacement": "equivalently",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "conno- tation",
+      "replacement": "connotation",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "fol- lowers",
+      "replacement": "followers",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "distinc- tion",
+      "replacement": "distinction",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "ha- loes",
+      "replacement": "haloes",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "super- natural",
+      "replacement": "supernatural",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "read- ing",
+      "replacement": "reading",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "Ger- man",
+      "replacement": "German",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "con- traction",
+      "replacement": "contraction",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "pro- nounce",
+      "replacement": "pronounce",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "evan- gelism",
+      "replacement": "evangelism",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "be- cause",
+      "replacement": "because",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "King- dom",
+      "replacement": "Kingdom",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "singu- lar",
+      "replacement": "singular",
+      "mode": "join"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "point- ing",
+      "replacement": "pointing",
+      "mode": "join"
+    }
+  ],
+  "hyphenation_unresolved": [
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "English- speakers",
+      "joined": "Englishspeakers",
+      "hyphenated": "English-speakers"
+    },
+    {
+      "file": "Stern-JNT-articles_combined-2026-11-27.txt",
+      "original": "self- rather",
+      "joined": "selfrather",
+      "hyphenated": "self-rather"
+    },
+    {
+      "file": "stern_session_pages/003_Mattityahu_Jewish_New_Testament_chapter_1.md",
+      "original": "English- speakers",
+      "joined": "Englishspeakers",
+      "hyphenated": "English-speakers"
+    },
+    {
+      "file": "stern_session_pages/114_Yohanan_Jewish_New_Testament_and_comments_of_David.md",
+      "original": "self- rather",
+      "joined": "selfrather",
+      "hyphenated": "self-rather"
+    }
+  ]
+}
