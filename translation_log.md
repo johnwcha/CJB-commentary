@@ -286,3 +286,50 @@
 | 位置 | 原文 | 更正 | 說明 |
 |---|---|---|---|
 | v19 註 | `Yn5:l` | 約 5:1 | OCR 誤植 |
+
+## 049 馬太福音 第 21 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v7 註 | `renter`、`thai`、`Mallityahu`、`Arranged`、`fulill` | remez、that、Mattityahu、arranged、fulfill | OCR 誤植 |
+| v9 註 | `koshia' na`、`Iheir`、`Ihe` | hoshia' na、their、the | OCR 誤植 |
+| v12 註 | `inTyrian rather lhan` | in Tyrian rather than | OCR 誤植 |
+| v7 註 | `MJ3:7Nand2Ke3:12N` | 來 3:7 註與彼後 3:12 註 | OCR 誤植 |
+
+## 050 馬太福音 第 22 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v21 註 | `лы` | nu | 西里爾字母誤植 |
+| v21 註 | `secularl` | secular | OCR 誤植 |
+| v23 註 | `sh'eilot utskuvof`、`Response` | sh'eilot utshuvot、Responsa | OCR 誤植 |
+| v32 註 | `fas`、`Ourrabbis` | as、Our rabbis | OCR 誤植 |
+| v44 註 | `1С 15:25` | 林前 15:25 | 西里爾字母誤植 |
+
+## 051 馬太福音 第 23 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v2 註 | `Hxodus`、`Pesiktu` | Exodus、Pesikta | OCR 誤植 |
+| v2 註 | `ГогвА-teachers` | Torah-teachers | OCR 亂碼 |
+| v4 註 | `lenientlу` | leniently | 西里爾字母誤植 |
+| v5 註 | `bar-miizvah`、`mitzvol` | bar-mitzvah、mitzvot | OCR 誤植 |
+| v7 註 | `sawa/fl//mc/cA#Mam` | saw a talmid chakham | OCR 亂碼 |
+| v8 註 | `lo grant`、`1 urge` | to grant、I urge | OCR 誤植 |
+| v15 註 | `1С 7:17-20N` | 林前 7:17–20 註 | 西里爾字母誤植 |
+| v28 註 | `See7:23N` | 見 7:23 註 | OCR 誤植 |
+| v35 註 | `ol'Jehoiada`、`ofiAdonai`、`1: IN` | of Jehoiada、of Adonai、1:1 註 | OCR 誤植 |
+| v36 註 | `7oraft`、`ГогаЛ`、`7ora/i` | Torah、Torah、Torah | OCR 亂碼 |
+| v36 註 | `whocommits`、`Kav`、`whai`、`16M5&N` | who commits、Rav、what、16:15 及註 | OCR 誤植 |
+
+## 052 馬太福音 第 24 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v14 註 | `wi II`、`Nehemia` | will、Nehemiah | OCR 誤植 |
+| v14 註 | `unlil` | until | OCR 誤植 |
+| v21 註 | `!_(Joel` | （Joel | 標點誤植 |
+| v30 註 | `uios nephelon` | huios nephelōn | OCR 誤植 |
+| v31 註 | `1С 15:52&N` | 林前 15:52 及註 | 西里爾字母誤植 |
+| v32 註 | `С А 92119` | CA 92119 | 西里爾字母誤植 |
+| v34 註 | `ё genea avte`、`Annies`、`bora` | hē genea hautē、Armies、born | OCR 誤植 |
