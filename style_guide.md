@@ -19,12 +19,17 @@
 - 檔首保留英文來源 metadata；標題用中文書名，`JNT`/`CJNT` 保留。
 
 ## 專有名詞
-- 首次出現：中文（original），例如 妥拉（Torah）、瑪西亞（Mashiach）。
-- 人名採和合本慣用譯名；名字本身的討論保留原拼寫。
-- 猶太典籍名用《》：《米示拿》、《塔木德》、《革馬拉》、《托塞夫塔》、《七十士譯本》。
+- 每檔（每章）首次出現的希伯來文詞彙與聖經人名：中文（Original），例如 耶穌（Yeshua）、彌賽亞（Mashiach）、妥拉（Torah）、亞伯拉罕（Avraham）。
+- 若該詞後緊接經文出處括號，則合併為「中文（Original；出處）」，例如 亞伯拉罕（Avraham；創 22:18）。
+- 若原文音譯已緊鄰出現（如 Ruach HaKodesh…「聖靈」、摩西（Moshe Rabbenu）），不重複加註。
+- 書名、篇名中的專名不另加註（如《先知以賽亞》）。
+- 人名採 Stern 的希伯來拼法：Avraham、Yitz'chak、Ya'akov、Y'hudah、Yosef、Miryam、Moshe、Sha'ul、Kefa、Yochanan；新約作者名用 Stern 的形式（Mattityahu、Luke）。
+- 例外：塔納赫每次出現均作「塔納赫（Tanakh）」，不限於首次。
 
 ## 譯註
 - 僅在希伯來文／希臘文雙關或文字遊戲無法轉譯時，加簡短【譯註】。
+- 關鍵術語（妥拉、彌賽亞、阿多奈、童貞女生子等）在每檔首次出現時，加一句簡註並連結 `00_glossary.md` 的對應錨點。
+- 塔納赫每次出現均作「塔納赫（Tanakh）」，不限於首次。
 - 不添加個人神學評論。
 
 ## 錯誤處理
