@@ -59,3 +59,33 @@
 | v23 註 | `Notzrirti`、`Yeshu HaNotzn` | Notzrim、Yeshu HaNotzri | OCR 誤植 |
 | v23 註 | `die follower`、`Naizrati`、`modem` | the follower、Natzrati、modern | OCR 誤植 |
 | 全文 | `thai` | that | OCR 誤植（多處） |
+
+## 031 馬太福音 第 3 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v1 註 | `John,'` | John | 多餘撇號 |
+| v1 註 | `10 dip`、`whal`、`According lo` | to dip、what、According to | OCR 誤植 |
+| v1 註 | `Taharoi` | Tohorot | 拼寫錯誤 |
+| v1 註 | `MJ I3:4N` | 來 13:4 註 | OCR 誤植 |
+| v1 註 | `haptism`、`baplism`、`me text` | baptism、baptism、the text | OCR 誤植 |
+| v1 註 | `alien to. or` | alien to, or | 標點誤植 |
+| v2 註 | `/ 'shuvah`、`О Adonai` | t'shuvah、O Adonai | OCR 與西里爾字母誤植 |
+| v2 註 | `1:2()N`、`malkhut-haShammaxim` | 1:20 註、malkhut-haShamayim | OCR 誤植 |
+| v2 註 | `mlership`、`'olarn haba`、`Ycshua1 s` | rulership、'olam haba、Yeshua's | OCR 誤植 |
+| v2 註 | `parti alness`、`Rv` | partialness、啟 | OCR 誤植 |
+| v3 註 | `AdonaiV KJ V`、`leams`、`ii is` | Adonai! KJV、learns、it is | OCR 誤植 |
+| v4 註 | `thai community`、`normaJ` | that community、normal | OCR 誤植 |
+| v6 註 | `nne is`、`Ynl:9&N,Ya5:16&N` | one is、約一 1:9 及註、雅 5:16 及註 | OCR 誤植 |
+| v6 註 | `1 Yn 3 A` | 約一 3:4 | OCR 誤植 |
+| v7 註 | `die Torah`、`safer`、`backets` | the Torah、sofer、backers | OCR 誤植 |
+| v7 註 | `ГйлаЛ/itobeGod's word` | the Torah to be God's word | OCR 亂碼 |
+| v7 註 | `me Pharisees` | the Pharisees | OCR 誤植 |
+| v7 註 | `Tora/i-teachers`、`lake`、`lo task`、`modem` | Torah-teachers、take、to task、modern | OCR 誤植 |
+| v7 註 | `i.s` | is | OCR 誤植 |
+| v9 註 | `Ro 11:26aNJ`、`MJ 11:19&N` | 羅 11:26a 註、來 11:19 及註 | OCR 誤植 |
+| v12 註 | `wi!l`、`Psaim` | will、Psalm | OCR 誤植 |
+| v15 註 | `MI 4:15`、`Pp 2:6-8` | 來 4:15、腓 2:6–8 | OCR 誤植 |
+| v17 註 | `Adotiai`、`1С` | Adonai、林前 | OCR 與西里爾字母誤植 |
+| v17 註 | `2; 15N` | 2:15 註 | 標點誤植 |
+| 全文 | `thai` | that | OCR 誤植（多處） |
