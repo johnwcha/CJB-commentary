@@ -147,3 +147,26 @@
 | v30 註 | `1С 12:22; 2C 3:9,11; Pp 2:12; Pm 16; MJ 9:14,10:29,12:25` | 林前 12:22；林後 3:9、11；腓 2:12；門 16；來 9:14、10:29、12:25 | 西里爾字母與縮寫誤植 |
 | v30 註 | `Encyclopedia Judaic a`、`middol` | Encyclopedia Judaica、middot | OCR 誤植 |
 | v34 註 | `tzarol`、`tsuris ` | tzarot、tsuris | OCR 誤植 |
+
+## 036 馬太福音 第 8 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v4 註 | `sacriGce` | sacrifice | OCR 誤植 |
+| v20 註 | `1С 15:21-49; Pp 2:5-11; MJ 2:5-18` | 林前 15:21–49；腓 2:5–11；來 2:5–18 | 西里爾字母與縮寫誤植 |
+| v22 註 | `talmidk`、`Yn 1 l:19-20&N` | talmid、約 11:19–20 及註 | OCR 誤植 |
+| v26 註 | `Lk 15:1 SN` | 路 15:1 註 | OCR 誤植 |
+| v29 註 | `Rv 20:9-15` | 啟 20:9–15 | 縮寫誤植 |
+
+## 037 馬太福音 第 9 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v8 註 | `b'rakliah` | b'rakhah | OCR 誤植 |
+| v16 註 | `Messianic Ji/ws loday` | Messianic Jews today | OCR 亂碼 |
+| v20 註 | `tzilzit`、`She tunched`、`iziiziyol` | tzitzit、touched、tzitziyot | OCR 誤植 |
+| v20 註 | `whild`、`seeHaggai`、`Taharoi` | while、see Haggai、Tohorot | OCR 誤植 |
+| v23 註 | `in keep with` | in keeping with | 漏字 |
+| v27 註 | `publii acclaiming` | publicly acclaiming | OCR 誤植 |
+| v34 註 | `4:1 N` | 4:1 註 | 空格誤植 |
+| v35 註 | `11:I&N` | 11:1 及註 | OCR 誤植 |
