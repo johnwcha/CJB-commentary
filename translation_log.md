@@ -170,3 +170,26 @@
 | v27 註 | `publii acclaiming` | publicly acclaiming | OCR 誤植 |
 | v34 註 | `4:1 N` | 4:1 註 | 空格誤植 |
 | v35 註 | `11:I&N` | 11:1 及註 | OCR 誤植 |
+
+## 035 馬太福音 第 7 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v12 註 | `came came` | came | 重複誤植 |
+| v21 註 | `kttrios`、`Icurios`、`1 have` | kurios、kurios、I have | OCR 誤植 |
+| v23 註 | `Torch` | Torah | OCR 誤植 |
+| v29 註 | `2:4N 21:23&N` | 2:4 註、21:23 及註 | 標點誤植 |
+
+## 038 馬太福音 第 10 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v4 註 | `asL'vi`、`author»! this`、`Bar-Chalfai` | as L'vi、author of this、Bar-Halfai | OCR 誤植 |
+| v4 註 | `Thar provocations`、`66 С. К.`、`al Matzada` | Their provocations、公元 66 年、at Masada | OCR 與西里爾字母誤植 |
+| v5 註 | `arе`、`w Ith om' i religion` | are、with one's religion | 西里爾字母與 OCR 誤植 |
+| v8 註 | `leam Torah` | learn Torah | OCR 誤植 |
+| v25 註 | `z-b-1`、`means!` | z-b-l、means | OCR 誤植 |
+| v27 註 | `their! housetops` | their housetops | OCR 誤植 |
+| v36 註 | `tha`、`creati` | that、create | OCR 誤植 |
+| v37 註 | `lime` | time | OCR 誤植 |
+| v38 註 | `puubulum` | patibulum | OCR 誤植 |
