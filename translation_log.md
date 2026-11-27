@@ -357,3 +357,29 @@
 |---|---|---|---|
 | v19 註 | `Ihe Jewish nation` | the Jewish nation | OCR 誤植 |
 | v19 註 | `Adortai`、`die formula` | Adonai、the formula | OCR 誤植 |
+
+## 加拉太書 第 1 章（011）
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v13 註 | `Sha'ill's` | Sha'ul's | OCR 誤植 |
+| v13 註 | `w;i\ "(rained` | was "trained" | OCR 亂碼 |
+| v14 註 | `bis Son` | his Son | OCR 誤植 |
+| v17 註 | `ТогаЛ-teacher`、`ГогаЛ-teacher` | Torah-teacher、Torah-teacher | OCR 亂碼 |
+| v1 註 | `Greekapostolos` | Greek apostolos | 空格誤植 |
+| v13 註 | `1С 15:9` | 林前 15:9 | 西里爾字母誤植 |
+
+## 加拉太書 第 2 章（184）
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v1 註 | `Ваг-Nabba` | Bar-Nabba | 西里爾字母誤植 |
+| v6 註 | `Bui` | But | OCR 誤植 |
+| v12 註 | `ntitzvah` | mitzvah | OCR 誤植 |
+| v12 註 | `irei/food` | treif food | OCR 誤植 |
+| v14 註 | `essenlial`、`guter Yid` | essential、guter Yid | OCR 誤植 |
+| v14 註 | `promoting`、`pleading`、`believers`、`东西` | 提倡、辯護、不信者、東西 | 英文與簡體殘留 |
+| v16 註 | `С. Е. В.` | C. E. B. | 西里爾字母誤植 |
+| v16 註 | `erga nomou`、`upo потоп` | erga nomou、hupo nomon | OCR 與西里爾字母誤植 |
+| v19 註 | `Рог` | For | 西里爾字母誤植 |
+| v1 註 | `1С 9:6` | 林前 9:6 | 西里爾字母誤植 |
