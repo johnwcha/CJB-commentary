@@ -8,6 +8,7 @@
 - 希伯來文詞彙與聖經人名：每檔（每章）首次出現時作「中文（Original）」；若緊接經文出處則合併為「中文（Original；出處）」。
 - 人名採 Stern 的希伯來拼法（Avraham、Miryam、Yosef、Sha'ul、Kefa 等）。
 - 書名、篇名中的專名不另加註。
+- 直接引文中的專名不插入標註；於該檔第一個非引文、非標題的出現處標註。
 - 其餘關鍵術語於每檔首次出現時加簡註並連結 `zh/00_glossary.md`。
 
 ## 003 馬太福音 第 1 章
@@ -20,3 +21,41 @@
 | v23 註 | `{remez\ sec 2:15N)` | （remez；見 2:15 註） | OCR 亂碼 |
 | v20 註 | `. beginning` | 字首 | OCR 斷句殘留 |
 | v23 註 | `Frequently` | 常常 | 句首誤大寫，非錯誤 |
+
+## 030 馬太福音 第 2 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v1 註 | `Lk 3: IN` | 路 3:1 及註 | OCR 誤植 |
+| v1 註 | `520-516 ВСЕ` | 公元前 520–516 年 | 西里爾字母誤植 |
+| v1 註 | `hook of Haggai` | 《哈該書》 | OCR 誤植 book |
+| v1 註 | `Malzada` | Masada（馬薩大） | 拼寫錯誤 |
+| v2 註 | `Yn I: I9N` | 約 1:19 註 | OCR 誤植 |
+| v2 註 | `loudaioi` | Ioudaioi | 轉寫不一致 |
+| v2 註 | `Mark i 1:10` | 可 11:10 | OCR 誤植 |
+| v2 註 | `cross or which` | cross on which | OCR 誤植 |
+| v4 註 | `7ora/i-teachers`、`7V»ra/r-teachers`、`TbraA-teachers` | Torah-teachers | OCR 亂碼 |
+| v4 註 | `s 'mifdiah` | s'mikhah | OCR 亂碼 |
+| v4 註 | `posek nalakhah` | posek halakhah | OCR 誤植 |
+| v4 註 | `'am.-ha'aretf` | 'am-ha'aretz | OCR 亂碼 |
+| v6 註 | `texl`、`goinga-forth` | text、goings-forth | OCR 誤植 |
+| v6 註 | `moumingl` | mourning | OCR 亂碼 |
+| v6 註 | `Menachem |Comforter].*` | Menachem [Comforter] | OCR 亂碼 |
+| v6 註 | `Birat-'Arba. in` | Birat-'Arba, in | 標點誤植 |
+| v13 註 | `alAdonai` | of Adonai | OCR 誤植 |
+| v15 註 | `ray son`、`nol`、`lo Egypt` | my son、not、to Egypt | OCR 誤植 |
+| v15 註 | `selling`、`wi±` | setting、with | OCR 誤植 |
+| v15 註 | `Koestlcr`、`bisocialion` | Koestler、bisociation | OCR 誤植 |
+| v15 註 | `(Irtish`、`ttru&h`、`andp'shtit` | drash、drash、and p'shat | OCR 亂碼 |
+| v15 註 | `cisegesis` | eisegesis | OCR 誤植 |
+| v15 註 | `Гаг back` | far back | 西里爾字母誤植 |
+| v15 註 | `1С`、`Ro 6.3-6` | 林前、羅 6:3–6 | 西里爾字母與標點誤植 |
+| v15 註 | `Exodusof`、`Ii lets` | Exodus of、It lets | OCR 誤植 |
+| v15 註 | `lhl-162`、`mysticaJ` | 151–162、mystical | OCR 誤植 |
+| v18 註 | `Mauityahu`、`moums` | Mattityahu、mourns | OCR 誤植 |
+| v21 註 | `Eretz-lsrael`、`Y'budah` | Eretz-Yisrael、Y'hudah | OCR 誤植 |
+| v23 註 | `NazdraioslNazarenos` | Nazoraios／Nazarenos | OCR 誤植 |
+| v23 註 | `nelzer`、`What 1 consider` | netzer、What I consider | OCR 誤植 |
+| v23 註 | `Notzrirti`、`Yeshu HaNotzn` | Notzrim、Yeshu HaNotzri | OCR 誤植 |
+| v23 註 | `die follower`、`Naizrati`、`modem` | the follower、Natzrati、modern | OCR 誤植 |
+| 全文 | `thai` | that | OCR 誤植（多處） |
