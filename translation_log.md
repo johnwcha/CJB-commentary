@@ -89,3 +89,20 @@
 | v17 註 | `Adotiai`、`1С` | Adonai、林前 | OCR 與西里爾字母誤植 |
 | v17 註 | `2; 15N` | 2:15 註 | 標點誤植 |
 | 全文 | `thai` | that | OCR 誤植（多處） |
+
+## 032 馬太福音 第 4 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v1 註 | `salon` | satan | OCR 誤植 |
+| v1 註 | `witJi`、`lake for granted` | with、take for granted | OCR 誤植 |
+| v3 註 | `creative aci`、`Pp 2:5-11` | act、腓 2:5–11 | OCR 誤植 |
+| v10 註 | `die first letters`、`Torch` | the first letters、Torah | OCR 誤植 |
+| v10 註 | `Leviticus. Numbers`、`Song of Songs. Ruth` | Leviticus, Numbers、Song of Songs, Ruth | 標點誤植 |
+| v10 註 | `Ezxa-Nehemiah` | Ezra-Nehemiah | OCR 誤植 |
+| v10 註 | `I Yn 2:15-17&N` | 約一 2:15–17 及註 | OCR 誤植 |
+| v10 註 | `lastman`、`Ro5:12-2I&N;lC`、`MJ 4:15` | last man、羅 5:12–21 及註；林前、來 4:15 | OCR 誤植 |
+| v16 註 | `Isaiah 8:23-0:1(9:1-2). SeeLk 1:79N.` | 賽 8:23–9:1（9:1–2）；見路 1:79 註 | OCR 誤植 |
+| v18 註 | `Lake Kinnerel`、`Ihe River`、`21: i`、`Pelros` | Lake Kinneret、the River、21:1、Petros | OCR 誤植 |
+| v21 註 | `lacobou`、`lacobus` | Iacobou、Iacobus | OCR 誤植 |
+| v24 註 | `noled` | noted | OCR 誤植 |
