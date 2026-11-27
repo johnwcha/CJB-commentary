@@ -193,3 +193,53 @@
 | v36 註 | `tha`、`creati` | that、create | OCR 誤植 |
 | v37 註 | `lime` | time | OCR 誤植 |
 | v38 註 | `puubulum` | patibulum | OCR 誤植 |
+
+## 039 馬太福音 第 11 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v21 註 | `reports [hat` | reports that | OCR 誤植 |
+| v23 註 | `cules`、`Shed` | hadēs、Sheol | OCR 誤植 |
+| v27 註 | `mankind's]`、`depend I on` | mankind's、depend on | OCR 誤植 |
+| v30 註 | `haliikhah`、`a i lower` | halakhah、a lower | OCR 誤植 |
+| v30 註 | `senl`、`Yeshua]`、`oveJ`、`nol`、`new]`、`stales` | sent、Yeshua、over、not、new、states | OCR 誤植 |
+| v1 註 | `lalmidim`、`avion` | talmidim、autōn | OCR 誤植 |
+
+## 040 馬太福音 第 12 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v2 註 | `piek`、`Mislina` | pick、Mishna | OCR 誤植 |
+| v4 註 | `Achimeiekh` | Achimelekh | OCR 誤植 |
+| v30 註 | `bw`、`worka`、`versa` | by、work、verse | OCR 誤植 |
+| v32 註 | `present, context`、`Judgment Dayl` | present context、Judgment Day | 標點與 OCR 誤植 |
+| v42 註 | `i Yn` | 約一 | OCR 誤植 |
+
+## 041 馬太福音 第 13 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v11 註 | `gndsis` | gnōsis | OCR 誤植 |
+| v17 註 | `1С 1:17-31` | 林前 1:17–31 | 西里爾字母誤植 |
+| v30 註 | `Rood`、`AH`、`Yitzchak' s` | Flood、All、Yitzchak's | OCR 誤植 |
+| v32 註 | `B' rakhot`、`Hying`、`14.21-22` | B'rakhot、flying、14, 21–22 | OCR 誤植 |
+| v33 註 | `1С 5:6-8` | 林前 5:6–8 | 西里爾字母誤植 |
+| v44 註 | `lie owned`、`ludakhah` | he owned、halakhah | OCR 誤植 |
+| v52 註 | `9:16-I7&N` | 9:16–17 及註 | OCR 誤植 |
+| v55 註 | `lhat`、`( U8-25&NN` | that、1:18–25 及註 | OCR 誤植 |
+
+## 042 馬太福音 第 14 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v1 註 | `ruled 0V« ЙЯ`、`wuli our d Ins на ruling` | ruled over it、with one of his sons ruling | OCR 亂碼 |
+| v12 註 | `carne`、`whal`、`loo late`、`I before` | came、what、too late、before | OCR 誤植 |
+| v19 註 | `hi eyes`、`Mk6:41`、`todaj`、`concen trate`、`th<`、`secondar)` | his eyes、可 6:41、today、concentrate、the、secondary | OCR 誤植 |
+| v19 註 | `evloged`、`evcharisto` | eulogēsen、eucharistō | OCR 誤植 |
+
+## 043 馬太福音 第 15 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v28 註 | `(reat` | treat | OCR 誤植 |
+| v28 註 | `会把消息` | 會把消息 | 簡繁誤植 |
