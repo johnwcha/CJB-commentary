@@ -134,3 +134,16 @@
 | v28 註 | `1С 2:15`、`Ro I:24-28&N` | 林前 2:15、羅 1:24–28 及註 | 西里爾字母與 OCR 誤植 |
 | v31 註 | `sefer-k 'rimt` | sefer-k'ritut | OCR 誤植 |
 | v47 註 | `agoy` | a goy | OCR 誤植 |
+
+## 034 馬太福音 第 6 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v7 註 | `simplisti-cally`、`Chapter 111` | simplistically、Chapter III | OCR 誤植 |
+| v7 註 | `tradi lions` | traditions | OCR 誤植 |
+| v13 註 | `Avinu sh 'haShammayim`、`/Caddish` | Avinu sh'haShamayim、Kaddish | OCR 誤植 |
+| v13 註 | `Kiddushin 81 a` | 81a | 空格誤植 |
+| v30 註 | `В must`、`kol sh 'khen` | B must、kol sh'khen | 西里爾字母與 OCR 誤植 |
+| v30 註 | `1С 12:22; 2C 3:9,11; Pp 2:12; Pm 16; MJ 9:14,10:29,12:25` | 林前 12:22；林後 3:9、11；腓 2:12；門 16；來 9:14、10:29、12:25 | 西里爾字母與縮寫誤植 |
+| v30 註 | `Encyclopedia Judaic a`、`middol` | Encyclopedia Judaica、middot | OCR 誤植 |
+| v34 註 | `tzarol`、`tsuris ` | tzarot、tsuris | OCR 誤植 |
