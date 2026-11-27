@@ -333,3 +333,27 @@
 | v31 註 | `1С 15:52&N` | 林前 15:52 及註 | 西里爾字母誤植 |
 | v32 註 | `С А 92119` | CA 92119 | 西里爾字母誤植 |
 | v34 註 | `ё genea avte`、`Annies`、`bora` | hē genea hautē、Armies、born | OCR 誤植 |
+
+## 054 馬太福音 第 26 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v2 註 | `xe udat-siyum` | se'udat-siyum | OCR 誤植 |
+| v24 註 | `Spaton`、`Mt21:42` | Spat upon、太 21:42 | OCR 誤植 |
+| v24 註 | `1С 11:4-6`、`1 Ке 3:18` | 林前 11:4–6、彼前 3:18 | 西里爾字母誤植 |
+| v28 註 | `Genii les`、`wilhin`、`;imJ` | Gentiles、within、and | OCR 亂碼 |
+
+## 055 馬太福音 第 27 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v9 註 | `Yirmiyahu` | Yirmeyahu | 拼寫統一 |
+| v51 註 | `parokhet` | parokhet | 保留原拼寫 |
+| v66 註 | 五節經文遺漏 | 依後版補入 | 原書印刷缺漏 |
+
+## 056 馬太福音 第 28 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v19 註 | `Ihe Jewish nation` | the Jewish nation | OCR 誤植 |
+| v19 註 | `Adortai`、`die formula` | Adonai、the formula | OCR 誤植 |
