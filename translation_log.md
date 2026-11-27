@@ -383,3 +383,22 @@
 | v16 註 | `erga nomou`、`upo потоп` | erga nomou、hupo nomon | OCR 與西里爾字母誤植 |
 | v19 註 | `Рог` | For | 西里爾字母誤植 |
 | v1 註 | `1С 9:6` | 林前 9:6 | 西里爾字母誤植 |
+
+## 加拉太書 第 3 章（185）
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v1 註 | `Judaizxrs`、`Mt IO:38N` | Judaizers、太 10:38 註 | OCR 誤植 |
+| v10 註 | `1С 9:20`、`3:2ObN` | 林前 9:20、3:20b 註 | 西里爾字母與 OCR 誤植 |
+| v17 註 | `OOte`、`upo потоп` | note、hupo nomon | OCR 與西里爾字母誤植 |
+| v23 註 | `thai`、`le-galism`、`expicit`、`8M-13` | that、legalism、explicit、8:1–13 | OCR 誤植 |
+| v28 註 | `colianim`、`To-rah`、`1С 9:21` | cohanim、Torah、林前 9:21 | OCR 與西里爾字母誤植 |
+
+## 加拉太書 第 4 章（186）
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v10 註 | `Rosh-Clwdesh`、`milali`、`Judai/ers` | Rosh-Chodesh、milah、Judaizers | OCR 誤植 |
+| v10 註 | `Bagter`、`П01`、`мшу`、`ianic` | Easter、not、may、Messianic | OCR 與西里爾字母誤植 |
+| v10 註 | `anli-Torah`、`То make a` | anti-Torah、To make a | OCR 誤植 |
+| 全文 | `这`、`样`、`目地` | 這、樣、目的 | 簡繁與錯字 |
