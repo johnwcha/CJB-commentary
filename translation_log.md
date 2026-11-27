@@ -402,3 +402,22 @@
 | v10 註 | `Bagter`、`П01`、`мшу`、`ianic` | Easter、not、may、Messianic | OCR 與西里爾字母誤植 |
 | v10 註 | `anli-Torah`、`То make a` | anti-Torah、To make a | OCR 誤植 |
 | 全文 | `这`、`样`、`目地` | 這、樣、目的 | 簡繁與錯字 |
+
+## 加拉太書 第 5 章（187）
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 全文 | `掃羅` | 保羅（Sha'ul） | 統一依術語表 |
+| v4 註 | `supposedly` | 所謂 | 英文殘留 |
+| v22–26 註 | `(***scanning device is damaged***)` | 【掃描設備損壞，原文缺失】 | 原檔缺頁 |
+
+## 加拉太書 第 6 章（188，原檔英文）
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v13 註 | `upo потоп` | hupo nomon | 西里爾字母誤植 |
+| v24 註 | `Ihe Messiah` | the Messiah | OCR 誤植 |
+| v45 註 | `1л so expounding`、`Mi 5:21-48` | In so expounding、太 5:21–48 | OCR 誤植 |
+| v16 註 | `каГ` | kai | 西里爾字母誤植 |
+| v18 註 | `Дотел` | Amen（阿們） | OCR 亂碼 |
+| 全文 | `掃羅` | 保羅（Sha'ul） | 統一依術語表 |
