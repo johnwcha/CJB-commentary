@@ -243,3 +243,46 @@
 |---|---|---|---|
 | v28 註 | `(reat` | treat | OCR 誤植 |
 | v28 註 | `会把消息` | 會把消息 | 簡繁誤植 |
+
+## 044 馬太福音 第 16 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v13 註 | `I4:3&N` | 14:3 及註 | OCR 誤植 |
+| v17 註 | `loannou`、`p 354` | Ioannou、p. 354 | OCR 誤植 |
+| v18 註 | `Rood` | Flood | OCR 誤植 |
+| v23 註 | `demonizcd`、`leam` | demonized、learn | OCR 誤植 |
+| v24 註 | `Thercsienstadt`、`lo heaven`、`lake up`、`10.38N` | Theresienstadt、to heaven、take up、10:38 註 | OCR 誤植 |
+
+## 045 馬太福音 第 17 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v3 註 | `shown` | shone | OCR 誤植 |
+| v5 註 | `bai-kot` | bat-kol | OCR 誤植 |
+| v9 註 | `lalmidim` | talmidim | OCR 誤植 |
+| v10 註 | `ал extra`、`Eliyahin` | an extra、Eliyahu | 西里爾字母與 OCR 誤植 |
+| v24 註 | `specified!`、`an]` | specified、an | OCR 誤植 |
+
+## 046 馬太福音 第 18 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v3 註 | `strephd` | strephō | OCR 誤植 |
+| v17 註 | `ekklisia`、`ai 1С` | ekklēsia、at 林前 | OCR 與西里爾字母誤植 |
+| v20 註 | `Messianic minyari`、`Malachi3:16`、`rendersjudgment`、`as il` | Messianic minyan、Malachi 3:16、renders judgment、as if | OCR 誤植 |
+
+## 047 馬太福音 第 19 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v9 註 | `wile`、`m«//pr` | wife、matter | OCR 誤植 |
+| v9 註 | `Beit-HUM's`、`Beii-Hillel` | Beit-Hillel's、Beit-Hillel | OCR 誤植 |
+| v9 註 | `1С 7:12—16` | 林前 7:12–16 | 西里爾字母誤植 |
+| v12 註 | `1С 7:l-40` | 林前 7:1–40 | 西里爾字母與 OCR 誤植 |
+
+## 048 馬太福音 第 20 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| v19 註 | `Yn5:l` | 約 5:1 | OCR 誤植 |
