@@ -446,3 +446,18 @@
 | 2:12 註 | `unscripturaJ` | unscriptural | OCR 誤植 |
 | 2:15 註 | `feel`、`il will` | feet、it will | OCR 誤植 |
 | 2:12 註 | `被称为`、`为` | 被稱為、為 | 簡繁誤植 |
+
+## 哥林多前書 第 1–5 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:1 註 | `lhat`、`Ihe`、`Shu'ul` | that、the、Sha'ul | OCR 誤植 |
+| 1:26 註 | `Chrislianity`、`Jcwishly`、`well-bom` | Christianity、Jewishly、well-born | OCR 誤植 |
+| 1:31 註 | `Lei not`、`1 take` | Let not、I take | OCR 誤植 |
+| 3:13 註 | `ofAdonai` | of Adonai | 空格誤植 |
+| 4:7 註 | `Ер 2:8-9` | 弗 2:8–9 | 西里爾字母誤植 |
+| 4:14 註 | `noutheted` | noutheteō | OCR 誤植 |
+| 5:6 註 | `B rakhot` | B'rakhot | OCR 誤植 |
+| 5:8 註 | `ealen`、`thai`、`chametz*` | eaten、that、chametz | OCR 誤植 |
+| 5:8 註 | `whv` | why | OCR 誤植 |
+| 1:26 註 | `他们` | 他們 | 簡繁誤植 |
