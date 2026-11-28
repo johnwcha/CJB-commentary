@@ -619,3 +619,18 @@
 | 3:6 註 | `I Ti` | 提前 | 縮寫誤植 |
 | 3:3 註 | `uncir-cumcised` | uncircumcised | OCR 誤植 |
 | 4:20 註 | `Am«i` | Amen | OCR 誤植 |
+
+## 歌羅西書 第 1–4 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:15 註 | `protdtokos` | prōtotokos | 轉寫誤植 |
+| 1:15 註 | `1С` | 林前 | 西里爾字母誤植 |
+| 2:9 註 | `Uves`、`Bui`、`rale` | lives、But、rule | OCR 誤植 |
+| 2:11 註 | `b rit-milah` | b'rit-milah | OCR 誤植 |
+| 2:16 註 | `lime` | time | OCR 誤植 |
+| 2:22 註 | `Tunakh` | Tanakh | OCR 誤植 |
+| 3:5 註 | `Ко 6` | 羅 6 | 西里爾字母誤植 |
+| 2:20 註 | `Ер` | 弗 | 西里爾字母誤植 |
+| 4:7 註 | `Ер 6:2l` | 弗 6:21 | 西里爾字母／數字誤植 |
+| 4:14 註 | `I Ke` | 彼前 | 縮寫誤植 |
