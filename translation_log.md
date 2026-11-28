@@ -477,3 +477,20 @@
 | 10:11 註 | `acharit-hayumim` | acharit-hayamim | OCR 誤植 |
 | 10:22 註 | `hiio` | 10:23 | OCR 誤植 |
 | 9:20 註 | `alike`、`原文此處截斷` | 兩者、已補全 | 英文殘留與缺頁標示 |
+
+## 哥林多前書 第 11–16 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 11:2 註 | `carefulJy` | carefully | OCR 誤植 |
+| 11:2 註 | `1:10—1 l&N` | 1:10–11 及註 | OCR 誤植 |
+| 12:8 註 | `Torah` 等 | 保留 | — |
+| 14:34 註 | `seell:3-15&NN` | 見 11:3–15 及註 | OCR 誤植 |
+| 15:3 註 | `你们的罪孽使你们与神隔绝` | 你們的罪孽使你們與神隔絕 | 簡繁誤植 |
+| 15:19 註 | `好处` | 好處 | 簡繁誤植 |
+| 14:40 註 | `具体` | 具體 | 簡繁誤植 |
+| 15:35 註 | `orclothed` | or clothed | OCR 誤植 |
+| 15:35 註 | `kai v'chomer` | kal v'chomer | OCR 誤植 |
+| 15:52 註 | `suc-cessive`、`triends` | successive、friends | OCR 誤植 |
+| 16:2 註 | `Moiza 'ei-Shabbat` | Motza'ei-Shabbat | OCR 誤植 |
+| 16:22 註 | `transliieration` | transliteration | OCR 誤植 |
