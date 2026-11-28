@@ -1319,3 +1319,15 @@ h1.title {
     color: #444;
   }
 }
+
+.seg button {
+  min-width: 34px;
+  min-height: 28px;
+  padding: 5px 10px;
+  font-size: 0.74rem;
+  touch-action: manipulation;
+}
+
+.seg button[aria-pressed='true'] {
+  font-weight: 500;
+}

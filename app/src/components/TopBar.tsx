@@ -59,11 +59,26 @@ export default function TopBar({
         >
           {bookmarked ? '★' : '☆'}
         </button>
-        <div className="seg" role="group" aria-label={t('language', lang)}>
-          <button className={lang === 'zh' ? 'on' : ''} onClick={() => setLang('zh')}>
+        <div
+          className="seg"
+          role="group"
+          aria-label={lang === 'zh' ? '介面語言（註釋內容為中文）' : 'Interface language (commentary stays Chinese)'}
+          title={lang === 'zh' ? '切換介面語言；註釋內容為中文' : 'Switch interface language; commentary stays Chinese'}
+        >
+          <button
+            type="button"
+            className={lang === 'zh' ? 'on' : ''}
+            aria-pressed={lang === 'zh'}
+            onClick={() => setLang('zh')}
+          >
             中
           </button>
-          <button className={lang === 'en' ? 'on' : ''} onClick={() => setLang('en')}>
+          <button
+            type="button"
+            className={lang === 'en' ? 'on' : ''}
+            aria-pressed={lang === 'en'}
+            onClick={() => setLang('en')}
+          >
             EN
           </button>
         </div>

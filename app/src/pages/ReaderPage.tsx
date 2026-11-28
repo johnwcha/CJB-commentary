@@ -50,6 +50,12 @@ export default function ReaderPage() {
   }, [bookId, meta?.translated])
 
   useEffect(() => {
+    if (!meta) return
+    document.title =
+      lang === 'zh' ? `${meta.zh} ${chapterNum} · CJB 註釋` : `${meta.en} ${chapterNum} · CJB Commentary`
+  }, [meta, chapterNum, lang])
+
+  useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault()

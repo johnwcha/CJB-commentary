@@ -85,7 +85,7 @@ export default function Sidebar({ books, currentBookId, currentChapter, lang, op
                               onClick={onClose}
                             >
                               <span>{t('chapter', lang, { n: c.n })}</span>
-                              <span>{c.sectionCount} 註</span>
+                              <span>{c.sectionCount} {lang === 'zh' ? '註' : 'notes'}</span>
                             </Link>
                           ))}
                         </div>

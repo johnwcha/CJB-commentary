@@ -20,6 +20,10 @@ export default function GlossaryPage() {
   })()
 
   useEffect(() => {
+    document.title = lang === 'zh' ? '術語表 · CJB 註釋' : 'Glossary · CJB Commentary'
+  }, [lang])
+
+  useEffect(() => {
     let alive = true
     import('../generated/glossary.json').then((m) => {
       if (alive) setHtml((m.default as { html: string }).html)

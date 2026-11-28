@@ -51,6 +51,17 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
 
   useEffect(() => setSel(0), [q])
 
+  const displayTitle = (h: SearchHit) => {
+    if (h.href.startsWith('/read/')) {
+      const b = bookById(h.href.split('/')[2])
+      if (b) return `${lang === 'zh' ? b.zh : b.en} ${h.title.slice(b.zh.length).trim()}`
+    }
+    if (h.href === '/glossary') {
+      return `${t('glossary', lang)} · ${h.title.replace(/^術語表\s*·\s*/, '')}`
+    }
+    return h.title
+  }
+
   const go = (i: number) => {
     const hit = hits[i]
     if (!hit) return
@@ -106,7 +117,7 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
                   onMouseEnter={() => setSel(i)}
                   onClick={() => go(i)}
                 >
-                  <div className="rt">{h.title}</div>
+                  <div className="rt">{displayTitle(h)}</div>
                   <div className="rs" dangerouslySetInnerHTML={{ __html: h.snippet }} />
                 </button>
               ))}

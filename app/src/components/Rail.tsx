@@ -55,7 +55,9 @@ export default function Rail({ bookId, chapter, lang, activeV, onJump }: Props) 
           <span>{pct}%</span>
         </div>
         <p className="hint">
-          {t('next', lang)}：{lang === 'zh' ? '腓利門書' : 'Philemon'}
+          {t('next', lang)}
+          {lang === 'zh' ? '：' : ': '}
+          {lang === 'zh' ? '腓利門書' : 'Philemon'}
         </p>
       </div>
     </aside>
