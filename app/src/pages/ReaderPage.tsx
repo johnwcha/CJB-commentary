@@ -6,7 +6,7 @@ import Rail from '../components/Rail'
 import ChapterView from '../components/ChapterView'
 import SearchPalette from '../components/SearchPalette'
 import NotesPanel from '../components/NotesPanel'
-import { bookById, content, loadBook, type BookData } from '../lib/content'
+import { bookById, content, flatChapters, loadBook, type BookData } from '../lib/content'
 import { t } from '../lib/i18n'
 import { isBookmarked, noteCounts, setLast, toggleBookmark, useStore } from '../lib/store'
 import { useMediaQuery } from '../lib/useMediaQuery'
@@ -14,7 +14,7 @@ import { usePrefs } from '../lib/prefs'
 
 export default function ReaderPage() {
   const { bookId = '', chapter: chapterParam = '1' } = useParams()
-  const { lang, setLang, toggleTheme, bumpSize } = usePrefs()
+  const { lang, toggleTheme, bumpSize } = usePrefs()
   const store = useStore()
   const narrow = useMediaQuery('(max-width: 1180px)')
   const meta = bookById(bookId)
@@ -31,6 +31,9 @@ export default function ReaderPage() {
   const mainRef = useRef<HTMLElement>(null)
 
   const chapter = book?.chapters.find((c) => c.n === chapterNum)
+  const flatIndex = flatChapters.findIndex((x) => x.bookId === bookId && x.chapter === chapterNum)
+  const prev = flatIndex > 0 ? flatChapters[flatIndex - 1] : undefined
+  const next = flatIndex >= 0 && flatIndex < flatChapters.length - 1 ? flatChapters[flatIndex + 1] : undefined
   const counts = noteCounts(store, bookId, chapterNum)
   const totalNotes = Object.values(counts).reduce((a, b) => a + b, 0)
 
@@ -143,7 +146,6 @@ export default function ReaderPage() {
             book={meta}
             chapter={chapterNum}
             lang={lang}
-            setLang={setLang}
             toggleTheme={toggleTheme}
             bumpSize={bumpSize}
             onSearch={() => setSearchOpen(true)}
@@ -153,6 +155,8 @@ export default function ReaderPage() {
             onNotes={() => setNotesOpen(true)}
             noteCount={totalNotes}
             onToc={() => setTocOpen(true)}
+            prev={prev}
+            next={next}
           />
           {chapter ? (
             <ChapterView book={meta} chapter={chapter} lang={lang} noteCounts={counts} />

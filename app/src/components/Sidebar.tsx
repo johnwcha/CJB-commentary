@@ -3,6 +3,7 @@ import { content, type BookMeta } from '../lib/content'
 import { groups } from '../lib/content'
 import { t } from '../lib/i18n'
 import { useStore } from '../lib/store'
+import { usePrefs } from '../lib/prefs'
 import type { Lang } from '../lib/prefs'
 
 type Props = {
@@ -17,6 +18,7 @@ type Props = {
 
 export default function Sidebar({ books, currentBookId, currentChapter, lang, open, onClose, onSearch }: Props) {
   const store = useStore()
+  const { setLang } = usePrefs()
   const last = store.last
   const resume =
     last &&
@@ -34,6 +36,29 @@ export default function Sidebar({ books, currentBookId, currentChapter, lang, op
             CJB 註釋
           </Link>
           <div className="sub">Jewish New Testament Commentary</div>
+          <div
+            className="seg brand-lang"
+            role="group"
+            aria-label={lang === 'zh' ? '介面語言（註釋內容為中文）' : 'Interface language (commentary stays Chinese)'}
+            title={lang === 'zh' ? '切換介面語言；註釋內容為中文' : 'Switch interface language; commentary stays Chinese'}
+          >
+            <button
+              type="button"
+              className={lang === 'zh' ? 'on' : ''}
+              aria-pressed={lang === 'zh'}
+              onClick={() => setLang('zh')}
+            >
+              中
+            </button>
+            <button
+              type="button"
+              className={lang === 'en' ? 'on' : ''}
+              aria-pressed={lang === 'en'}
+              onClick={() => setLang('en')}
+            >
+              EN
+            </button>
+          </div>
         </div>
         <div className="side-tools">
           <button className="searchbtn" onClick={onSearch}>

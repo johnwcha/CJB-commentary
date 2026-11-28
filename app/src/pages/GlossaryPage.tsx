@@ -7,7 +7,7 @@ import { t } from '../lib/i18n'
 import { usePrefs } from '../lib/prefs'
 
 export default function GlossaryPage() {
-  const { lang, setLang, toggleTheme } = usePrefs()
+  const { lang, toggleTheme } = usePrefs()
   const [drawer, setDrawer] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
   const [html, setHtml] = useState<string | null>(null)
@@ -67,14 +67,6 @@ export default function GlossaryPage() {
             <Link to={`/read/${last}`}>← {t('back', lang)}</Link>
           </div>
           <div className="top-actions">
-            <div className="seg">
-              <button className={lang === 'zh' ? 'on' : ''} onClick={() => setLang('zh')}>
-                中
-              </button>
-              <button className={lang === 'en' ? 'on' : ''} onClick={() => setLang('en')}>
-                EN
-              </button>
-            </div>
             <button className="tool" onClick={toggleTheme} aria-label={t('theme', lang)}>
               ◐
             </button>

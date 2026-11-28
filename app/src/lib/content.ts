@@ -37,6 +37,10 @@ export const content = catalog
 
 export const bookById = (id: string) => catalog.books.find((b) => b.id === id)
 
+export const flatChapters = catalog.books.flatMap((b) =>
+  b.chapters.map((c) => ({ bookId: b.id, chapter: c.n, abbr: b.abbr, zh: b.zh, en: b.en })),
+)
+
 const bookModules = import.meta.glob<{ default: BookData }>('../generated/books/*.json')
 
 export async function loadBook(id: string): Promise<BookData | undefined> {

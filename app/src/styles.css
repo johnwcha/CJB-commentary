@@ -1331,3 +1331,67 @@ h1.title {
 .seg button[aria-pressed='true'] {
   font-weight: 500;
 }
+
+/* language switch in sidebar */
+.brand {
+  position: relative;
+}
+
+.brand-lang {
+  position: absolute;
+  top: 18px;
+  right: 14px;
+}
+
+.brand-lang button {
+  min-width: 30px;
+  min-height: 26px;
+  padding: 3px 7px;
+  font-size: 0.68rem;
+}
+
+/* chapter pager in top bar */
+.pager {
+  display: flex;
+  border: 1px solid var(--rule);
+  border-radius: 7px;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.pager-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px;
+  font-size: 0.7rem;
+  color: var(--ink-2);
+  text-decoration: none;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+.pager-btn + .pager-btn {
+  border-left: 1px solid var(--rule);
+}
+
+.pager-btn:hover {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.pager-btn.disabled {
+  color: var(--muted);
+  opacity: 0.45;
+  cursor: default;
+}
+
+.pager-label {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1280px) {
+  .pager-label {
+    display: none;
+  }
+}
