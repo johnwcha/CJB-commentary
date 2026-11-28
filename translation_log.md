@@ -562,3 +562,27 @@
 | 10:8 註 | `Bui` | But | OCR 誤植 |
 | 10:6 註 | `alia` | alla | 希臘文轉寫誤植 |
 | 10:8 註 | `couldn 7` | couldn't | OCR 誤植 |
+
+## 羅馬書 第 11–16 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 11:2 註 | `У/VTcite` | JNT 引 | OCR 誤植 |
+| 11:11 註 | `Ycshua` | Yeshua | OCR 誤植 |
+| 11:13 註 | `aniisemitism` | antisemitism | OCR 誤植 |
+| 11:11 註 | `parapiama`、`ptaid` | paraptōma、ptaiō | 希臘文轉寫誤植 |
+| 11:11 註 | `В nation` | as a nation | 西里爾字母誤植 |
+| 11:25 註 | `plerothosin` | plērōthōsin | 轉寫誤植 |
+| 11:26 註 | `Hraelology`、`denned` | Israelology、defined | OCR 誤植 |
+| 11:26 註 | `2C 1:2()` | 林後 1:20 | OCR 誤植 |
+| 12:21 註 | `Sinful draws` | Sha'ul draws | OCR 誤植 |
+| 13:9 註 | `Toruh`、`toearn` | Torah、to earn | OCR 誤植 |
+| 13:9 註 | `5(Л/иг(РгауегЬоок)` | 《Siddur》（祈禱書） | 西里爾字母誤植 |
+| 13:14 註 | `lews`、`thai` | Jews、that | OCR 誤植 |
+| 14:1 註 | `Sha'ut`、`Sinful` | Sha'ul | OCR 誤植 |
+| 14:14 註 | `rum 'ah`、`turn 'ah` | tum'ah | OCR 誤植 |
+| 14:10 註 | `velzer` | yetzer | OCR 誤植 |
+| 15:4 註 | `thep'shat` | the p'shat | OCR 誤植 |
+| 15:27 註 | `Slate of Israel`、`ал obligation` | State of Israel、an obligation | OCR 誤植 |
+| 16:18 註 | `lo think`、`thai` | to think、that | OCR 誤植 |
+| 16:25 註 | `I1:2S` | 11:25 | 經節誤植 |
