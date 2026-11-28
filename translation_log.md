@@ -506,3 +506,16 @@
 | 4:2 註 | `foren-sically`、`IC 7:18bN` | forensically、林前 7:18b 註 | OCR 誤植 |
 | 4:2 註 | `mute` | 削弱 | 英文殘留 |
 | 5:10 註 | `lC 3:8-15` | 林前 3:8–15 | OCR 誤植 |
+
+## 哥林多後書 第 6–13 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 6:3 註 | `1С 9:19` | 林前 9:19 | 西里爾字母誤植 |
+| 8:8 註 | `I Sha'ul's` | Sha'ul's | OCR 誤植 |
+| 9:11 註 | `It Sha'ul urges` | Sha'ul urges | OCR 誤植 |
+| 10:18 註 | `no! dare`、`Al 1С 9:4-19` | not dare、At 林前 9:4–19 | OCR 誤植 |
+| 11:23 註 | `tbe Messiah` | the Messiah | OCR 誤植 |
+| 12:2 註 | `Testameni` | Testament | OCR 誤植 |
+| 10:2 註 | `语气` | 語氣 | 簡繁誤植 |
+| 11:23 註 | `mute` | 削弱 | 英文殘留 |
