@@ -586,3 +586,19 @@
 | 15:27 註 | `Slate of Israel`、`ал obligation` | State of Israel、an obligation | OCR 誤植 |
 | 16:18 註 | `lo think`、`thai` | to think、that | OCR 誤植 |
 | 16:25 註 | `I1:2S` | 11:25 | 經節誤植 |
+
+## 以弗所書 第 1–6 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:7 註 | `word!`、`lutrdsis` | word、lytrōsis | OCR／轉寫誤植 |
+| 1:7 註 | `Ihe` | the | OCR 誤植 |
+| 1:23 註 | `plirdma` | plērōma | 轉寫誤植 |
+| 1:14 註 | `b'rukhotM` | b'rukhoth | OCR 誤植 |
+| 2:11 註 | `Chrisl` | Christ | OCR 誤植 |
+| 2:12 註 | `politea` | politeia | 轉寫誤植 |
+| 2:21 註 | `Yeshuu` | Yeshua | OCR 誤植 |
+| 2:16 註 | `1С` | 林前 | 西里爾字母誤植 |
+| 4:1 註 | `thai` | that | OCR 誤植 |
+| 5:22 註 | `uccept` | accept | OCR 誤植 |
+| 5:25 註 | `ilnul` | third | OCR 誤植 |
