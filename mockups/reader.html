@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CJB 註釋 — 閱讀器 mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2e9; --surface:#fbf8f1; --surface-2:#f1ebdf;
+    --ink:#211d18; --ink-2:#4b443a; --muted:#837a6b;
+    --rule:#ded4c2; --rule-soft:#e8e0d1;
+    --accent:#9d3a2b; --accent-soft:#f0e0d8;
+    --mark:#f3d9a8;
+    --shadow:0 1px 2px rgba(40,30,20,.05),0 12px 32px -12px rgba(40,30,20,.18);
+    --serif:"Noto Serif TC","Songti TC","Iowan Old Style",Georgia,serif;
+    --sans:"Noto Sans TC","PingFang TC",system-ui,-apple-system,sans-serif;
+    --reader:1rem;
+  }
+  html[data-theme="dark"]{
+    --bg:#15130f; --surface:#1c1915; --surface-2:#232019;
+    --ink:#e9e1d3; --ink-2:#c3b8a6; --muted:#94897a;
+    --rule:#332e26; --rule-soft:#2a2620;
+    --accent:#d47762; --accent-soft:#3a241f;
+    --mark:#5a4a25;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 16px 40px -12px rgba(0,0,0,.6);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{
+    background:var(--bg);color:var(--ink);font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+  }
+  button{font-family:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  a{color:inherit}
+  .app{display:grid;grid-template-columns:264px minmax(0,1fr) 312px;height:100vh}
+
+  /* ── sidebar ─────────────────────────────── */
+  .side{border-right:1px solid var(--rule);background:var(--surface);display:flex;flex-direction:column;min-height:0}
+  .brand{padding:22px 20px 14px}
+  .brand .mark{font-family:var(--serif);font-size:1.22rem;font-weight:600;letter-spacing:.04em}
+  .brand .sub{margin-top:5px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .side-tools{display:flex;gap:8px;padding:0 16px 16px}
+  .searchbtn{flex:1;display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--surface-2);color:var(--muted);font-size:.8rem}
+  .searchbtn kbd{margin-left:auto;font-family:var(--sans);font-size:.66rem;border:1px solid var(--rule);border-radius:4px;padding:1px 5px;color:var(--muted)}
+  .iconbtn{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--rule);border-radius:8px;background:var(--surface-2);color:var(--ink-2);font-size:.78rem}
+  .iconbtn:hover,.searchbtn:hover{border-color:var(--muted);color:var(--ink)}
+  .side-scroll{overflow-y:auto;padding:0 10px 28px;min-height:0}
+  .group{margin-top:18px}
+  .group h2{font-family:var(--sans);font-size:.64rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 6px;padding:0 10px}
+  .book{display:flex;align-items:center;gap:8px;width:100%;padding:6px 10px;border-radius:6px;font-size:.86rem;color:var(--ink-2);text-align:left;line-height:1.4}
+  .book:hover{background:var(--surface-2);color:var(--ink)}
+  .book .n{flex:1;font-family:var(--serif)}
+  .book .c{font-size:.66rem;color:var(--muted);font-variant-numeric:tabular-nums}
+  .book[disabled]{color:var(--muted);opacity:.55;cursor:default}
+  .book.active{background:var(--accent-soft);color:var(--accent);font-weight:500}
+  .book.active .c{color:var(--accent);opacity:.8}
+  .dot{width:5px;height:5px;border-radius:50%;background:var(--accent);flex:none}
+  .book[disabled] .dot{background:var(--rule)}
+  .chapters{margin:2px 0 8px 18px;border-left:1px solid var(--rule);padding-left:8px}
+  .chapters a{display:flex;justify-content:space-between;padding:5px 10px;font-size:.8rem;color:var(--muted);border-radius:5px;text-decoration:none}
+  .chapters a:hover{color:var(--ink);background:var(--surface-2)}
+  .chapters a.on{color:var(--accent);font-weight:500}
+  .side-foot{border-top:1px solid var(--rule);padding:12px 20px;font-size:.68rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+  /* ── main ────────────────────────────────── */
+  .main{overflow-y:auto;position:relative;scroll-behavior:smooth}
+  .topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:12px 34px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule-soft)}
+  .crumb{font-size:.74rem;color:var(--muted);display:flex;gap:7px;align-items:center}
+  .crumb b{font-weight:400;color:var(--ink-2)}
+  .top-actions{margin-left:auto;display:flex;align-items:center;gap:6px}
+  .seg{display:flex;border:1px solid var(--rule);border-radius:7px;overflow:hidden}
+  .seg button{padding:5px 9px;font-size:.7rem;color:var(--muted)}
+  .seg button.on{background:var(--ink);color:var(--bg)}
+  .tool{font-size:.72rem;padding:6px 9px;border-radius:7px;color:var(--muted);border:1px solid transparent}
+  .tool:hover{background:var(--surface-2);color:var(--ink);border-color:var(--rule)}
+
+  .sheet{max-width:44rem;margin:0 auto;padding:44px 48px 96px}
+  .kicker{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:500}
+  h1.title{font-family:var(--serif);font-weight:600;font-size:2.05rem;letter-spacing:.02em;margin:.35em 0 .5em;line-height:1.3}
+  .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.72rem;color:var(--muted);padding-bottom:22px;border-bottom:1px solid var(--rule)}
+  .meta a{text-decoration:none;border-bottom:1px solid var(--rule)}
+  .meta a:hover{color:var(--accent);border-color:var(--accent)}
+
+  .section{position:relative;margin-top:34px}
+  .section-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .vref{font-family:var(--sans);font-size:.7rem;font-weight:500;letter-spacing:.06em;color:var(--accent);background:var(--accent-soft);padding:2px 7px;border-radius:4px;font-variant-numeric:tabular-nums}
+  .vrange{font-size:.7rem;color:var(--muted)}
+  .section h3{font-family:var(--serif);font-size:1.02rem;font-weight:600;margin:0 0 12px;color:var(--ink)}
+  .prose p{font-family:var(--serif);font-size:var(--reader);line-height:1.98;margin:0 0 1.05em;text-align:justify;color:var(--ink);font-weight:400}
+  .prose p.lead::first-letter{font-size:1.1em}
+  .prose .term{color:var(--accent);font-weight:500}
+  .prose em{font-style:italic;letter-spacing:.01em}
+  .prose .lat{font-family:"Iowan Old Style",Georgia,serif;font-style:italic}
+  .aside-note{margin:18px 0 22px;padding:12px 16px;background:var(--surface);border-left:2px solid var(--accent);border-radius:0 8px 8px 0;font-family:var(--serif);font-size:.86rem;line-height:1.85;color:var(--ink-2)}
+  .aside-note .lbl{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+  .divider{height:1px;background:var(--rule-soft);margin:44px 0 0}
+  .attrib{font-family:var(--sans);font-size:.7rem;line-height:1.8;color:var(--muted);margin-top:22px}
+
+  /* ── right rail ──────────────────────────── */
+  .rail{border-left:1px solid var(--rule);background:var(--surface);overflow-y:auto;padding:22px 20px 40px}
+  .rail h2{font-family:var(--sans);font-size:.64rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  .toc{list-style:none;margin:0 0 26px;padding:0}
+  .toc a{display:flex;gap:8px;padding:6px 8px;border-radius:5px;text-decoration:none;font-size:.79rem;color:var(--ink-2);line-height:1.5}
+  .toc a span{color:var(--muted);font-size:.7rem;font-variant-numeric:tabular-nums;padding-top:1px}
+  .toc a:hover{background:var(--surface-2);color:var(--ink)}
+  .toc a.on{background:var(--surface-2);color:var(--accent)}
+  .rail-block{margin-bottom:26px}
+  .note{background:var(--bg);border:1px solid var(--rule-soft);border-radius:8px;padding:10px 12px;margin-bottom:8px;font-size:.78rem;line-height:1.7;color:var(--ink-2)}
+  .note .src{display:block;font-size:.62rem;color:var(--accent);letter-spacing:.06em;margin-bottom:3px}
+  .note .when{display:block;margin-top:6px;font-size:.6rem;color:var(--muted)}
+  .composer textarea{width:100%;min-height:64px;resize:vertical;background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:8px 10px;font-family:var(--sans);font-size:.78rem;line-height:1.6;color:var(--ink)}
+  .composer textarea::placeholder{color:var(--muted)}
+  .composer .row{display:flex;align-items:center;gap:8px;margin-top:6px}
+  .btn{font-size:.72rem;padding:5px 12px;border-radius:6px;background:var(--accent);color:#fff;font-weight:500}
+  .btn.ghost{background:none;color:var(--muted);border:1px solid var(--rule)}
+  .btn:hover{filter:brightness(1.05)}
+  .rail .hint{font-size:.66rem;color:var(--muted);line-height:1.6}
+  .progress{margin-top:8px;height:4px;border-radius:2px;background:var(--surface-2);overflow:hidden}
+  .progress i{display:block;height:100%;width:44%;background:var(--accent);border-radius:2px}
+  .stat{display:flex;justify-content:space-between;font-size:.68rem;color:var(--muted);margin-top:6px}
+
+  /* ── search palette ──────────────────────── */
+  .scrim{position:fixed;inset:0;background:rgba(24,20,15,.42);backdrop-filter:blur(3px);display:none;z-index:40;align-items:flex-start;justify-content:center;padding-top:11vh}
+  .scrim.open{display:flex}
+  .palette{width:min(620px,92vw);background:var(--surface);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;animation:rise .18s ease}
+  @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .p-input{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--rule-soft)}
+  .p-input input{flex:1;border:0;background:none;font-size:1rem;color:var(--ink);font-family:var(--sans);outline:none}
+  .p-input input::placeholder{color:var(--muted)}
+  .p-input kbd{font-family:var(--sans);font-size:.64rem;border:1px solid var(--rule);border-radius:4px;padding:2px 5px;color:var(--muted)}
+  .p-body{max-height:52vh;overflow-y:auto;padding:6px}
+  .p-group{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:10px 12px 4px}
+  .result{display:block;width:100%;text-align:left;padding:9px 12px;border-radius:8px}
+  .result:hover,.result.sel{background:var(--surface-2)}
+  .result .rt{font-size:.82rem;color:var(--ink);font-family:var(--serif)}
+  .result .rs{font-size:.72rem;color:var(--muted);margin-top:3px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .result mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
+  .p-foot{display:flex;gap:14px;padding:8px 16px;border-top:1px solid var(--rule-soft);font-size:.64rem;color:var(--muted)}
+  .p-foot span b{font-weight:500;color:var(--ink-2);border:1px solid var(--rule);border-radius:3px;padding:0 4px;margin-right:4px}
+
+  /* lang switching */
+  [data-lang="en"] .zh{display:none}
+  [data-lang="zh"] .en{display:none}
+  html[data-lang="en"] .side,html[data-lang="en"] .rail,html[data-lang="en"] .topbar{font-family:var(--sans)}
+
+  @media (max-width:1180px){ .app{grid-template-columns:248px minmax(0,1fr)} .rail{display:none} }
+  @media (max-width:860px){ .app{grid-template-columns:1fr} .side{display:none} .sheet{padding:32px 24px 80px} }
+</style>
+</head>
+<body data-lang="zh">
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="side">
+    <div class="brand">
+      <div class="mark">CJB 註釋</div>
+      <div class="sub">Jewish New Testament Commentary</div>
+    </div>
+    <div class="side-tools">
+      <button class="searchbtn" onclick="openPalette()">
+        <span>⌕</span><span class="zh">搜尋全書</span><span class="en">Search</span><kbd>⌘K</kbd>
+      </button>
+      <button class="iconbtn" onclick="toggleTheme()" title="Theme">◐</button>
+    </div>
+    <div class="side-scroll">
+      <div class="group">
+        <h2><span class="zh">福音書</span><span class="en">Gospels</span></h2>
+        <button class="book"><i class="dot"></i><span class="n">馬太福音</span><span class="c">28</span></button>
+        <button class="book" disabled><i class="dot"></i><span class="n">馬可福音</span><span class="c">16</span></button>
+        <button class="book" disabled><i class="dot"></i><span class="n">路加福音</span><span class="c">24</span></button>
+        <button class="book" disabled><i class="dot"></i><span class="n">約翰福音</span><span class="c">21</span></button>
+      </div>
+      <div class="group">
+        <h2><span class="zh">保羅書信</span><span class="en">Pauline Letters</span></h2>
+        <button class="book"><i class="dot"></i><span class="n">羅馬書</span><span class="c">16</span></button>
+        <button class="book"><i class="dot"></i><span class="n">哥林多前書</span><span class="c">16</span></button>
+        <button class="book"><i class="dot"></i><span class="n">哥林多後書</span><span class="c">13</span></button>
+        <button class="book"><i class="dot"></i><span class="n">加拉太書</span><span class="c">6</span></button>
+        <button class="book"><i class="dot"></i><span class="n">以弗所書</span><span class="c">6</span></button>
+        <button class="book"><i class="dot"></i><span class="n">腓立比書</span><span class="c">4</span></button>
+        <button class="book"><i class="dot"></i><span class="n">歌羅西書</span><span class="c">4</span></button>
+        <button class="book"><i class="dot"></i><span class="n">帖撒羅尼迦前書</span><span class="c">5</span></button>
+        <button class="book"><i class="dot"></i><span class="n">帖撒羅尼迦後書</span><span class="c">3</span></button>
+        <button class="book"><i class="dot"></i><span class="n">提摩太前書</span><span class="c">6</span></button>
+        <button class="book"><i class="dot"></i><span class="n">提摩太後書</span><span class="c">4</span></button>
+        <button class="book active"><i class="dot"></i><span class="n">提多書</span><span class="c">3</span></button>
+        <div class="chapters">
+          <a href="#s1" class="on"><span>第 1 章</span><span>12 註</span></a>
+          <a href="#"><span>第 2 章</span><span>6 註</span></a>
+          <a href="#"><span>第 3 章</span><span>4 註</span></a>
+        </div>
+        <button class="book" disabled><i class="dot"></i><span class="n">腓利門書</span><span class="c">1</span></button>
+      </div>
+      <div class="group">
+        <h2><span class="zh">一般書信</span><span class="en">General Letters</span></h2>
+        <button class="book" disabled><i class="dot"></i><span class="n">希伯來書</span><span class="c">13</span></button>
+        <button class="book" disabled><i class="dot"></i><span class="n">雅各書</span><span class="c">5</span></button>
+        <button class="book" disabled><i class="dot"></i><span class="n">彼得前書</span><span class="c">5</span></button>
+        <button class="book" disabled><i class="dot"></i><span class="n">彼得後書</span><span class="c">3</span></button>
+        <button class="book" disabled><i class="dot"></i><span class="n">約翰一書</span><span class="c">5</span></button>
+        <button class="book" disabled><i class="dot"></i><span class="n">啟示錄</span><span class="c">22</span></button>
+      </div>
+    </div>
+    <div class="side-foot">
+      <span>114 / 260 <span class="zh">章</span><span class="en">ch.</span></span>
+      <span>v0.1 mockup</span>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="topbar">
+      <div class="crumb">
+        <span class="zh">新約</span><span class="en">New Testament</span><span>›</span>
+        <span class="zh">保羅書信</span><span class="en">Pauline Letters</span><span>›</span>
+        <b><span class="zh">提多書</span><span class="en">Titus</span></b>
+      </div>
+      <div class="top-actions">
+        <div class="seg" role="group" aria-label="Language">
+          <button class="on" onclick="setLang('zh',this)">中</button>
+          <button onclick="setLang('en',this)">EN</button>
+        </div>
+        <button class="tool" onclick="font(-1)">A−</button>
+        <button class="tool" onclick="font(1)">A+</button>
+        <button class="tool" onclick="openPalette()"><span class="zh">搜尋</span><span class="en">Search</span> ⌘K</button>
+      </div>
+    </div>
+
+    <article class="sheet">
+      <div class="kicker"><span class="zh">保羅書信 · 第 19 卷</span><span class="en">Pauline Letters · Book 19</span></div>
+      <h1 class="title"><span class="zh">提多書 · 第 1 章</span><span class="en">Titus · Chapter 1</span></h1>
+      <div class="meta">
+        <span>kifakz.github.io/eng/bible/stern</span>
+        <span>12 <span class="zh">段註釋</span><span class="en">notes</span></span>
+        <span>2,803 <span class="zh">字</span><span class="en">chars</span></span>
+        <a href="#"><span class="zh">術語表</span><span class="en">Glossary</span></a>
+      </div>
+
+      <section class="section" id="s1">
+        <div class="section-head"><span class="vref">1:1–4</span><span class="vrange"><span class="zh">問安與使命</span><span class="en">Greeting and mission</span></span></div>
+        <div class="prose">
+          <p class="lead"><span class="zh">「使者奉派在神的選民中，促進那引向敬虔的信靠和真理的知識」；這在羅 1:5 稱為「以信靠為根基的順服」。</span><span class="en">“An emissary sent to promote… the trust and knowledge of truth which lead to godliness” — called “trust-grounded obedience” at Romans 1:5.</span></p>
+          <p><span class="zh"><span class="term">神的選民。</span>見西 3:12 註。</span><span class="en"><span class="term">God’s chosen people.</span> See Colossians 3:12N.</span></p>
+          <p><span class="zh"><span class="term">神決不能說謊</span>（比較民 23:19），與第 10–16 節的假教師對比。論這些經文其餘部分，見提後 1:9–11 各註。</span><span class="en"><span class="term">God, who does not lie</span> (compare Numbers 23:19), in contrast with the false teachers of vv. 10–16. On the rest of these verses, see 2 Timothy 1:9–11&amp;NN.</span></p>
+        </div>
+        <div class="aside-note">
+          <span class="lbl"><span class="zh">譯註</span><span class="en">Translator’s note</span></span>
+          <span class="zh">在第 3 節，稱為我們救主的是神；這裡卻是彌賽亞耶穌。這是新約用迂迴語言凸顯耶穌神性的典型方式。</span>
+          <span class="en">In v. 3 it is God who is called our Deliverer; here it is the Messiah Yeshua — typical of how the New Testament highlights Yeshua’s divinity with roundabout language.</span>
+        </div>
+        <div class="prose">
+          <p><span class="zh">提多是保羅的外邦同工，曾陪他上耶路撒冷（加 2:1–3），並執行各樣任務（林後 2:13，7:6–8:23，12:18；提後 4:10）。</span><span class="en">Titus was a Gentile co-worker of Sha’ul’s who accompanied him to Jerusalem (Galatians 2:1–3) and carried out various assignments (2 Corinthians 2:13; 7:6–8:23; 12:18; 2 Timothy 4:10).</span></p>
+        </div>
+      </section>
+
+      <section class="section" id="s2">
+        <div class="section-head"><span class="vref">1:5–9</span><span class="vrange"><span class="zh">長老的資格</span><span class="en">Qualifications of leaders</span></span></div>
+        <div class="prose">
+          <p><span class="zh"><span class="term">一個妻子的丈夫</span>，或「忠於妻子」。見提前 3:2 註。<span class="term">兒女也是信主的</span>。這要求不是領袖必須有兒女，而是若他有，他們當是信徒（見提前 3:4–5 及註）。然而這裡的標準比提摩太書更嚴：他的兒女不僅要「凡事端莊順服他」，更要（字面）「有信心」。</span><span class="en"><span class="term">Husband to one wife</span>, or “faithful to his wife.” See 1 Timothy 3:2N. <span class="term">With believing children.</span> The requirement is not that a leader have children, but that if he has children they be believers (see 1 Timothy 3:4–5&amp;N). The criterion here is stronger than in the letter to Timothy.</span></p>
+          <p><span class="zh"><span class="term">健全的教導</span>不應只把資料從一個頭腦轉到另一個頭腦，而應勸勉、鼓勵。</span><span class="en"><span class="term">Sound teaching</span> should not merely transfer data from head to head; it should exhort and encourage.</span></p>
+        </div>
+      </section>
+
+      <section class="section" id="s3">
+        <div class="section-head"><span class="vref">1:10–14</span><span class="vrange"><span class="zh">割禮派的假教師</span><span class="en">The Circumcision faction</span></span></div>
+        <div class="prose">
+          <p><span class="zh"><span class="term">割禮派</span>。這既不是彌賽亞猶太人的同義詞，也不是非彌賽亞猶太人的同義詞。反之，如加拉太一樣，它指一個包括外邦人和猶太人的群體，其特徵是主張給外邦信徒行割禮。保羅對他們毫不妥協，因為他們的主張在關乎外邦人的事上否定福音。</span><span class="en"><span class="term">The Circumcision faction.</span> This is not a synonym either for Messianic Jews or for non-Messianic Jews. Rather, it denotes a group which included Gentiles as well as Jews, whose distinctive was that they favored circumcising Gentile believers.</span></p>
+          <p><span class="zh">假教師究竟如何牟取不義之財，不得而知；然而在古代世界，克里特人以貪婪和其他負面品質出名，正如他們自己的先知、公元前六世紀克諾索斯的 <span class="lat">Epimenides</span> 所說。</span><span class="en">Exactly how the false teachers might have made dishonest gain is not clear; however, in the ancient world Cretans were known for their avariciousness, as one of their own prophets said, <span class="lat">Epimenides</span> of Cnossos, in the 6th century B.C.E.</span></p>
+        </div>
+      </section>
+
+      <section class="section" id="s4">
+        <div class="section-head"><span class="vref">1:15–16</span><span class="vrange"><span class="zh">潔淨與言行</span><span class="en">Purity and practice</span></span></div>
+        <div class="prose">
+          <p><span class="zh">這似乎是彌賽亞猶太人在新約光照下確立妥拉性質時，當考慮的關鍵經文。「凡事都潔淨」的含義，是要廢除成文和口傳妥拉中的 <span class="lat">taharot</span>（「禮儀潔淨」）律法嗎？還是只作比喻應用？</span><span class="en">This seems a key verse for Messianic Jews to take into account when establishing the nature of Torah in the light of the New Testament. Is “Everything is pure” to do away with the laws of <span class="lat">taharot</span>?</span></p>
+          <p><span class="zh"><span class="term">他們自稱認識神，行事卻否認祂。</span>（我七年級老師 Uphoff 太太把這諺語深印在全班記憶中：「你是什麼，說得太大聲，我聽不見你說什麼。」）</span><span class="en"><span class="term">They claim to know God, but with their actions they deny him.</span> (My seventh-grade teacher, Mrs. Uphoff, imprinted on the class: “What you are speaks so loudly I can’t hear what you say.”)</span></p>
+        </div>
+        <div class="divider"></div>
+        <p class="attrib"><span class="zh">譯自 David H. Stern, <em>Jewish New Testament Commentary</em>（JNT）提多書第 1 章。本譯文供個人研讀使用；權利屬原作者與權利人。</span><span class="en">Translated from David H. Stern, <em>Jewish New Testament Commentary</em>, Titus 1. For personal study; rights remain with the author and rights holders.</span></p>
+      </section>
+    </article>
+  </main>
+
+  <!-- RAIL -->
+  <aside class="rail">
+    <div class="rail-block">
+      <h2><span class="zh">本章導覽</span><span class="en">On this page</span></h2>
+      <ul class="toc">
+        <li><a href="#s1" class="on"><span>1:1</span><span class="zh">問安與使命</span><span class="en">Greeting</span></a></li>
+        <li><a href="#s2"><span>1:5</span><span class="zh">長老的資格</span><span class="en">Leaders</span></a></li>
+        <li><a href="#s3"><span>1:10</span><span class="zh">割禮派的假教師</span><span class="en">Circumcision faction</span></a></li>
+        <li><a href="#s4"><span>1:15</span><span class="zh">潔淨與言行</span><span class="en">Purity</span></a></li>
+      </ul>
+    </div>
+
+    <div class="rail-block">
+      <h2><span class="zh">我的筆記</span><span class="en">My notes</span></h2>
+      <div id="notes">
+        <div class="note"><span class="src">1:12</span><span class="zh">Epimenides 引文——保羅引用詩人作證，不等於背書全部內容。</span><span class="en">Epimenides quote — citing a poet as witness is not endorsing everything.</span><span class="when">11 月 27 日</span></div>
+        <div class="note"><span class="src">1:15</span><span class="zh">與羅 14 對讀：潔淨的「優先次序」讀法。</span><span class="en">Read with Romans 14: the “priorities” reading of purity.</span><span class="when">11 月 27 日</span></div>
+      </div>
+      <div class="composer">
+        <textarea id="noteInput" placeholder="在 1:16 寫一則筆記…"></textarea>
+        <div class="row"><button class="btn" onclick="addNote()"><span class="zh">儲存筆記</span><span class="en">Save note</span></button><button class="btn ghost" onclick="exportNotes()"><span class="zh">匯出</span><span class="en">Export</span></button></div>
+      </div>
+      <p class="hint" style="margin-top:10px"><span class="zh">筆記儲存在此裝置，可匯出 JSON 備份。</span><span class="en">Notes stay on this device; export JSON to back up.</span></p>
+    </div>
+
+    <div class="rail-block">
+      <h2><span class="zh">翻譯進度</span><span class="en">Progress</span></h2>
+      <div class="progress"><i></i></div>
+      <div class="stat"><span>114 / 260</span><span>44%</span></div>
+      <p class="hint" style="margin-top:8px"><span class="zh">下一卷：腓利門書</span><span class="en">Next: Philemon</span></p>
+    </div>
+  </aside>
+</div>
+
+<!-- SEARCH PALETTE -->
+<div class="scrim" id="scrim" onclick="if(event.target===this)closePalette()">
+  <div class="palette" role="dialog" aria-label="Search">
+    <div class="p-input">
+      <span style="color:var(--muted)">⌕</span>
+      <input id="q" placeholder="搜尋註釋、術語、經節…" oninput="filterResults()" autocomplete="off">
+      <kbd>ESC</kbd>
+    </div>
+    <div class="p-body" id="results">
+      <div class="p-group"><span class="zh">提多書</span><span class="en">Titus</span></div>
+      <button class="result sel"><div class="rt">1:15 · <span class="zh">潔淨與妥拉</span><span class="en">Purity and Torah</span></div><div class="rs"><span class="zh">「凡事都潔淨」的含義，是要廢除成文和口傳妥拉中的 <mark>taharot</mark> 律法嗎？</span><span class="en">Is “Everything is pure” to do away with the laws of <mark>taharot</mark>?</span></div></button>
+      <button class="result"><div class="rt">1:10 · <span class="zh">割禮派</span><span class="en">Circumcision faction</span></div><div class="rs"><span class="zh">這既不是彌賽亞猶太人的同義詞，也不是非彌賽亞猶太人的同義詞……</span><span class="en">Not a synonym for Messianic Jews or non-Messianic Jews…</span></div></button>
+      <div class="p-group"><span class="zh">羅馬書</span><span class="en">Romans</span></div>
+      <button class="result"><div class="rt">14:14 · <span class="zh">潔淨與軟弱</span><span class="en">Purity and the weak</span></div><div class="rs"><span class="zh">保羅在此處理猶太與外邦信徒同桌的問題……</span><span class="en">Sha’ul addresses table fellowship between Jewish and Gentile believers…</span></div></button>
+      <div class="p-group"><span class="zh">術語表</span><span class="en">Glossary</span></div>
+      <button class="result"><div class="rt"><span class="zh">塔納赫</span><span class="en">Tanakh</span> · <span class="zh">妥拉</span><span class="en">Torah</span></div><div class="rs"><span class="zh">希伯來聖經；「教導、指示」。</span><span class="en">The Hebrew Scriptures; “teaching, instruction.”</span></div></button>
+    </div>
+    <div class="p-foot">
+      <span><b>↑↓</b><span class="zh">選擇</span><span class="en">select</span></span>
+      <span><b>↵</b><span class="zh">開啟</span><span class="en">open</span></span>
+      <span><b>⌘K</b><span class="zh">關閉</span><span class="en">close</span></span>
+    </div>
+  </div>
+</div>
+
+<script>
+  const root=document.documentElement;
+  function toggleTheme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';}
+  function setLang(l,el){document.body.dataset.lang=l;root.lang=l==='zh'?'zh-Hant':'en';
+    el.parentNode.querySelectorAll('button').forEach(b=>b.classList.remove('on'));el.classList.add('on');}
+  function font(d){const cur=parseFloat(getComputedStyle(root).getPropertyValue('--reader'))||1;
+    const next=Math.min(1.25,Math.max(.85,cur+d*.05));root.style.setProperty('--reader',next+'rem');}
+  function openPalette(){document.getElementById('scrim').classList.add('open');setTimeout(()=>document.getElementById('q').focus(),30);}
+  function closePalette(){document.getElementById('scrim').classList.remove('open');}
+  document.addEventListener('keydown',e=>{
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();document.getElementById('scrim').classList.contains('open')?closePalette():openPalette();}
+    if(e.key==='Escape')closePalette();
+  });
+  function filterResults(){const q=document.getElementById('q').value.trim().toLowerCase();
+    document.querySelectorAll('#results .result').forEach(r=>{r.style.display=!q||r.textContent.toLowerCase().includes(q)?'':'none';});}
+  function addNote(){const t=document.getElementById('noteInput');const v=t.value.trim();if(!v)return;
+    const d=document.createElement('div');d.className='note';
+    d.innerHTML='<span class="src">1:16</span><span class="zh"></span><span class="when">剛剛</span>';
+    d.querySelector('.zh').textContent=v;document.getElementById('notes').prepend(d);t.value='';
+    try{const all=JSON.parse(localStorage.getItem('cjb.notes')||'[]');all.push({ref:'1:16',text:v,at:Date.now()});localStorage.setItem('cjb.notes',JSON.stringify(all));}catch(e){}}
+  function exportNotes(){try{const all=JSON.parse(localStorage.getItem('cjb.notes')||'[]');
+    const blob=new Blob([JSON.stringify(all,null,2)],{type:'application/json'});const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);a.download='cjb-notes.json';a.click();}catch(e){}}
+</script>
+</body>
+</html>

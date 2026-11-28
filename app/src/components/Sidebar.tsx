@@ -1,0 +1,95 @@
+import { Link } from 'react-router-dom'
+import { content, type Book } from '../lib/content'
+import { groups } from '../lib/content'
+import { t } from '../lib/i18n'
+import type { Lang } from '../lib/prefs'
+
+type Props = {
+  books: Book[]
+  currentBookId?: string
+  currentChapter?: number
+  lang: Lang
+  open: boolean
+  onClose: () => void
+  onSearch: () => void
+}
+
+export default function Sidebar({ books, currentBookId, currentChapter, lang, open, onClose, onSearch }: Props) {
+  return (
+    <>
+      <div className={`drawer-scrim ${open ? 'open' : ''}`} onClick={onClose} />
+      <aside className={`side ${open ? 'open' : ''}`}>
+        <div className="brand">
+          <Link to="/" className="mark" onClick={onClose}>
+            CJB 註釋
+          </Link>
+          <div className="sub">Jewish New Testament Commentary</div>
+        </div>
+        <div className="side-tools">
+          <button className="searchbtn" onClick={onSearch}>
+            <span aria-hidden>⌕</span>
+            <span>{t('search', lang)}</span>
+            <kbd>⌘K</kbd>
+          </button>
+        </div>
+        <div className="side-scroll">
+          {groups.map((g) => {
+            const list = books.filter((b) => b.group === g.id)
+            if (!list.length) return null
+            return (
+              <div className="group" key={g.id}>
+                <h2>{lang === 'zh' ? g.zh : g.en}</h2>
+                {list.map((b) =>
+                  b.translated ? (
+                    <div key={b.id}>
+                      <Link
+                        to={`/read/${b.id}/1`}
+                        className={`book ${b.id === currentBookId ? 'active' : ''}`}
+                        onClick={onClose}
+                      >
+                        <i className="dot" />
+                        <span className="n">{lang === 'zh' ? b.zh : b.en}</span>
+                        <span className="c">{b.chapters.length}</span>
+                      </Link>
+                      {b.id === currentBookId && (
+                        <div className="chapters">
+                          {b.chapters.map((c) => (
+                            <Link
+                              key={c.n}
+                              to={`/read/${b.id}/${c.n}`}
+                              className={c.n === currentChapter ? 'on' : ''}
+                              onClick={onClose}
+                            >
+                              <span>{t('chapter', lang, { n: c.n })}</span>
+                              <span>{c.sections.length} 註</span>
+                            </Link>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  ) : (
+                    <button key={b.id} className="book" disabled title={t('untranslated', lang)}>
+                      <i className="dot" />
+                      <span className="n">{lang === 'zh' ? b.zh : b.en}</span>
+                      <span className="c">{b.chapterCount}</span>
+                    </button>
+                  ),
+                )}
+              </div>
+            )
+          })}
+        </div>
+        <div className="side-foot">
+          <span>
+            {contentStats()} <span>{lang === 'zh' ? '章' : 'ch.'}</span>
+          </span>
+          <span>v0.1</span>
+        </div>
+      </aside>
+    </>
+  )
+}
+
+function contentStats() {
+  return `${content.stats.translated} / ${content.stats.total}`
+}

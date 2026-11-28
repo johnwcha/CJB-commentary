@@ -1,0 +1,138 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { marked } from 'marked'
+
+const here = path.dirname(fileURLToPath(import.meta.url))
+const zhDir = path.resolve(here, '../../zh')
+const outFile = path.resolve(here, '../src/generated/content.json')
+
+marked.setOptions({ gfm: true, breaks: false })
+
+const BOOKS = [
+  { id: 'matthew', zh: '馬太福音', en: 'Matthew', abbr: '太', group: 'gospels', order: 1, chapterCount: 28, first: 3, restStart: 30 },
+  { id: 'mark', zh: '馬可福音', en: 'Mark', abbr: '可', group: 'gospels', order: 2, chapterCount: 16 },
+  { id: 'luke', zh: '路加福音', en: 'Luke', abbr: '路', group: 'gospels', order: 3, chapterCount: 24 },
+  { id: 'john', zh: '約翰福音', en: 'John', abbr: '約', group: 'gospels', order: 4, chapterCount: 21 },
+  { id: 'acts', zh: '使徒行傳', en: 'Acts', abbr: '徒', group: 'history', order: 5, chapterCount: 28 },
+  { id: 'romans', zh: '羅馬書', en: 'Romans', abbr: '羅', group: 'pauline', order: 6, chapterCount: 16, first: 8, restStart: 142 },
+  { id: '1corinthians', zh: '哥林多前書', en: '1 Corinthians', abbr: '林前', group: 'pauline', order: 7, chapterCount: 16, first: 9, restStart: 157 },
+  { id: '2corinthians', zh: '哥林多後書', en: '2 Corinthians', abbr: '林後', group: 'pauline', order: 8, chapterCount: 13, first: 10, restStart: 172 },
+  { id: 'galatians', zh: '加拉太書', en: 'Galatians', abbr: '加', group: 'pauline', order: 9, chapterCount: 6, first: 11, restStart: 184 },
+  { id: 'ephesians', zh: '以弗所書', en: 'Ephesians', abbr: '弗', group: 'pauline', order: 10, chapterCount: 6, first: 12, restStart: 189 },
+  { id: 'philippians', zh: '腓立比書', en: 'Philippians', abbr: '腓', group: 'pauline', order: 11, chapterCount: 4, first: 13, restStart: 194 },
+  { id: 'colossians', zh: '歌羅西書', en: 'Colossians', abbr: '西', group: 'pauline', order: 12, chapterCount: 4, first: 14, restStart: 197 },
+  { id: '1thessalonians', zh: '帖撒羅尼迦前書', en: '1 Thessalonians', abbr: '帖前', group: 'pauline', order: 13, chapterCount: 5, first: 15, restStart: 200 },
+  { id: '2thessalonians', zh: '帖撒羅尼迦後書', en: '2 Thessalonians', abbr: '帖後', group: 'pauline', order: 14, chapterCount: 3, first: 16, restStart: 204 },
+  { id: '1timothy', zh: '提摩太前書', en: '1 Timothy', abbr: '提前', group: 'pauline', order: 15, chapterCount: 6, first: 17, restStart: 206 },
+  { id: '2timothy', zh: '提摩太後書', en: '2 Timothy', abbr: '提後', group: 'pauline', order: 16, chapterCount: 4, first: 18, restStart: 211 },
+  { id: 'titus', zh: '提多書', en: 'Titus', abbr: '多', group: 'pauline', order: 17, chapterCount: 3, first: 19, restStart: 214 },
+  { id: 'philemon', zh: '腓利門書', en: 'Philemon', abbr: '門', group: 'pauline', order: 18, chapterCount: 1 },
+  { id: 'hebrews', zh: '希伯來書', en: 'Hebrews', abbr: '來', group: 'general', order: 19, chapterCount: 13 },
+  { id: 'james', zh: '雅各書', en: 'James', abbr: '雅', group: 'general', order: 20, chapterCount: 5 },
+  { id: '1peter', zh: '彼得前書', en: '1 Peter', abbr: '彼前', group: 'general', order: 21, chapterCount: 5 },
+  { id: '2peter', zh: '彼得後書', en: '2 Peter', abbr: '彼後', group: 'general', order: 22, chapterCount: 3 },
+  { id: '1john', zh: '約翰一書', en: '1 John', abbr: '約一', group: 'general', order: 23, chapterCount: 5 },
+  { id: '2john', zh: '約翰二書', en: '2 John', abbr: '約二', group: 'general', order: 24, chapterCount: 1 },
+  { id: '3john', zh: '約翰三書', en: '3 John', abbr: '約三', group: 'general', order: 25, chapterCount: 1 },
+  { id: 'jude', zh: '猶大書', en: 'Jude', abbr: '猶', group: 'general', order: 26, chapterCount: 1 },
+  { id: 'revelation', zh: '啟示錄', en: 'Revelation', abbr: '啟', group: 'apocalyptic', order: 27, chapterCount: 22 },
+]
+
+const files = fs.readdirSync(zhDir).filter((f) => /^\d{3}_.*\.md$/.test(f))
+
+function findFile(num) {
+  const prefix = String(num).padStart(3, '0') + '_'
+  return files.find((f) => f.startsWith(prefix))
+}
+
+function stripBoilerplate(raw) {
+  let s = raw
+  const footer = s.search(/^\*譯自 David H\. Stern/m)
+  if (footer >= 0) s = s.slice(0, footer)
+  const lines = s.split('\n')
+  const sep = lines.findIndex((l) => l.trim() === '---')
+  if (sep >= 0) lines.splice(0, sep + 1)
+  return lines
+    .filter((l) => {
+      const t = l.trim()
+      if (!t) return true
+      if (t.startsWith('# ')) return false
+      if (t.startsWith('### ')) return false
+      if (/^\*\*第 .+ 章\*\*$/.test(t)) return false
+      if (t.startsWith('*本檔僅含註釋')) return false
+      if (t.startsWith('**術語表：**')) return false
+      if (t === '---') return false
+      return true
+    })
+    .join('\n')
+    .trim()
+}
+
+function plain(html) {
+  return html
+    .replace(/<[^>]+>/g, '')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function parseChapter(file) {
+  const raw = fs.readFileSync(path.join(zhDir, file), 'utf8')
+  const sourceUrl = (raw.match(/^\*\*Source URL:\*\*\s*(\S+)/m) || [])[1] || ''
+  const crawled = (raw.match(/^\*\*Crawled:\*\*\s*(.+)$/m) || [])[1]?.trim() || ''
+  const body = stripBoilerplate(raw).replace(/\(00_glossary\.md\)/g, '(#/glossary)')
+  const parts = body.split(/<!--\s*v(\d+)\s*-->/)
+  const sections = []
+  for (let i = 1; i < parts.length; i += 2) {
+    const v = Number(parts[i])
+    const md = (parts[i + 1] || '').replace(/\n---\s*$/, '').trim()
+    if (!md) continue
+    const html = marked.parse(md, { async: false })
+    const strong = html.match(/<strong>(.*?)<\/strong>/s)
+    const strongText = strong ? plain(strong[1]) : ''
+    const label = strongText && strongText.length <= 22 ? strongText : ''
+    sections.push({ v, label, html, text: plain(html) })
+  }
+  const chars = sections.reduce((n, s) => n + s.text.length, 0)
+  return { sourceUrl, crawled, sections, chars }
+}
+
+const books = BOOKS.map((b) => {
+  const chapters = []
+  if (b.first) {
+    for (let n = 1; n <= b.chapterCount; n++) {
+      const num = n === 1 ? b.first : b.restStart + (n - 2)
+      const file = findFile(num)
+      if (!file) continue
+      const parsed = parseChapter(file)
+      if (!parsed.sections.length) continue
+      chapters.push({ n, file, ...parsed })
+    }
+  }
+  return { ...b, translated: chapters.length > 0, chapters }
+})
+
+const glossaryMd = fs
+  .readFileSync(path.join(zhDir, '00_glossary.md'), 'utf8')
+  .replace(/^# .*\n/, '')
+const glossaryHtml = marked.parse(glossaryMd, { async: false })
+
+const totalTranslated = books.reduce((n, b) => n + b.chapters.length, 0)
+const totalChapters = books.reduce((n, b) => n + b.chapterCount, 0)
+
+const data = {
+  generatedAt: new Date().toISOString(),
+  glossaryHtml,
+  stats: { translated: totalTranslated, total: totalChapters },
+  books,
+}
+
+fs.mkdirSync(path.dirname(outFile), { recursive: true })
+fs.writeFileSync(outFile, JSON.stringify(data))
+console.log(
+  `content: ${totalTranslated}/${totalChapters} chapters, ${books.filter((b) => b.translated).length} books, ${(fs.statSync(outFile).size / 1024).toFixed(0)} KB`,
+)

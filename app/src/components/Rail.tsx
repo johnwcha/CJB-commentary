@@ -1,0 +1,48 @@
+import type { Chapter } from '../lib/content'
+import { content } from '../lib/content'
+import { t } from '../lib/i18n'
+import type { Lang } from '../lib/prefs'
+
+type Props = {
+  chapter: Chapter
+  lang: Lang
+  activeV: number
+  onJump: (v: number) => void
+}
+
+export default function Rail({ chapter, lang, activeV, onJump }: Props) {
+  const pct = Math.round((content.stats.translated / content.stats.total) * 100)
+  return (
+    <aside className="rail">
+      <div className="rail-block">
+        <h2>{t('onThisPage', lang)}</h2>
+        <ul className="toc">
+          {chapter.sections.map((s) => (
+            <li key={s.v}>
+              <button className={s.v === activeV ? 'on' : ''} onClick={() => onJump(s.v)}>
+                <span>{chapter.n}:{s.v}</span>
+                <span className="toc-label">{s.label}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="rail-block">
+        <h2>{t('progress', lang)}</h2>
+        <div className="progress">
+          <i style={{ width: `${pct}%` }} />
+        </div>
+        <div className="stat">
+          <span>
+            {content.stats.translated} / {content.stats.total}
+          </span>
+          <span>{pct}%</span>
+        </div>
+        <p className="hint">
+          {t('next', lang)}：{lang === 'zh' ? '腓利門書' : 'Philemon'}
+        </p>
+      </div>
+    </aside>
+  )
+}

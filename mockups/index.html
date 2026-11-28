@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CJB 註釋 — Mockups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f6f2e9;--surface:#fbf8f1;--ink:#211d18;--ink-2:#4b443a;--muted:#837a6b;--rule:#ded4c2;--accent:#9d3a2b;--accent-soft:#f0e0d8;--serif:"Noto Serif TC","Songti TC",Georgia,serif;--sans:"Noto Sans TC","PingFang TC",system-ui,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:56px 32px 88px}
+  header{display:flex;align-items:flex-end;gap:24px;flex-wrap:wrap;padding-bottom:24px;border-bottom:1px solid var(--rule)}
+  .brand{font-family:var(--serif);font-size:1.9rem;font-weight:600;letter-spacing:.03em;margin:0}
+  .sub{color:var(--muted);font-size:.8rem;margin:6px 0 0;letter-spacing:.02em}
+  .tag{margin-left:auto;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent-soft);background:var(--accent-soft);padding:5px 10px;border-radius:999px}
+  h2.sec{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:40px 0 14px}
+  .grid{display:grid;grid-template-columns:1.6fr 1fr;gap:22px}
+  .card{background:var(--surface);border:1px solid var(--rule);border-radius:14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;align-self:start;transition:transform .18s ease,box-shadow .18s ease}
+  .card:hover{transform:translateY(-2px);box-shadow:0 18px 36px -22px rgba(40,30,20,.45)}
+  .thumb{position:relative;overflow:hidden;background:#e9e3d6;border-bottom:1px solid var(--rule)}
+  .thumb iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;pointer-events:none}
+  .desk .thumb{height:400px}
+  .desk .thumb iframe{width:1360px;height:800px;transform:scale(.5)}
+  .mob .thumb{height:340px}
+  .mob .thumb iframe{width:1180px;height:940px;transform:scale(.34)}
+  .card-body{padding:14px 18px 16px}
+  .card-body h3{margin:0;font-family:var(--serif);font-size:1rem;font-weight:600}
+  .card-body p{margin:5px 0 0;font-size:.74rem;line-height:1.7;color:var(--muted)}
+  .card-body .open{margin-top:10px;font-size:.7rem;color:var(--accent);letter-spacing:.04em}
+  .tokens{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .token{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:14px}
+  .swatches{display:flex;gap:6px;margin-bottom:10px}
+  .sw{width:26px;height:26px;border-radius:6px;border:1px solid rgba(0,0,0,.06)}
+  .token b{display:block;font-size:.76rem;font-weight:500}
+  .token span{display:block;font-size:.66rem;color:var(--muted);margin-top:3px;line-height:1.6}
+  .type-demo{font-family:var(--serif);font-size:1.05rem;line-height:1.9;margin:4px 0 0}
+  .type-demo small{display:block;font-family:var(--sans);font-size:.62rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+  .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .n{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:14px 16px;font-size:.74rem;line-height:1.75;color:var(--ink-2)}
+  .n b{display:block;font-family:var(--serif);color:var(--ink);font-size:.8rem;margin-bottom:4px}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:.66rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}.tokens,.notes{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1 class="brand">CJB 註釋</h1>
+      <p class="sub">Jewish New Testament Commentary · 繁體中文閱讀器</p>
+    </div>
+    <span class="tag">Mockups · v0.1</span>
+  </header>
+
+  <h2 class="sec">畫面</h2>
+  <div class="grid">
+    <a class="card desk" href="reader.html">
+      <div class="thumb"><iframe src="reader.html" scrolling="no" tabindex="-1" title="Desktop reader preview"></iframe></div>
+      <div class="card-body">
+        <h3>桌面閱讀器</h3>
+        <p>三欄：書卷導覽、註釋正文、章節目錄與個人筆記。可切換中／英介面、明暗主題、字級，⌘K 開啟搜尋。</p>
+        <span class="open">開啟互動版 →</span>
+      </div>
+    </a>
+    <a class="card mob" href="mobile.html">
+      <div class="thumb"><iframe src="mobile.html" scrolling="no" tabindex="-1" title="Mobile preview"></iframe></div>
+      <div class="card-body">
+        <h3>手機版</h3>
+        <p>閱讀、搜尋、筆記三種狀態；底部導覽、浮動筆記鈕、底部筆記面板。</p>
+        <span class="open">開啟互動版 →</span>
+      </div>
+    </a>
+  </div>
+
+  <h2 class="sec">設計語言</h2>
+  <div class="tokens">
+    <div class="token">
+      <div class="swatches">
+        <i class="sw" style="background:#f6f2e9"></i><i class="sw" style="background:#fbf8f1"></i>
+        <i class="sw" style="background:#211d18"></i><i class="sw" style="background:#9d3a2b"></i>
+      </div>
+      <b>紙張與硃紅</b>
+      <span>暖紙底 #F6F2E9、墨色 #211D18、強調色 #9D3A2B。深色模式改以 #15130F 為底。</span>
+    </div>
+    <div class="token">
+      <div class="type-demo"><small>正文 · Noto Serif TC</small>神的選民。<br>凡物固然潔淨。</div>
+      <b>襯線正文</b>
+      <span>行高 1.98、兩端對齊、約 44rem 行寬；術語以硃紅標示，原文以斜體。</span>
+    </div>
+    <div class="token">
+      <div class="swatches">
+        <i class="sw" style="background:#f0e0d8"></i><i class="sw" style="background:#ded4c2"></i><i class="sw" style="background:#e8e0d1"></i>
+      </div>
+      <b>低對比輔助</b>
+      <span>經節徽章、分隔線與側欄皆低對比，讓正文成為唯一焦點。</span>
+    </div>
+  </div>
+
+  <h2 class="sec">設計決策</h2>
+  <div class="notes">
+    <div class="n"><b>經節即錨點</b>每個註釋段落以 1:15 形式標示，可深連結、可掛筆記，不重複經文本文。</div>
+    <div class="n"><b>註釋而非經文</b>正文全部是 Stern 的註釋；經文省略處以低調提示，不模擬聖經排版。</div>
+    <div class="n"><b>未譯書卷</b>側欄顯示但停用，並標示 114/260 進度，避免 404 與錯誤期待。</div>
+    <div class="n"><b>雙語僅限介面</b>中／英切換只換導覽與標籤；註釋本身不提供英文，避免暗示另有譯本。</div>
+    <div class="n"><b>筆記在裝置上</b>localStorage + JSON 匯出；不做帳號，符合單人使用。</div>
+    <div class="n"><b>中文搜尋</b>採 bigram 索引，處理「潔淨」「妥拉」等二字詞，勝過預設分詞。</div>
+  </div>
+
+  <footer>
+    <span>Mockups only — no app code yet. 內容版權屬原作者與權利人。</span>
+    <span>reader.html · mobile.html</span>
+  </footer>
+</div>
+</body>
+</html>
