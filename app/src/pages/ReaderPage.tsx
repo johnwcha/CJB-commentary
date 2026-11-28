@@ -8,13 +8,13 @@ import SearchPalette from '../components/SearchPalette'
 import NotesPanel from '../components/NotesPanel'
 import { bookById, content, flatChapters, loadBook, type BookData } from '../lib/content'
 import { t } from '../lib/i18n'
-import { isBookmarked, noteCounts, setLast, toggleBookmark, useStore } from '../lib/store'
+import { noteCounts, setLast, useStore } from '../lib/store'
 import { useMediaQuery } from '../lib/useMediaQuery'
 import { usePrefs } from '../lib/prefs'
 
 export default function ReaderPage() {
   const { bookId = '', chapter: chapterParam = '1' } = useParams()
-  const { lang, toggleTheme, bumpSize } = usePrefs()
+  const { lang } = usePrefs()
   const store = useStore()
   const narrow = useMediaQuery('(max-width: 1180px)')
   const meta = bookById(bookId)
@@ -27,6 +27,13 @@ export default function ReaderPage() {
   const [searchOpen, setSearchOpen] = useState(false)
   const [notesOpen, setNotesOpen] = useState(false)
   const [tocOpen, setTocOpen] = useState(false)
+  const [sideOpen, setSideOpen] = useState(() => {
+    try {
+      return localStorage.getItem('cjb.sidebar') !== '0'
+    } catch {
+      return true
+    }
+  })
   const [activeV, setActiveV] = useState(1)
   const mainRef = useRef<HTMLElement>(null)
 
@@ -35,7 +42,6 @@ export default function ReaderPage() {
   const prev = flatIndex > 0 ? flatChapters[flatIndex - 1] : undefined
   const next = flatIndex >= 0 && flatIndex < flatChapters.length - 1 ? flatChapters[flatIndex + 1] : undefined
   const counts = noteCounts(store, bookId, chapterNum)
-  const totalNotes = Object.values(counts).reduce((a, b) => a + b, 0)
 
   useEffect(() => {
     setBook(null)
@@ -108,6 +114,17 @@ export default function ReaderPage() {
     }
   }, [chapter])
 
+  const toggleMenu = () => {
+    if (narrow) setDrawer((v) => !v)
+    else setSideOpen((v) => !v)
+  }
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('cjb.sidebar', sideOpen ? '1' : '0')
+    } catch {}
+  }, [sideOpen])
+
   const jump = (v: number) => {
     const main = mainRef.current
     const el = document.getElementById(`v-${v}`)
@@ -128,7 +145,7 @@ export default function ReaderPage() {
       <button className="skip" onClick={() => mainRef.current?.focus()}>
         {lang === 'zh' ? '跳至內容' : 'Skip to content'}
       </button>
-      <div className="app">
+      <div className={`app ${!narrow && !sideOpen ? 'side-collapsed' : ''}`}>
         <Sidebar
           books={content.books}
           currentBookId={meta.id}
@@ -140,20 +157,16 @@ export default function ReaderPage() {
             setDrawer(false)
             setSearchOpen(true)
           }}
+          onNotes={() => {
+            setDrawer(false)
+            setNotesOpen(true)
+          }}
         />
         <main className="main" id="main-content" tabIndex={-1} ref={mainRef}>
           <TopBar
-            book={meta}
-            chapter={chapterNum}
             lang={lang}
-            toggleTheme={toggleTheme}
-            bumpSize={bumpSize}
             onSearch={() => setSearchOpen(true)}
-            onMenu={() => setDrawer(true)}
-            bookmarked={isBookmarked(store, bookId, chapterNum)}
-            onToggleBookmark={() => toggleBookmark(bookId, chapterNum)}
-            onNotes={() => setNotesOpen(true)}
-            noteCount={totalNotes}
+            onMenu={toggleMenu}
             onToc={() => setTocOpen(true)}
             prev={prev}
             next={next}

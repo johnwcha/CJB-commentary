@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { content, type BookMeta } from '../lib/content'
 import { groups } from '../lib/content'
 import { t } from '../lib/i18n'
-import { useStore } from '../lib/store'
+import { isBookmarked, noteCounts, toggleBookmark, useStore } from '../lib/store'
 import { usePrefs } from '../lib/prefs'
 import type { Lang } from '../lib/prefs'
 
@@ -14,11 +14,26 @@ type Props = {
   open: boolean
   onClose: () => void
   onSearch: () => void
+  onNotes?: () => void
 }
 
-export default function Sidebar({ books, currentBookId, currentChapter, lang, open, onClose, onSearch }: Props) {
+export default function Sidebar({
+  books,
+  currentBookId,
+  currentChapter,
+  lang,
+  open,
+  onClose,
+  onSearch,
+  onNotes,
+}: Props) {
   const store = useStore()
-  const { setLang } = usePrefs()
+  const { setLang, toggleTheme, bumpSize } = usePrefs()
+  const bookmarked = currentBookId && currentChapter ? isBookmarked(store, currentBookId, currentChapter) : false
+  const count =
+    currentBookId && currentChapter
+      ? Object.values(noteCounts(store, currentBookId, currentChapter)).reduce((a, b) => a + b, 0)
+      : 0
   const last = store.last
   const resume =
     last &&
@@ -66,6 +81,45 @@ export default function Sidebar({ books, currentBookId, currentChapter, lang, op
             <span>{t('search', lang)}</span>
             <kbd>⌘K</kbd>
           </button>
+        </div>
+        <div className="side-utils">
+          <button className="util" onClick={toggleTheme} title={t('theme', lang)} aria-label={t('theme', lang)}>
+            ◐
+          </button>
+          <button className="util" onClick={() => bumpSize(-1)} title={lang === 'zh' ? '縮小字級' : 'Smaller text'} aria-label="Smaller text">
+            A−
+          </button>
+          <button className="util" onClick={() => bumpSize(1)} title={lang === 'zh' ? '放大字級' : 'Larger text'} aria-label="Larger text">
+            A+
+          </button>
+          {currentBookId && currentChapter && (
+            <button
+              className={`util ${bookmarked ? 'on' : ''}`}
+              onClick={() => toggleBookmark(currentBookId, currentChapter)}
+              aria-pressed={bookmarked}
+              title={
+                lang === 'zh'
+                  ? bookmarked
+                    ? '移除書籤'
+                    : '加入書籤'
+                  : bookmarked
+                    ? 'Remove bookmark'
+                    : 'Bookmark chapter'
+              }
+            >
+              {bookmarked ? '★' : '☆'}
+            </button>
+          )}
+          {currentBookId && currentChapter && onNotes && (
+            <button
+              className="util"
+              onClick={onNotes}
+              title={lang === 'zh' ? '我的筆記' : 'My notes'}
+              aria-label={lang === 'zh' ? '我的筆記' : 'My notes'}
+            >
+              ✎{count > 0 ? ` ${count}` : ''}
+            </button>
+          )}
         </div>
         <div className="side-scroll">
           {resume && resumeBook && (
