@@ -461,3 +461,19 @@
 | 5:8 註 | `ealen`、`thai`、`chametz*` | eaten、that、chametz | OCR 誤植 |
 | 5:8 註 | `whv` | why | OCR 誤植 |
 | 1:26 註 | `他们` | 他們 | 簡繁誤植 |
+
+## 哥林多前書 第 6–10 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 6:9 註 | `lhat`、`Sha'ill`、`1 am`、`bcnefitted` | that、Sha'ul、I am、benefited | OCR 誤植 |
+| 7:1 註 | `al least`、`lime`、`I l&N` | at least、time、1:11 及註 | OCR 誤植 |
+| 7:18 註 | `thai`、`lhe`、`wilh`、`iheir` | that、the、with、their | OCR 誤植 |
+| 8:1 註 | `oikodomed`、`w.` | oikodomeō、vv. | OCR 誤植 |
+| 9:1 註 | `Am 1 not`、`l'shat` | Am I not、p'shat | OCR 誤植 |
+| 9:20 註 | `upo потоп` | hupo nomon | 西里爾字母誤植 |
+| 9:21 註 | `7flra/i`、`rny`、`I l:28-30` | Torah、my、11:28–30 | OCR 誤植 |
+| 10:4 註 | `Tanukh`、`г'm/'ra/j`、`Тага` | Tanakh、z'mirah、Tara | OCR 與西里爾字母誤植 |
+| 10:11 註 | `acharit-hayumim` | acharit-hayamim | OCR 誤植 |
+| 10:22 註 | `hiio` | 10:23 | OCR 誤植 |
+| 9:20 註 | `alike`、`原文此處截斷` | 兩者、已補全 | 英文殘留與缺頁標示 |
