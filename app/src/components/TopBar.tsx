@@ -25,46 +25,46 @@ export default function TopBar({ lang, onMenu, onToc, onSearch, prev, next }: Pr
       <button className="tool toc-top" onClick={onToc} title={lang === 'zh' ? '本章導覽' : 'Contents'}>
         {lang === 'zh' ? '目錄' : 'Contents'}
       </button>
-      <div className="pager" role="group" aria-label={lang === 'zh' ? '章節導覽' : 'Chapter navigation'}>
-        {prev ? (
-          <Link
-            className="pager-btn"
-            to={`/read/${prev.bookId}/${prev.chapter}`}
-            title={`${lang === 'zh' ? '上一章' : 'Previous'}：${name(prev)} ${prev.chapter}`}
-            aria-label={`${lang === 'zh' ? '上一章' : 'Previous chapter'}：${name(prev)} ${prev.chapter}`}
-          >
-            <span aria-hidden>←</span>
-            <span className="pager-label">
-              {short(prev)} {prev.chapter}
-            </span>
-          </Link>
-        ) : (
-          <span className="pager-btn disabled" aria-disabled="true" title={lang === 'zh' ? '沒有上一章' : 'No previous chapter'}>
-            <span aria-hidden>←</span>
-          </span>
-        )}
-        {next ? (
-          <Link
-            className="pager-btn"
-            to={`/read/${next.bookId}/${next.chapter}`}
-            title={`${lang === 'zh' ? '下一章' : 'Next'}：${name(next)} ${next.chapter}`}
-            aria-label={`${lang === 'zh' ? '下一章' : 'Next chapter'}：${name(next)} ${next.chapter}`}
-          >
-            <span className="pager-label">
-              {short(next)} {next.chapter}
-            </span>
-            <span aria-hidden>→</span>
-          </Link>
-        ) : (
-          <span className="pager-btn disabled" aria-disabled="true" title={lang === 'zh' ? '沒有下一章' : 'No next chapter'}>
-            <span aria-hidden>→</span>
-          </span>
-        )}
-      </div>
+      <button className="tool search-top" onClick={onSearch}>
+        ⌕ <span className="search-top-label">{t('search', lang)}</span> <kbd>⌘K</kbd>
+      </button>
       <div className="top-actions">
-        <button className="tool search-top" onClick={onSearch}>
-          ⌕ <span className="search-top-label">{t('search', lang)}</span> <kbd>⌘K</kbd>
-        </button>
+        <div className="pager" role="group" aria-label={lang === 'zh' ? '章節導覽' : 'Chapter navigation'}>
+          {prev ? (
+            <Link
+              className="pager-btn"
+              to={`/read/${prev.bookId}/${prev.chapter}`}
+              title={`${lang === 'zh' ? '上一章' : 'Previous'}：${name(prev)} ${prev.chapter}`}
+              aria-label={`${lang === 'zh' ? '上一章' : 'Previous chapter'}：${name(prev)} ${prev.chapter}`}
+            >
+              <span aria-hidden>←</span>
+              <span className="pager-label">
+                {short(prev)} {prev.chapter}
+              </span>
+            </Link>
+          ) : (
+            <span className="pager-btn disabled" aria-disabled="true" title={lang === 'zh' ? '沒有上一章' : 'No previous chapter'}>
+              <span aria-hidden>←</span>
+            </span>
+          )}
+          {next ? (
+            <Link
+              className="pager-btn"
+              to={`/read/${next.bookId}/${next.chapter}`}
+              title={`${lang === 'zh' ? '下一章' : 'Next'}：${name(next)} ${next.chapter}`}
+              aria-label={`${lang === 'zh' ? '下一章' : 'Next chapter'}：${name(next)} ${next.chapter}`}
+            >
+              <span className="pager-label">
+                {short(next)} {next.chapter}
+              </span>
+              <span aria-hidden>→</span>
+            </Link>
+          ) : (
+            <span className="pager-btn disabled" aria-disabled="true" title={lang === 'zh' ? '沒有下一章' : 'No next chapter'}>
+              <span aria-hidden>→</span>
+            </span>
+          )}
+        </div>
       </div>
     </div>
   )
