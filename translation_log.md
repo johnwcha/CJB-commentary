@@ -602,3 +602,20 @@
 | 4:1 註 | `thai` | that | OCR 誤植 |
 | 5:22 註 | `uccept` | accept | OCR 誤植 |
 | 5:25 註 | `ilnul` | third | OCR 誤植 |
+
+## 腓立比書 第 1–4 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:1 註 | `tiie`、`Commu-niiy` | the、Community | OCR 誤植 |
+| 1:10 註 | `yel` | yet | OCR 誤植 |
+| 1:11 註 | `Ер 1:6` | 弗 1:6 | 西里爾字母誤植 |
+| 1:5 註 | `Pm 22` | 門 22 | 縮寫誤植 |
+| 1:23 註 | `1С 15` | 林前 15 | 西里爾字母誤植 |
+| 2:11 註 | `Sk'ma` | Sh'ma | OCR 誤植 |
+| 2:8 註 | `OnJy` | Only | OCR 誤植 |
+| 2:12 註 | `Aki va` | Akiva | OCR 誤植 |
+| 3:5 註 | `this lime` | this time | OCR 誤植 |
+| 3:6 註 | `I Ti` | 提前 | 縮寫誤植 |
+| 3:3 註 | `uncir-cumcised` | uncircumcised | OCR 誤植 |
+| 4:20 註 | `Am«i` | Amen | OCR 誤植 |
