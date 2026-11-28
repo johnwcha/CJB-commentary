@@ -634,3 +634,19 @@
 | 2:20 註 | `Ер` | 弗 | 西里爾字母誤植 |
 | 4:7 註 | `Ер 6:2l` | 弗 6:21 | 西里爾字母／數字誤植 |
 | 4:14 註 | `I Ke` | 彼前 | 縮寫誤植 |
+
+## 提摩太前書 第 1–6 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:4 註 | `Christlians`、`Bui` | Christians、But | OCR 誤植 |
+| 1:7 註 | `nomimds` | nomimōs | 轉寫誤植 |
+| 1:20 註 | `paideuthdsin`、`sluimmashim` | paideuthōsin、shammashim | 轉寫／OCR 誤植 |
+| 2:6 註 | `Yhzchak`、`fas` | Yitzchak、as | OCR 誤植 |
+| 2:15 註 | `piciure`、`ihepain` | picture、the pain | OCR 誤植 |
+| 2:8 註 | `prosevchesthai`、`maihetis` | proseuchesthai、mathētēs | 轉寫誤植 |
+| 2:11 註 | `lalmulim`、`IC` | talmidim、林前 | 轉寫／OCR 誤植 |
+| 3:11 註 | `shammosh` | shammash | OCR 誤植 |
+| 4:1 註 | `Sha'u!`、`culls` | Sha'ul、cults | OCR 誤植 |
+| 4:5 註 | `sanctificalion`、`b'rakhoi` | sanctification、b'rakhoth | OCR 誤植 |
+| 4:10 註 | `shatom` | shalom | OCR 誤植 |
