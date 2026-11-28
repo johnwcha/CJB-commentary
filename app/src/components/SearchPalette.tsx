@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { search } from '../lib/search'
+import { loadSearchIndex, search, type SearchRow } from '../lib/search'
 import { t } from '../lib/i18n'
 import type { Lang } from '../lib/prefs'
 
@@ -9,10 +9,11 @@ type Props = { open: boolean; onClose: () => void; lang: Lang }
 export default function SearchPalette({ open, onClose, lang }: Props) {
   const [q, setQ] = useState('')
   const [sel, setSel] = useState(0)
+  const [rows, setRows] = useState<SearchRow[] | null>(null)
   const inputRef = useRef<HTMLInputElement>(null)
   const navigate = useNavigate()
 
-  const hits = useMemo(() => search(q), [q])
+  const hits = useMemo(() => (rows ? search(rows, q) : []), [rows, q])
 
   useEffect(() => {
     if (!open) return
@@ -21,6 +22,15 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
     const id = window.setTimeout(() => inputRef.current?.focus(), 30)
     return () => window.clearTimeout(id)
   }, [open])
+
+  useEffect(() => {
+    if (!open || rows) return
+    let alive = true
+    loadSearchIndex().then((r) => alive && setRows(r))
+    return () => {
+      alive = false
+    }
+  }, [open, rows])
 
   useEffect(() => setSel(0), [q])
 
@@ -66,7 +76,8 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
           <kbd>ESC</kbd>
         </div>
         <div className="p-body">
-          {q && !hits.length && <div className="empty">{t('noResults', lang)}</div>}
+          {!rows && <div className="empty">{t('loadingIndex', lang)}</div>}
+          {rows && q && !hits.length && <div className="empty">{t('noResults', lang)}</div>}
           {hits.map((h, i) => (
             <button
               key={h.key}
@@ -74,14 +85,11 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
               onMouseEnter={() => setSel(i)}
               onClick={() => go(i)}
             >
-              <div className="rt">
-                {lang === 'zh' ? h.bookZh : h.bookEn} {h.chapter}:{h.v}
-                {h.label ? ` · ${h.label}` : ''}
-              </div>
+              <div className="rt">{h.title}</div>
               <div className="rs" dangerouslySetInnerHTML={{ __html: h.snippet }} />
             </button>
           ))}
-          {!q && <div className="empty">{t('searchPlaceholder', lang)}</div>}
+          {rows && !q && <div className="empty">{t('searchPlaceholder', lang)}</div>}
         </div>
         <div className="p-foot">
           <span>

@@ -1,10 +1,10 @@
-import type { Book } from '../lib/content'
+import type { BookMeta } from '../lib/content'
 import { groups } from '../lib/content'
 import { t } from '../lib/i18n'
 import type { Lang } from '../lib/prefs'
 
 type Props = {
-  book: Book
+  book: BookMeta
   chapter: number
   lang: Lang
   setLang: (l: Lang) => void

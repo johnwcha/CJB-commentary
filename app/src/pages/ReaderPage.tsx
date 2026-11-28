@@ -5,22 +5,40 @@ import TopBar from '../components/TopBar'
 import Rail from '../components/Rail'
 import ChapterView from '../components/ChapterView'
 import SearchPalette from '../components/SearchPalette'
-import { bookById, chapterOf, content } from '../lib/content'
+import { bookById, content, loadBook, type BookData } from '../lib/content'
 import { t } from '../lib/i18n'
 import { usePrefs } from '../lib/prefs'
 
 export default function ReaderPage() {
   const { bookId = '', chapter: chapterParam = '1' } = useParams()
   const { lang, setLang, toggleTheme, bumpSize } = usePrefs()
-  const book = bookById(bookId)
+  const meta = bookById(bookId)
   const chapterNum = Number(chapterParam)
-  const chapter = book ? chapterOf(book, chapterNum) : undefined
   const location = useLocation()
 
+  const [book, setBook] = useState<BookData | null>(null)
+  const [loading, setLoading] = useState(false)
   const [drawer, setDrawer] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
   const [activeV, setActiveV] = useState(1)
   const mainRef = useRef<HTMLElement>(null)
+
+  const chapter = book?.chapters.find((c) => c.n === chapterNum)
+
+  useEffect(() => {
+    setBook(null)
+    setLoading(Boolean(meta?.translated))
+    if (!meta?.translated) return
+    let alive = true
+    loadBook(bookId).then((d) => {
+      if (!alive) return
+      setBook(d ?? null)
+      setLoading(false)
+    })
+    return () => {
+      alive = false
+    }
+  }, [bookId, meta?.translated])
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -49,7 +67,7 @@ export default function ReaderPage() {
     try {
       localStorage.setItem('cjb.last', `${bookId}/${chapter.n}`)
     } catch {}
-  }, [bookId, chapterNum, chapter, location.state])
+  }, [bookId, chapter, location.state])
 
   useEffect(() => {
     const main = mainRef.current
@@ -80,7 +98,7 @@ export default function ReaderPage() {
     if (main && el) main.scrollTo({ top: Math.max(0, el.offsetTop - 28), behavior: 'smooth' })
   }
 
-  if (!book || !chapter) {
+  if (!meta) {
     return (
       <div className="fallback">
         <h1>{t('notFound', lang)}</h1>
@@ -94,8 +112,8 @@ export default function ReaderPage() {
       <div className="app">
         <Sidebar
           books={content.books}
-          currentBookId={book.id}
-          currentChapter={chapter.n}
+          currentBookId={meta.id}
+          currentChapter={chapterNum}
           lang={lang}
           open={drawer}
           onClose={() => setDrawer(false)}
@@ -106,8 +124,8 @@ export default function ReaderPage() {
         />
         <main className="main" ref={mainRef}>
           <TopBar
-            book={book}
-            chapter={chapter.n}
+            book={meta}
+            chapter={chapterNum}
             lang={lang}
             setLang={setLang}
             toggleTheme={toggleTheme}
@@ -115,9 +133,15 @@ export default function ReaderPage() {
             onSearch={() => setSearchOpen(true)}
             onMenu={() => setDrawer(true)}
           />
-          <ChapterView book={book} chapter={chapter} lang={lang} />
+          {chapter ? (
+            <ChapterView book={meta} chapter={chapter} lang={lang} />
+          ) : (
+            <article className="sheet">
+              <p className="loading">{loading ? (lang === 'zh' ? '載入中…' : 'Loading…') : t('notFound', lang)}</p>
+            </article>
+          )}
         </main>
-        <Rail chapter={chapter} lang={lang} activeV={activeV} onJump={jump} />
+        {chapter && <Rail chapter={chapter} lang={lang} activeV={activeV} onJump={jump} />}
       </div>
       <SearchPalette open={searchOpen} onClose={() => setSearchOpen(false)} lang={lang} />
     </>

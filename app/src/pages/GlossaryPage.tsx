@@ -10,6 +10,7 @@ export default function GlossaryPage() {
   const { lang, setLang, toggleTheme } = usePrefs()
   const [drawer, setDrawer] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
+  const [html, setHtml] = useState<string | null>(null)
   const last = (() => {
     try {
       return localStorage.getItem('cjb.last') || 'titus/1'
@@ -17,6 +18,16 @@ export default function GlossaryPage() {
       return 'titus/1'
     }
   })()
+
+  useEffect(() => {
+    let alive = true
+    import('../generated/glossary.json').then((m) => {
+      if (alive) setHtml((m.default as { html: string }).html)
+    })
+    return () => {
+      alive = false
+    }
+  }, [])
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -68,7 +79,11 @@ export default function GlossaryPage() {
         <article className="sheet glossary">
           <div className="kicker">{t('glossary', lang)}</div>
           <h1 className="title">{lang === 'zh' ? '術語表' : 'Glossary'}</h1>
-          <div className="prose" dangerouslySetInnerHTML={{ __html: content.glossaryHtml }} />
+          {html ? (
+            <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
+          ) : (
+            <p className="loading">{lang === 'zh' ? '載入中…' : 'Loading…'}</p>
+          )}
         </article>
       </main>
     </div>

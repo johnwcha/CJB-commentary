@@ -1,15 +1,18 @@
-import data from '../generated/content.json'
+import catalogData from '../generated/catalog.json'
 
 export type Section = { v: number; label: string; html: string; text: string }
-export type Chapter = {
+
+export type ChapterMeta = {
   n: number
-  file: string
   sourceUrl: string
   crawled: string
-  sections: Section[]
   chars: number
+  sectionCount: number
 }
-export type Book = {
+
+export type ChapterData = Omit<ChapterMeta, 'sectionCount'> & { sections: Section[] }
+
+export type BookMeta = {
   id: string
   zh: string
   en: string
@@ -18,21 +21,31 @@ export type Book = {
   order: number
   chapterCount: number
   translated: boolean
-  chapters: Chapter[]
+  chapters: ChapterMeta[]
 }
 
-export type Content = {
+export type BookData = { id: string; chapters: ChapterData[] }
+
+export type Catalog = {
   generatedAt: string
-  glossaryHtml: string
   stats: { translated: number; total: number }
-  books: Book[]
+  books: BookMeta[]
 }
 
-export const content = data as unknown as Content
+export const catalog = catalogData as unknown as Catalog
+export const content = catalog
 
-export const bookById = (id: string) => content.books.find((b) => b.id === id)
+export const bookById = (id: string) => catalog.books.find((b) => b.id === id)
 
-export const chapterOf = (book: Book, n: number) => book.chapters.find((c) => c.n === n)
+const bookModules = import.meta.glob<{ default: BookData }>('../generated/books/*.json')
+
+export async function loadBook(id: string): Promise<BookData | undefined> {
+  const loader = bookModules[`../generated/books/${id}.json`]
+  if (!loader) return undefined
+  return (await loader()).default
+}
+
+export const chapterMetaOf = (book: BookMeta, n: number) => book.chapters.find((c) => c.n === n)
 
 export const groups = [
   { id: 'gospels', zh: '福音書', en: 'Gospels' },
@@ -42,4 +55,4 @@ export const groups = [
   { id: 'apocalyptic', zh: '啟示文學', en: 'Apocalyptic' },
 ] as const
 
-export const bookName = (b: Book, lang: 'zh' | 'en') => (lang === 'zh' ? b.zh : b.en)
+export const bookName = (b: BookMeta, lang: 'zh' | 'en') => (lang === 'zh' ? b.zh : b.en)

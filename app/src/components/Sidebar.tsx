@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom'
-import { content, type Book } from '../lib/content'
+import { content, type BookMeta } from '../lib/content'
 import { groups } from '../lib/content'
 import { t } from '../lib/i18n'
 import type { Lang } from '../lib/prefs'
 
 type Props = {
-  books: Book[]
+  books: BookMeta[]
   currentBookId?: string
   currentChapter?: number
   lang: Lang
@@ -61,7 +61,7 @@ export default function Sidebar({ books, currentBookId, currentChapter, lang, op
                               onClick={onClose}
                             >
                               <span>{t('chapter', lang, { n: c.n })}</span>
-                              <span>{c.sections.length} 註</span>
+                              <span>{c.sectionCount} 註</span>
                             </Link>
                           ))}
                         </div>

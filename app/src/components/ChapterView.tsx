@@ -1,8 +1,8 @@
-import type { Book, Chapter } from '../lib/content'
+import type { BookMeta, ChapterData } from '../lib/content'
 import { t } from '../lib/i18n'
 import type { Lang } from '../lib/prefs'
 
-type Props = { book: Book; chapter: Chapter; lang: Lang }
+type Props = { book: BookMeta; chapter: ChapterData; lang: Lang }
 
 export default function ChapterView({ book, chapter, lang }: Props) {
   return (

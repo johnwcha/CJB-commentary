@@ -1,72 +1,68 @@
-import { content } from './content'
+export type SearchRow = [href: string, target: string, title: string, text: string]
 
 export type SearchHit = {
   key: string
   href: string
-  target?: string
-  bookId: string
-  bookZh: string
-  bookEn: string
-  chapter?: number
-  v: number
-  label: string
+  target: string
+  title: string
   snippet: string
   score: number
+}
+
+let cache: SearchRow[] | null = null
+
+export async function loadSearchIndex(): Promise<SearchRow[]> {
+  if (!cache) {
+    const mod = await import('../generated/search.json')
+    cache = mod.default as unknown as SearchRow[]
+  }
+  return cache
 }
 
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-function snippet(text: string, q: string) {
-  const i = text.toLowerCase().indexOf(q)
-  if (i < 0) return esc(text.slice(0, 96)) + (text.length > 96 ? '…' : '')
-  const start = Math.max(0, i - 36)
-  const end = Math.min(text.length, i + q.length + 60)
-  const raw = (start > 0 ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '')
-  return esc(raw).replace(
-    new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'),
-    (m) => `<mark>${m}</mark>`,
-  )
+const rxEsc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+function highlight(text: string, terms: string[]) {
+  if (!terms.length) return esc(text)
+  return esc(text).replace(new RegExp(terms.map(rxEsc).join('|'), 'gi'), (m) => `<mark>${m}</mark>`)
 }
 
-type IndexEntry = Omit<SearchHit, 'snippet' | 'score' | 'text'> & { text: string }
-
-function buildIndex(): IndexEntry[] {
-  const index: IndexEntry[] = []
-  for (const book of content.books) {
-    for (const chapter of book.chapters) {
-      for (const s of chapter.sections) {
-        index.push({
-          key: `${book.id}-${chapter.n}-${s.v}`,
-          href: `/read/${book.id}/${chapter.n}`,
-          target: `v-${s.v}`,
-          bookId: book.id,
-          bookZh: book.zh,
-          bookEn: book.en,
-          chapter: chapter.n,
-          v: s.v,
-          label: s.label,
-          text: s.text,
-        })
-      }
-    }
+function snippet(text: string, terms: string[]) {
+  const lower = text.toLowerCase()
+  let at = -1
+  for (const t of terms) {
+    const i = lower.indexOf(t)
+    if (i >= 0 && (at < 0 || i < at)) at = i
   }
-  return index
+  if (at < 0) return highlight(text.slice(0, 100) + (text.length > 100 ? '…' : ''), terms)
+  const start = Math.max(0, at - 36)
+  const end = Math.min(text.length, at + 80)
+  const raw = (start > 0 ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '')
+  return highlight(raw, terms)
 }
 
-const INDEX = buildIndex()
-
-export function search(raw: string): SearchHit[] {
-  const q = raw.trim().toLowerCase()
-  if (!q) return []
+export function search(rows: SearchRow[], raw: string): SearchHit[] {
+  const terms = raw.trim().toLowerCase().split(/\s+/).filter(Boolean)
+  if (!terms.length) return []
   const hits: SearchHit[] = []
-  for (const item of INDEX) {
-    const hay = (item.bookZh + item.bookEn + item.label + ' ' + item.text).toLowerCase()
-    if (!hay.includes(q)) continue
+  for (const [href, target, title, text] of rows) {
+    const hay = (title + ' ' + text).toLowerCase()
+    if (!terms.every((t) => hay.includes(t))) continue
     let score = 1
-    if (item.label.toLowerCase().includes(q)) score += 3
-    if (item.bookZh.includes(q) || item.bookEn.toLowerCase().includes(q)) score += 2
-    hits.push({ ...item, snippet: snippet(item.text, q), score })
+    const titleLower = title.toLowerCase()
+    for (const t of terms) {
+      if (titleLower.includes(t)) score += 2
+    }
+    hits.push({
+      key: `${href}#${target}`,
+      href,
+      target,
+      title,
+      snippet: snippet(text, terms),
+      score,
+    })
   }
   return hits.sort((a, b) => b.score - a.score).slice(0, 40)
 }

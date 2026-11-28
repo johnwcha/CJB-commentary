@@ -2,6 +2,7 @@ export const UI = {
   search: { zh: '搜尋全書', en: 'Search' },
   searchPlaceholder: { zh: '搜尋註釋、術語、經節…', en: 'Search notes, terms, verses…' },
   noResults: { zh: '沒有相符的結果', en: 'No matching results' },
+  loadingIndex: { zh: '正在載入搜尋索引…', en: 'Loading search index…' },
   glossary: { zh: '術語表', en: 'Glossary' },
   onThisPage: { zh: '本章導覽', en: 'On this page' },
   progress: { zh: '翻譯進度', en: 'Progress' },

@@ -69,13 +69,27 @@ function stripBoilerplate(raw) {
     .trim()
 }
 
-function plain(html) {
-  return html
-    .replace(/<[^>]+>/g, '')
+function decodeEntities(s) {
+  return s
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
     .replace(/&nbsp;/g, ' ')
-    .replace(/&amp;/g, '&')
+    .replace(/&mdash;/g, '—')
+    .replace(/&ndash;/g, '–')
+    .replace(/&hellip;/g, '…')
+    .replace(/&rsquo;/g, '’')
+    .replace(/&lsquo;/g, '‘')
+    .replace(/&ldquo;/g, '“')
+    .replace(/&rdquo;/g, '”')
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')
+}
+
+function plain(html) {
+  return decodeEntities(html.replace(/<[^>]+>/g, ''))
     .replace(/\s+/g, ' ')
     .trim()
 }
@@ -121,18 +135,63 @@ const glossaryMd = fs
   .replace(/^# .*\n/, '')
 const glossaryHtml = marked.parse(glossaryMd, { async: false })
 
+const mdText = (md) =>
+  md
+    .replace(/<[^>]+>/g, '')
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*_`>#-]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+const glossaryEntries = [...glossaryMd.matchAll(/<a id="([^"]+)"><\/a>\s*\n## ([^\n]+)\n([\s\S]*?)(?=<a id="|$)/g)].map(
+  (m) => ({ id: m[1], heading: m[2].trim(), text: mdText(m[3]) }),
+)
+
 const totalTranslated = books.reduce((n, b) => n + b.chapters.length, 0)
 const totalChapters = books.reduce((n, b) => n + b.chapterCount, 0)
+const stats = { translated: totalTranslated, total: totalChapters }
 
-const data = {
+const outDir = path.dirname(outFile)
+fs.rmSync(outDir, { recursive: true, force: true })
+fs.mkdirSync(path.join(outDir, 'books'), { recursive: true })
+
+const catalog = {
   generatedAt: new Date().toISOString(),
-  glossaryHtml,
-  stats: { translated: totalTranslated, total: totalChapters },
-  books,
+  stats,
+  books: books.map((b) => {
+    const { first, restStart, chapters, ...meta } = b
+    return {
+      ...meta,
+      chapters: chapters.map(({ sections, ...c }) => ({ ...c, sectionCount: sections.length })),
+    }
+  }),
+}
+fs.writeFileSync(path.join(outDir, 'catalog.json'), JSON.stringify(catalog))
+
+for (const b of books) {
+  if (!b.translated) continue
+  fs.writeFileSync(
+    path.join(outDir, 'books', `${b.id}.json`),
+    JSON.stringify({ id: b.id, chapters: b.chapters }),
+  )
 }
 
-fs.mkdirSync(path.dirname(outFile), { recursive: true })
-fs.writeFileSync(outFile, JSON.stringify(data))
+const rows = []
+for (const b of books) {
+  for (const c of b.chapters) {
+    for (const s of c.sections) {
+      rows.push([`/read/${b.id}/${c.n}`, `v-${s.v}`, `${b.zh} ${c.n}:${s.v}`, s.text])
+    }
+  }
+}
+for (const g of glossaryEntries) {
+  rows.push(['/glossary', g.id, `術語表 · ${g.heading}`, g.text])
+}
+fs.writeFileSync(path.join(outDir, 'search.json'), JSON.stringify(rows))
+fs.writeFileSync(path.join(outDir, 'glossary.json'), JSON.stringify({ html: glossaryHtml }))
+
+const size = (f) => (fs.statSync(path.join(outDir, f)).size / 1024).toFixed(0)
 console.log(
-  `content: ${totalTranslated}/${totalChapters} chapters, ${books.filter((b) => b.translated).length} books, ${(fs.statSync(outFile).size / 1024).toFixed(0)} KB`,
+  `content: ${totalTranslated}/${totalChapters} chapters, ${books.filter((b) => b.translated).length} books; catalog ${size('catalog.json')} KB, search ${size('search.json')} KB`,
 )

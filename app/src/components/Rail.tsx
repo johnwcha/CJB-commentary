@@ -1,10 +1,10 @@
-import type { Chapter } from '../lib/content'
+import type { ChapterData } from '../lib/content'
 import { content } from '../lib/content'
 import { t } from '../lib/i18n'
 import type { Lang } from '../lib/prefs'
 
 type Props = {
-  chapter: Chapter
+  chapter: ChapterData
   lang: Lang
   activeV: number
   onJump: (v: number) => void
