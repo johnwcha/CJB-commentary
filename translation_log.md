@@ -536,3 +536,29 @@
 | 5:12 註 | `reality` | 實際 | 英文殘留 |
 | 5:12 註 | `otherwise` | 別的選擇 | 英文殘留 |
 | 1:18 註 | `你们的罪孽……隔绝` | 你們的罪孽……隔絕 | 簡繁誤植 |
+
+## 羅馬書 第 6–10 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 6:9 註 | `1С 15:20, 23` | 林前 15:20、23 | 西里爾字母誤植 |
+| 6:8 註 | `kal v'ihomer` | kal v'chomer | 轉寫誤植 |
+| 7:4 註 | `wsi-Torah` | anti-Torah | OCR 誤植（已按文意譯為「反妥拉」） |
+| 7:8 註 | `yetzerha-ra` | yetzer ha-ra | 轉寫誤植 |
+| 7:10 註 | `2C 2:16, MJ 4.12` | 林後 2:16、來 4:12 | 縮寫／標點誤植 |
+| 8:11 註 | `I4-27` | 14–27 | 數字誤植 |
+| 8:19 註 | `tor which` | for which | OCR 誤植 |
+| 8:19 註 | `С S. Lewis` | C. S. Lewis | 西里爾字母誤植 |
+| 8:13 註 | `whal` | what | OCR 誤植 |
+| 9:2 註 | `Tahakh` | Tanakh | OCR 誤植 |
+| 9:5 註 | `Yilzchak` | Yitzchak | OCR 誤植 |
+| 9:7 註 | `Adoriai` | Adonai | OCR 誤植 |
+| 9:11 註 | `Sinful makes` | Sha'ul makes | OCR 誤植 |
+| 9:21 註 | `Thai` | That | OCR 誤植 |
+| 10:4 註 | `straggle` | struggle | OCR 誤植 |
+| 10:16 註 | `li says` | it says | OCR 誤植 |
+| 10:3 註 | `10:33` | 10:13 | 經節誤植 |
+| 10:6 註 | `Amdt` | Arndt | OCR 誤植 |
+| 10:8 註 | `Bui` | But | OCR 誤植 |
+| 10:6 註 | `alia` | alla | 希臘文轉寫誤植 |
+| 10:8 註 | `couldn 7` | couldn't | OCR 誤植 |
