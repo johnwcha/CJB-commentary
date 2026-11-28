@@ -668,3 +668,15 @@
 | 4:19 註 | `Prisciila` | Priscilla | OCR 誤植 |
 | 3:1 註 | `Solah` | Sotah | OCR 誤植 |
 | 3:8 註 | `Jaiuies` | Jannes | OCR 誤植 |
+
+## 提多書 第 1–3 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:14 註 | `loudaikois` | Ioudaikois | 轉寫誤植 |
+| 2:11 註 | `nol` | not | OCR 誤植 |
+| 2:13 註 | `S7i 'khinah`、`ваше time` | Sh'khinah、same time | OCR／西里爾字母誤植 |
+| 3:12 註 | `Nieopolis` | Nicopolis | OCR 誤植 |
+| 3:13 註 | `Torak`、`nomikus` | Torah、nomikos | OCR 誤植 |
+| 3:9 註 | `1С` | 林前 | 西里爾字母誤植 |
+| 3:9 註 | `l:3b-4` | 1:3b–4 | OCR 誤植 |
