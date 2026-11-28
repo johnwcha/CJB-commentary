@@ -650,3 +650,21 @@
 | 4:1 註 | `Sha'u!`、`culls` | Sha'ul、cults | OCR 誤植 |
 | 4:5 註 | `sanctificalion`、`b'rakhoi` | sanctification、b'rakhoth | OCR 誤植 |
 | 4:10 註 | `shatom` | shalom | OCR 誤植 |
+
+## 提摩太後書 第 1–4 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:5 註 | `Ac 16M-3` | 徒 16:1–3 | OCR 誤植 |
+| 1:15 註 | `ils` | its | OCR 誤植 |
+| 2:6 註 | `1С`、`IC` | 林前 | 西里爾字母誤植 |
+| 3:5 註 | `IC 2:4-5` | 林前 2:4–5 | 西里爾字母誤植 |
+| 3:1 註 | `I Ti` | 提前 | 縮寫誤植 |
+| 3:15 註 | `Taiuikh` | Tanakh | OCR 誤植 |
+| 3:5 註 | `7bra/»-teachers` | Tanna-teachers | OCR 誤植 |
+| 3:16 註 | `Ihe` | the | OCR 誤植 |
+| 4:8 註 | `lasi`、`Sinful` | last、Sha'ul | OCR 誤植 |
+| 4:14 註 | `Ер` | 弗 | 西里爾字母誤植 |
+| 4:19 註 | `Prisciila` | Priscilla | OCR 誤植 |
+| 3:1 註 | `Solah` | Sotah | OCR 誤植 |
+| 3:8 註 | `Jaiuies` | Jannes | OCR 誤植 |
