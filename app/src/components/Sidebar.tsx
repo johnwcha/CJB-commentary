@@ -67,6 +67,7 @@ export default function Sidebar({ books, currentBookId, currentChapter, lang, op
                       <Link
                         to={`/read/${b.id}/1`}
                         className={`book ${b.id === currentBookId ? 'active' : ''}`}
+                        aria-current={b.id === currentBookId ? 'page' : undefined}
                         onClick={onClose}
                       >
                         <i className="dot" />
@@ -80,6 +81,7 @@ export default function Sidebar({ books, currentBookId, currentChapter, lang, op
                               key={c.n}
                               to={`/read/${b.id}/${c.n}`}
                               className={c.n === currentChapter ? 'on' : ''}
+                              aria-current={c.n === currentChapter ? 'page' : undefined}
                               onClick={onClose}
                             >
                               <span>{t('chapter', lang, { n: c.n })}</span>
@@ -105,7 +107,7 @@ export default function Sidebar({ books, currentBookId, currentChapter, lang, op
           <span>
             {contentStats()} <span>{lang === 'zh' ? '章' : 'ch.'}</span>
           </span>
-          <span>v0.3</span>
+          <span>v1.0</span>
         </div>
       </aside>
     </>

@@ -16,6 +16,7 @@ type Props = {
   onToggleBookmark: () => void
   onNotes: () => void
   noteCount: number
+  onToc: () => void
 }
 
 export default function TopBar({
@@ -31,6 +32,7 @@ export default function TopBar({
   onToggleBookmark,
   onNotes,
   noteCount,
+  onToc,
 }: Props) {
   const group = groups.find((g) => g.id === book.group)
   return (
@@ -46,6 +48,9 @@ export default function TopBar({
         <b>{lang === 'zh' ? book.zh : book.en}</b>
       </div>
       <div className="top-actions">
+        <button className="tool toc-top" onClick={onToc} title={lang === 'zh' ? '本章導覽' : 'Contents'}>
+          {lang === 'zh' ? '目錄' : 'Contents'}
+        </button>
         <button
           className={`tool star ${bookmarked ? 'on' : ''}`}
           onClick={onToggleBookmark}

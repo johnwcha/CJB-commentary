@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import type { BookMeta, ChapterData } from '../lib/content'
 import { t } from '../lib/i18n'
 import type { Lang } from '../lib/prefs'
@@ -5,6 +6,31 @@ import type { Lang } from '../lib/prefs'
 type Props = { book: BookMeta; chapter: ChapterData; lang: Lang; noteCounts: Record<number, number> }
 
 export default function ChapterView({ book, chapter, lang, noteCounts }: Props) {
+  const [copied, setCopied] = useState(false)
+
+  const citation = () => {
+    const url = `${location.origin}${location.pathname}#/read/${book.id}/${chapter.n}`
+    return lang === 'zh'
+      ? `${book.zh} ${chapter.n}，David H. Stern, Jewish New Testament Commentary（JNT）繁體中文譯本，${url}`
+      : `${book.en} ${chapter.n}, David H. Stern, Jewish New Testament Commentary (JNT), Chinese translation, ${url}`
+  }
+
+  const copy = async () => {
+    const text = citation()
+    try {
+      await navigator.clipboard.writeText(text)
+    } catch {
+      const ta = document.createElement('textarea')
+      ta.value = text
+      document.body.appendChild(ta)
+      ta.select()
+      document.execCommand('copy')
+      ta.remove()
+    }
+    setCopied(true)
+    window.setTimeout(() => setCopied(false), 1600)
+  }
+
   return (
     <article className="sheet">
       <div className="kicker">
@@ -24,6 +50,12 @@ export default function ChapterView({ book, chapter, lang, noteCounts }: Props) 
           {chapter.chars.toLocaleString()} {t('chars', lang)}
         </span>
         <a href="#/glossary">{t('glossary', lang)}</a>
+        <button className="meta-btn" onClick={copy}>
+          {copied ? (lang === 'zh' ? '已複製' : 'Copied') : lang === 'zh' ? '引用' : 'Cite'}
+        </button>
+        <button className="meta-btn" onClick={() => window.print()}>
+          {lang === 'zh' ? '列印' : 'Print'}
+        </button>
       </div>
 
       {chapter.sections.map((s) => (

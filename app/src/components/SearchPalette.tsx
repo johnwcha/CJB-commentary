@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { loadSearchIndex, search, type SearchRow } from '../lib/search'
+import { loadSearchIndex, search, type SearchHit, type SearchRow } from '../lib/search'
+import { bookById } from '../lib/content'
 import { t } from '../lib/i18n'
 import type { Lang } from '../lib/prefs'
 
@@ -14,6 +15,22 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
   const navigate = useNavigate()
 
   const hits = useMemo(() => (rows ? search(rows, q) : []), [rows, q])
+
+  const grouped = useMemo(() => {
+    const out: { group: string; items: { hit: SearchHit; index: number }[] }[] = []
+    hits.forEach((hit, index) => {
+      const id = hit.href.startsWith('/read/') ? hit.href.split('/')[2] : ''
+      const book = id ? bookById(id) : undefined
+      const group = book ? (lang === 'zh' ? book.zh : book.en) : t('glossary', lang)
+      let last = out[out.length - 1]
+      if (!last || last.group !== group) {
+        last = { group, items: [] }
+        out.push(last)
+      }
+      last.items.push({ hit, index })
+    })
+    return out
+  }, [hits, lang])
 
   useEffect(() => {
     if (!open) return
@@ -60,7 +77,7 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
 
   return (
     <div className="scrim open" onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="palette" role="dialog" aria-label={t('search', lang)}>
+      <div className="palette" role="dialog" aria-modal="true" aria-label={t('search', lang)}>
         <div className="p-input">
           <span className="p-icon" aria-hidden>
             ⌕
@@ -71,6 +88,7 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
             onChange={(e) => setQ(e.target.value)}
             onKeyDown={onKeyDown}
             placeholder={t('searchPlaceholder', lang)}
+            aria-label={t('searchPlaceholder', lang)}
             autoComplete="off"
           />
           <kbd>ESC</kbd>
@@ -78,16 +96,21 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
         <div className="p-body">
           {!rows && <div className="empty">{t('loadingIndex', lang)}</div>}
           {rows && q && !hits.length && <div className="empty">{t('noResults', lang)}</div>}
-          {hits.map((h, i) => (
-            <button
-              key={h.key}
-              className={`result ${i === sel ? 'sel' : ''}`}
-              onMouseEnter={() => setSel(i)}
-              onClick={() => go(i)}
-            >
-              <div className="rt">{h.title}</div>
-              <div className="rs" dangerouslySetInnerHTML={{ __html: h.snippet }} />
-            </button>
+          {grouped.map((g) => (
+            <div key={g.group}>
+              <div className="p-group">{g.group}</div>
+              {g.items.map(({ hit: h, index: i }) => (
+                <button
+                  key={h.key}
+                  className={`result ${i === sel ? 'sel' : ''}`}
+                  onMouseEnter={() => setSel(i)}
+                  onClick={() => go(i)}
+                >
+                  <div className="rt">{h.title}</div>
+                  <div className="rs" dangerouslySetInnerHTML={{ __html: h.snippet }} />
+                </button>
+              ))}
+            </div>
           ))}
           {rows && !q && <div className="empty">{t('searchPlaceholder', lang)}</div>}
         </div>

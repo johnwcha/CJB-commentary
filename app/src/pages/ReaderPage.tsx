@@ -26,6 +26,7 @@ export default function ReaderPage() {
   const [drawer, setDrawer] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
   const [notesOpen, setNotesOpen] = useState(false)
+  const [tocOpen, setTocOpen] = useState(false)
   const [activeV, setActiveV] = useState(1)
   const mainRef = useRef<HTMLElement>(null)
 
@@ -115,6 +116,9 @@ export default function ReaderPage() {
 
   return (
     <>
+      <button className="skip" onClick={() => mainRef.current?.focus()}>
+        {lang === 'zh' ? '跳至內容' : 'Skip to content'}
+      </button>
       <div className="app">
         <Sidebar
           books={content.books}
@@ -128,7 +132,7 @@ export default function ReaderPage() {
             setSearchOpen(true)
           }}
         />
-        <main className="main" ref={mainRef}>
+        <main className="main" id="main-content" tabIndex={-1} ref={mainRef}>
           <TopBar
             book={meta}
             chapter={chapterNum}
@@ -142,6 +146,7 @@ export default function ReaderPage() {
             onToggleBookmark={() => toggleBookmark(bookId, chapterNum)}
             onNotes={() => setNotesOpen(true)}
             noteCount={totalNotes}
+            onToc={() => setTocOpen(true)}
           />
           {chapter ? (
             <ChapterView book={meta} chapter={chapter} lang={lang} noteCounts={counts} />
@@ -156,6 +161,40 @@ export default function ReaderPage() {
         )}
       </div>
       <SearchPalette open={searchOpen} onClose={() => setSearchOpen(false)} lang={lang} />
+      {tocOpen && chapter && (
+        <div className="sheet-wrap open" onClick={() => setTocOpen(false)}>
+          <div className="sheet-panel" onClick={(e) => e.stopPropagation()}>
+            <div className="notes-sheet-body">
+              <div className="sheet-head">
+                <span>{lang === 'zh' ? '本章導覽' : 'Contents'}</span>
+                <button className="sheet-done" onClick={() => setTocOpen(false)}>
+                  {lang === 'zh' ? '完成' : 'Done'}
+                </button>
+              </div>
+              <div className="notes-sheet-scroll">
+                <ul className="toc">
+                  {chapter.sections.map((s) => (
+                    <li key={s.v}>
+                      <button
+                        className={s.v === activeV ? 'on' : ''}
+                        onClick={() => {
+                          setTocOpen(false)
+                          jump(s.v)
+                        }}
+                      >
+                        <span>
+                          {chapter.n}:{s.v}
+                        </span>
+                        <span className="toc-label">{s.label}</span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
       {notesOpen && chapter && (
         <div className="sheet-wrap open" onClick={() => setNotesOpen(false)}>
           <div className="sheet-panel" onClick={(e) => e.stopPropagation()}>

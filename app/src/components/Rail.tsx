@@ -21,7 +21,11 @@ export default function Rail({ bookId, chapter, lang, activeV, onJump }: Props) 
         <ul className="toc">
           {chapter.sections.map((s) => (
             <li key={s.v}>
-              <button className={s.v === activeV ? 'on' : ''} onClick={() => onJump(s.v)}>
+              <button
+                className={s.v === activeV ? 'on' : ''}
+                aria-current={s.v === activeV ? 'location' : undefined}
+                onClick={() => onJump(s.v)}
+              >
                 <span>{chapter.n}:{s.v}</span>
                 <span className="toc-label">{s.label}</span>
               </button>
