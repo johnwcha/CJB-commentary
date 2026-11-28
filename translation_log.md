@@ -494,3 +494,15 @@
 | 15:52 註 | `suc-cessive`、`triends` | successive、friends | OCR 誤植 |
 | 16:2 註 | `Moiza 'ei-Shabbat` | Motza'ei-Shabbat | OCR 誤植 |
 | 16:22 註 | `transliieration` | transliteration | OCR 誤植 |
+
+## 哥林多後書 第 1–5 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:7 註 | `Yeshaa`、`Secl:l-2N` | Yeshua、1:1–2 註 | OCR 誤植 |
+| 3:6 註 | `Ii provides`、`1C9:19-23`、`Torah1` | It provides、林前 9:19–23、Torah | OCR 誤植 |
+| 3:18 註 | `1C 9:21` | 林前 9:21 | OCR 誤植 |
+| 4:2 註 | `sancia`、`iheir`、`Tanakhl` | sancta、their、Tanakh | OCR 誤植 |
+| 4:2 註 | `foren-sically`、`IC 7:18bN` | forensically、林前 7:18b 註 | OCR 誤植 |
+| 4:2 註 | `mute` | 削弱 | 英文殘留 |
+| 5:10 註 | `lC 3:8-15` | 林前 3:8–15 | OCR 誤植 |
