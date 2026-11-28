@@ -5,13 +5,18 @@ import TopBar from '../components/TopBar'
 import Rail from '../components/Rail'
 import ChapterView from '../components/ChapterView'
 import SearchPalette from '../components/SearchPalette'
+import NotesPanel from '../components/NotesPanel'
 import { bookById, content, loadBook, type BookData } from '../lib/content'
 import { t } from '../lib/i18n'
+import { isBookmarked, noteCounts, setLast, toggleBookmark, useStore } from '../lib/store'
+import { useMediaQuery } from '../lib/useMediaQuery'
 import { usePrefs } from '../lib/prefs'
 
 export default function ReaderPage() {
   const { bookId = '', chapter: chapterParam = '1' } = useParams()
   const { lang, setLang, toggleTheme, bumpSize } = usePrefs()
+  const store = useStore()
+  const narrow = useMediaQuery('(max-width: 1180px)')
   const meta = bookById(bookId)
   const chapterNum = Number(chapterParam)
   const location = useLocation()
@@ -20,10 +25,13 @@ export default function ReaderPage() {
   const [loading, setLoading] = useState(false)
   const [drawer, setDrawer] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
+  const [notesOpen, setNotesOpen] = useState(false)
   const [activeV, setActiveV] = useState(1)
   const mainRef = useRef<HTMLElement>(null)
 
   const chapter = book?.chapters.find((c) => c.n === chapterNum)
+  const counts = noteCounts(store, bookId, chapterNum)
+  const totalNotes = Object.values(counts).reduce((a, b) => a + b, 0)
 
   useEffect(() => {
     setBook(null)
@@ -64,9 +72,7 @@ export default function ReaderPage() {
     } else {
       main.scrollTo({ top: 0 })
     }
-    try {
-      localStorage.setItem('cjb.last', `${bookId}/${chapter.n}`)
-    } catch {}
+    setLast(bookId, chapter.n)
   }, [bookId, chapter, location.state])
 
   useEffect(() => {
@@ -132,18 +138,43 @@ export default function ReaderPage() {
             bumpSize={bumpSize}
             onSearch={() => setSearchOpen(true)}
             onMenu={() => setDrawer(true)}
+            bookmarked={isBookmarked(store, bookId, chapterNum)}
+            onToggleBookmark={() => toggleBookmark(bookId, chapterNum)}
+            onNotes={() => setNotesOpen(true)}
+            noteCount={totalNotes}
           />
           {chapter ? (
-            <ChapterView book={meta} chapter={chapter} lang={lang} />
+            <ChapterView book={meta} chapter={chapter} lang={lang} noteCounts={counts} />
           ) : (
             <article className="sheet">
               <p className="loading">{loading ? (lang === 'zh' ? '載入中…' : 'Loading…') : t('notFound', lang)}</p>
             </article>
           )}
         </main>
-        {chapter && <Rail chapter={chapter} lang={lang} activeV={activeV} onJump={jump} />}
+        {chapter && !narrow && (
+          <Rail bookId={meta.id} chapter={chapter} lang={lang} activeV={activeV} onJump={jump} />
+        )}
       </div>
       <SearchPalette open={searchOpen} onClose={() => setSearchOpen(false)} lang={lang} />
+      {notesOpen && chapter && (
+        <div className="sheet-wrap open" onClick={() => setNotesOpen(false)}>
+          <div className="sheet-panel" onClick={(e) => e.stopPropagation()}>
+            <NotesPanel
+              bookId={meta.id}
+              chapter={chapter.n}
+              sections={chapter.sections}
+              lang={lang}
+              activeV={activeV}
+              onJump={(v) => {
+                setNotesOpen(false)
+                jump(v)
+              }}
+              variant="sheet"
+              onClose={() => setNotesOpen(false)}
+            />
+          </div>
+        </div>
+      )}
     </>
   )
 }

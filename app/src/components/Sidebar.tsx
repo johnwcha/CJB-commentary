@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { content, type BookMeta } from '../lib/content'
 import { groups } from '../lib/content'
 import { t } from '../lib/i18n'
+import { useStore } from '../lib/store'
 import type { Lang } from '../lib/prefs'
 
 type Props = {
@@ -15,6 +16,15 @@ type Props = {
 }
 
 export default function Sidebar({ books, currentBookId, currentChapter, lang, open, onClose, onSearch }: Props) {
+  const store = useStore()
+  const last = store.last
+  const resume =
+    last &&
+    books.find((b) => b.id === last.bookId && b.translated && b.chapters.some((c) => c.n === last.chapter))
+      ? last
+      : null
+  const resumeBook = resume ? books.find((b) => b.id === resume.bookId) : undefined
+
   return (
     <>
       <div className={`drawer-scrim ${open ? 'open' : ''}`} onClick={onClose} />
@@ -33,6 +43,18 @@ export default function Sidebar({ books, currentBookId, currentChapter, lang, op
           </button>
         </div>
         <div className="side-scroll">
+          {resume && resumeBook && (
+            <Link
+              className="resume"
+              to={`/read/${resume.bookId}/${resume.chapter}`}
+              onClick={onClose}
+            >
+              <span className="resume-lbl">{lang === 'zh' ? '繼續閱讀' : 'Continue'}</span>
+              <span className="resume-name">
+                {lang === 'zh' ? resumeBook.zh : resumeBook.en} {resume.chapter}
+              </span>
+            </Link>
+          )}
           {groups.map((g) => {
             const list = books.filter((b) => b.group === g.id)
             if (!list.length) return null
@@ -83,7 +105,7 @@ export default function Sidebar({ books, currentBookId, currentChapter, lang, op
           <span>
             {contentStats()} <span>{lang === 'zh' ? '章' : 'ch.'}</span>
           </span>
-          <span>v0.1</span>
+          <span>v0.3</span>
         </div>
       </aside>
     </>

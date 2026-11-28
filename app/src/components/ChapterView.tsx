@@ -2,9 +2,9 @@ import type { BookMeta, ChapterData } from '../lib/content'
 import { t } from '../lib/i18n'
 import type { Lang } from '../lib/prefs'
 
-type Props = { book: BookMeta; chapter: ChapterData; lang: Lang }
+type Props = { book: BookMeta; chapter: ChapterData; lang: Lang; noteCounts: Record<number, number> }
 
-export default function ChapterView({ book, chapter, lang }: Props) {
+export default function ChapterView({ book, chapter, lang, noteCounts }: Props) {
   return (
     <article className="sheet">
       <div className="kicker">
@@ -32,6 +32,11 @@ export default function ChapterView({ book, chapter, lang }: Props) {
             <span className="vref">
               {chapter.n}:{s.v}
             </span>
+            {noteCounts[s.v] ? (
+              <span className="note-badge" title={lang === 'zh' ? `${noteCounts[s.v]} 則筆記` : `${noteCounts[s.v]} notes`}>
+                ✎ {noteCounts[s.v]}
+              </span>
+            ) : null}
           </div>
           <div className="prose" dangerouslySetInnerHTML={{ __html: s.html }} />
         </section>

@@ -12,9 +12,26 @@ type Props = {
   bumpSize: (d: number) => void
   onSearch: () => void
   onMenu: () => void
+  bookmarked: boolean
+  onToggleBookmark: () => void
+  onNotes: () => void
+  noteCount: number
 }
 
-export default function TopBar({ book, chapter, lang, setLang, toggleTheme, bumpSize, onSearch, onMenu }: Props) {
+export default function TopBar({
+  book,
+  chapter,
+  lang,
+  setLang,
+  toggleTheme,
+  bumpSize,
+  onSearch,
+  onMenu,
+  bookmarked,
+  onToggleBookmark,
+  onNotes,
+  noteCount,
+}: Props) {
   const group = groups.find((g) => g.id === book.group)
   return (
     <div className="topbar">
@@ -29,6 +46,14 @@ export default function TopBar({ book, chapter, lang, setLang, toggleTheme, bump
         <b>{lang === 'zh' ? book.zh : book.en}</b>
       </div>
       <div className="top-actions">
+        <button
+          className={`tool star ${bookmarked ? 'on' : ''}`}
+          onClick={onToggleBookmark}
+          aria-pressed={bookmarked}
+          title={lang === 'zh' ? (bookmarked ? '移除書籤' : '加入書籤') : bookmarked ? 'Remove bookmark' : 'Bookmark chapter'}
+        >
+          {bookmarked ? '★' : '☆'}
+        </button>
         <div className="seg" role="group" aria-label={t('language', lang)}>
           <button className={lang === 'zh' ? 'on' : ''} onClick={() => setLang('zh')}>
             中
@@ -45,6 +70,9 @@ export default function TopBar({ book, chapter, lang, setLang, toggleTheme, bump
         </button>
         <button className="tool search-top" onClick={onSearch}>
           ⌕ <span className="search-top-label">{t('search', lang)}</span> <kbd>⌘K</kbd>
+        </button>
+        <button className="tool notes-top" onClick={onNotes} title={lang === 'zh' ? '我的筆記' : 'My notes'}>
+          ✎{noteCount > 0 ? ` ${noteCount}` : ''}
         </button>
         <button className="tool" onClick={toggleTheme} aria-label={t('theme', lang)}>
           ◐
