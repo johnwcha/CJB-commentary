@@ -23,6 +23,7 @@
   .card:hover{transform:translateY(-2px);box-shadow:0 18px 36px -22px rgba(40,30,20,.45)}
   .thumb{position:relative;overflow:hidden;background:#e9e3d6;border-bottom:1px solid var(--rule)}
   .thumb iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;pointer-events:none}
+  .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
   .desk .thumb{height:400px}
   .desk .thumb iframe{width:1360px;height:800px;transform:scale(.5)}
   .mob .thumb{height:340px}
@@ -71,6 +72,26 @@
       <div class="card-body">
         <h3>手機版</h3>
         <p>閱讀、搜尋、筆記三種狀態；底部導覽、浮動筆記鈕、底部筆記面板。</p>
+        <span class="open">開啟互動版 →</span>
+      </div>
+    </a>
+  </div>
+
+  <h2 class="sec">中英對照（提案）</h2>
+  <div class="grid">
+    <a class="card desk" href="bilingual.html">
+      <div class="thumb"><img src="bilingual-desktop.png" alt="Bilingual desktop preview"></div>
+      <div class="card-body">
+        <h3>中英對照 · 桌面</h3>
+        <p>側欄「顯示內容」切換中文／English／中英對照；對照可選逐段交錯或雙欄並排。頂欄僅保留選單、目錄、搜尋與章節導覽。</p>
+        <span class="open">開啟互動版 →</span>
+      </div>
+    </a>
+    <a class="card mob" href="bilingual-mobile.html">
+      <div class="thumb"><img src="bilingual-mobile.png" alt="Bilingual mobile preview"></div>
+      <div class="card-body">
+        <h3>中英對照 · 手機</h3>
+        <p>四種狀態：中文、English、中英交錯、以及左側選單中的顯示控制。窄螢幕固定上下交錯。</p>
         <span class="open">開啟互動版 →</span>
       </div>
     </a>
