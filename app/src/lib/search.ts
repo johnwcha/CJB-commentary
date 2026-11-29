@@ -1,4 +1,4 @@
-export type SearchRow = [href: string, target: string, title: string, text: string]
+export type SearchRow = [href: string, target: string, title: string, zh: string, en: string]
 
 export type SearchHit = {
   key: string
@@ -43,18 +43,19 @@ function snippet(text: string, terms: string[]) {
   return highlight(raw, terms)
 }
 
-export function search(rows: SearchRow[], raw: string): SearchHit[] {
+export function search(rows: SearchRow[], raw: string, display: 'zh' | 'en' | 'both' = 'zh'): SearchHit[] {
   const terms = raw.trim().toLowerCase().split(/\s+/).filter(Boolean)
   if (!terms.length) return []
   const hits: SearchHit[] = []
-  for (const [href, target, title, text] of rows) {
-    const hay = (title + ' ' + text).toLowerCase()
+  for (const [href, target, title, zh, en] of rows) {
+    const hay = (title + ' ' + zh + ' ' + en).toLowerCase()
     if (!terms.every((t) => hay.includes(t))) continue
     let score = 1
     const titleLower = title.toLowerCase()
     for (const t of terms) {
       if (titleLower.includes(t)) score += 2
     }
+    const text = display === 'en' ? en || zh : zh || en
     hits.push({
       key: `${href}#${target}`,
       href,

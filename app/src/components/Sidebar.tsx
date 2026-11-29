@@ -28,7 +28,7 @@ export default function Sidebar({
   onNotes,
 }: Props) {
   const store = useStore()
-  const { setLang, toggleTheme, bumpSize } = usePrefs()
+  const { setLang, toggleTheme, bumpSize, display, layout, setDisplay, setLayout } = usePrefs()
   const bookmarked = currentBookId && currentChapter ? isBookmarked(store, currentBookId, currentChapter) : false
   const count =
     currentBookId && currentChapter
@@ -120,6 +120,58 @@ export default function Sidebar({
               ✎{count > 0 ? ` ${count}` : ''}
             </button>
           )}
+        </div>
+        <div className="display-block">
+          <h2>{t('display', lang)}</h2>
+          <div className="modes" role="group" aria-label={t('display', lang)}>
+            <button
+              type="button"
+              className={display === 'zh' ? 'on' : ''}
+              aria-pressed={display === 'zh'}
+              onClick={() => setDisplay('zh')}
+            >
+              {t('chinese', lang)}
+            </button>
+            <button
+              type="button"
+              className={display === 'en' ? 'on' : ''}
+              aria-pressed={display === 'en'}
+              onClick={() => setDisplay('en')}
+            >
+              {t('english', lang)}
+            </button>
+            <button
+              type="button"
+              className={display === 'both' ? 'on' : ''}
+              aria-pressed={display === 'both'}
+              onClick={() => setDisplay('both')}
+            >
+              {t('bothLangs', lang)}
+            </button>
+          </div>
+          {display === 'both' && (
+            <div className="layouts" role="group" aria-label={lang === 'zh' ? '對照方式' : 'Layout'}>
+              <button
+                type="button"
+                className={layout === 'stack' ? 'on' : ''}
+                aria-pressed={layout === 'stack'}
+                onClick={() => setLayout('stack')}
+              >
+                {t('stacked', lang)}
+              </button>
+              <button
+                type="button"
+                className={layout === 'columns' ? 'on' : ''}
+                aria-pressed={layout === 'columns'}
+                onClick={() => setLayout('columns')}
+              >
+                {t('columns', lang)}
+              </button>
+            </div>
+          )}
+          <p className="hint">
+            {lang === 'zh' ? '英文為 Stern 原文；中文為譯註。' : 'English is Stern’s source text; Chinese is the translation.'}
+          </p>
         </div>
         <div className="side-scroll">
           {resume && resumeBook && (

@@ -5,6 +5,7 @@ import { marked } from 'marked'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const zhDir = path.resolve(here, '../../zh')
+const enDir = path.resolve(here, '../../clean/stern_session_pages')
 const outFile = path.resolve(here, '../src/generated/content.json')
 
 marked.setOptions({ gfm: true, breaks: false })
@@ -40,10 +41,69 @@ const BOOKS = [
 ]
 
 const files = fs.readdirSync(zhDir).filter((f) => /^\d{3}_.*\.md$/.test(f))
+const enFiles = fs.readdirSync(enDir).filter((f) => /^\d{3}_.*\.md$/.test(f))
 
 function findFile(num) {
   const prefix = String(num).padStart(3, '0') + '_'
   return files.find((f) => f.startsWith(prefix))
+}
+
+function findEnFile(num) {
+  const prefix = String(num).padStart(3, '0') + '_'
+  return enFiles.find((f) => f.startsWith(prefix))
+}
+
+const EN_FIXES = [
+  [/\b1С\b/g, '1C'],
+  [/\b2С\b/g, '2C'],
+  [/\bthai\b/g, 'that'],
+  [/\blhe\b/g, 'the'],
+  [/\bnol\b/g, 'not'],
+  [/ваше/g, 'same'],
+  [/S7i 'khinah/g, "Sh'khinah"],
+  [/Taiuikh/g, 'Tanakh'],
+]
+
+function parseEnglish(file) {
+  if (!file) return new Map()
+  const raw = fs.readFileSync(path.join(enDir, file), 'utf8')
+  const lines = raw.split('\n')
+  const sep = lines.findIndex((l) => l.trim() === '---')
+  if (sep >= 0) lines.splice(0, sep + 1)
+  const body = lines
+    .filter((l) => {
+      const t = l.trim()
+      if (t.startsWith('### ')) return false
+      if (/^\*\*chapter \d+\*\*$/.test(t)) return false
+      return true
+    })
+    .join('\n')
+
+  const blocks = []
+  let current = null
+  for (const line of body.split('\n')) {
+    const m = line.match(/^\s*(\d{1,3})\.\s+(.*)$/)
+    if (m) {
+      const n = Number(m[1])
+      const last = blocks.length ? blocks[blocks.length - 1].v : 0
+      if (n >= 1 && n <= 200 && n > last) {
+        current = { v: n, lines: [m[2]] }
+        blocks.push(current)
+        continue
+      }
+    }
+    if (current) current.lines.push(line)
+  }
+
+  const out = new Map()
+  for (const b of blocks) {
+    const rest = b.lines.slice(1).join('\n').trim()
+    if (!rest) continue
+    let md = rest.replace(/\uFEFF/g, '').trim()
+    for (const [re, to] of EN_FIXES) md = md.replace(re, to)
+    if (md) out.set(b.v, md)
+  }
+  return out
 }
 
 function stripBoilerplate(raw) {
@@ -124,7 +184,36 @@ const books = BOOKS.map((b) => {
       if (!file) continue
       const parsed = parseChapter(file)
       if (!parsed.sections.length) continue
-      chapters.push({ n, file, ...parsed })
+      const en = parseEnglish(findEnFile(num))
+      const merged = new Map()
+      for (const sec of parsed.sections) merged.set(sec.v, { ...sec, enHtml: '', enText: '' })
+      const zhList = parsed.sections
+      for (const [v, md] of [...en.entries()].sort((a, b) => a[0] - b[0])) {
+        const html = marked.parse(md, { async: false })
+        const text = plain(html)
+        let target = null
+        for (const sec of zhList) {
+          if (sec.v <= v) target = sec
+          else break
+        }
+        if (target && v - target.v <= 2) {
+          const cur = merged.get(target.v)
+          cur.enHtml = (cur.enHtml ? cur.enHtml + '\n' : '') + html
+          cur.enText = (cur.enText ? cur.enText + ' ' : '') + text
+        } else {
+          const prev = merged.get(v)
+          if (prev) {
+            prev.enHtml = (prev.enHtml ? prev.enHtml + '\n' : '') + html
+            prev.enText = (prev.enText ? prev.enText + ' ' : '') + text
+          } else {
+            merged.set(v, { v, label: '', html: '', text: '', enHtml: html, enText: text })
+          }
+        }
+      }
+      const sections = [...merged.values()].sort((a, b) => a.v - b.v)
+      const chars = sections.reduce((n2, sec) => n2 + sec.text.length, 0)
+      const enChars = sections.reduce((n2, sec) => n2 + sec.enText.length, 0)
+      chapters.push({ n, file, sourceUrl: parsed.sourceUrl, crawled: parsed.crawled, sections, chars, enChars })
     }
   }
   return { ...b, translated: chapters.length > 0, chapters }
@@ -163,7 +252,7 @@ const catalog = {
     const { first, restStart, chapters, ...meta } = b
     return {
       ...meta,
-      chapters: chapters.map(({ sections, ...c }) => ({ ...c, sectionCount: sections.length })),
+      chapters: chapters.map(({ sections, ...c }) => ({ ...c, sectionCount: sections.filter((x) => x.html).length })),
     }
   }),
 }
@@ -181,12 +270,12 @@ const rows = []
 for (const b of books) {
   for (const c of b.chapters) {
     for (const s of c.sections) {
-      rows.push([`/read/${b.id}/${c.n}`, `v-${s.v}`, `${b.zh} ${c.n}:${s.v}`, s.text])
+      rows.push([`/read/${b.id}/${c.n}`, `v-${s.v}`, `${b.zh} ${c.n}:${s.v}`, s.text, s.enText])
     }
   }
 }
 for (const g of glossaryEntries) {
-  rows.push(['/glossary', g.id, `術語表 · ${g.heading}`, g.text])
+  rows.push(['/glossary', g.id, `術語表 · ${g.heading}`, g.text, g.text])
 }
 fs.writeFileSync(path.join(outDir, 'search.json'), JSON.stringify(rows))
 fs.writeFileSync(path.join(outDir, 'glossary.json'), JSON.stringify({ html: glossaryHtml }))

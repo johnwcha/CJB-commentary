@@ -1,12 +1,13 @@
 import catalogData from '../generated/catalog.json'
 
-export type Section = { v: number; label: string; html: string; text: string }
+export type Section = { v: number; label: string; html: string; text: string; enHtml: string; enText: string }
 
 export type ChapterMeta = {
   n: number
   sourceUrl: string
   crawled: string
   chars: number
+  enChars: number
   sectionCount: number
 }
 

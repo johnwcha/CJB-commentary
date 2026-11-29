@@ -3,7 +3,8 @@ import { useNavigate } from 'react-router-dom'
 import { loadSearchIndex, search, type SearchHit, type SearchRow } from '../lib/search'
 import { bookById } from '../lib/content'
 import { t } from '../lib/i18n'
-import type { Lang } from '../lib/prefs'
+import type { Display, Lang } from '../lib/prefs'
+import { usePrefs } from '../lib/prefs'
 
 type Props = { open: boolean; onClose: () => void; lang: Lang }
 
@@ -13,8 +14,9 @@ export default function SearchPalette({ open, onClose, lang }: Props) {
   const [rows, setRows] = useState<SearchRow[] | null>(null)
   const inputRef = useRef<HTMLInputElement>(null)
   const navigate = useNavigate()
+  const { display } = usePrefs()
 
-  const hits = useMemo(() => (rows ? search(rows, q) : []), [rows, q])
+  const hits = useMemo(() => (rows ? search(rows, q, display) : []), [rows, q, display])
 
   const grouped = useMemo(() => {
     const out: { group: string; items: { hit: SearchHit; index: number }[] }[] = []

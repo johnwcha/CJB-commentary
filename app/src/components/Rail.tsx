@@ -1,4 +1,4 @@
-import type { ChapterData } from '../lib/content'
+import type { ChapterData, Section } from '../lib/content'
 import NotesPanel from './NotesPanel'
 import { content } from '../lib/content'
 import { t } from '../lib/i18n'
@@ -7,19 +7,20 @@ import type { Lang } from '../lib/prefs'
 type Props = {
   bookId: string
   chapter: ChapterData
+  sections: Section[]
   lang: Lang
   activeV: number
   onJump: (v: number) => void
 }
 
-export default function Rail({ bookId, chapter, lang, activeV, onJump }: Props) {
+export default function Rail({ bookId, chapter, sections, lang, activeV, onJump }: Props) {
   const pct = Math.round((content.stats.translated / content.stats.total) * 100)
   return (
     <aside className="rail">
       <div className="rail-block">
         <h2>{t('onThisPage', lang)}</h2>
         <ul className="toc">
-          {chapter.sections.map((s) => (
+          {sections.map((s) => (
             <li key={s.v}>
               <button
                 className={s.v === activeV ? 'on' : ''}
@@ -37,7 +38,7 @@ export default function Rail({ bookId, chapter, lang, activeV, onJump }: Props) 
       <NotesPanel
         bookId={bookId}
         chapter={chapter.n}
-        sections={chapter.sections}
+        sections={sections}
         lang={lang}
         activeV={activeV}
         onJump={onJump}

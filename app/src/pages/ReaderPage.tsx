@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useLocation, useParams } from 'react-router-dom'
 import Sidebar from '../components/Sidebar'
 import TopBar from '../components/TopBar'
@@ -14,9 +14,10 @@ import { usePrefs } from '../lib/prefs'
 
 export default function ReaderPage() {
   const { bookId = '', chapter: chapterParam = '1' } = useParams()
-  const { lang } = usePrefs()
+  const { lang, display, layout } = usePrefs()
   const store = useStore()
   const narrow = useMediaQuery('(max-width: 1180px)')
+  const small = useMediaQuery('(max-width: 860px)')
   const meta = bookById(bookId)
   const chapterNum = Number(chapterParam)
   const location = useLocation()
@@ -41,6 +42,15 @@ export default function ReaderPage() {
   const flatIndex = flatChapters.findIndex((x) => x.bookId === bookId && x.chapter === chapterNum)
   const prev = flatIndex > 0 ? flatChapters[flatIndex - 1] : undefined
   const next = flatIndex >= 0 && flatIndex < flatChapters.length - 1 ? flatChapters[flatIndex + 1] : undefined
+  const visibleSections = useMemo(
+    () =>
+      chapter
+        ? chapter.sections.filter((s) =>
+            display === 'zh' ? Boolean(s.html) : display === 'en' ? Boolean(s.enHtml) : Boolean(s.html || s.enHtml),
+          )
+        : [],
+    [chapter, display],
+  )
   const counts = noteCounts(store, bookId, chapterNum)
 
   useEffect(() => {
@@ -78,7 +88,7 @@ export default function ReaderPage() {
 
   useEffect(() => {
     if (!chapter) return
-    setActiveV(chapter.sections[0]?.v ?? 1)
+    setActiveV(visibleSections[0]?.v ?? 1)
     const main = mainRef.current
     const target = (location.state as { target?: string } | null)?.target
     if (!main) return
@@ -99,8 +109,8 @@ export default function ReaderPage() {
       cancelAnimationFrame(raf)
       raf = requestAnimationFrame(() => {
         const top = main.scrollTop + 140
-        let current = chapter.sections[0]?.v ?? 1
-        for (const s of chapter.sections) {
+        let current = visibleSections[0]?.v ?? 1
+        for (const s of visibleSections) {
           const el = document.getElementById(`v-${s.v}`)
           if (el && el.offsetTop <= top) current = s.v
         }
@@ -112,7 +122,7 @@ export default function ReaderPage() {
       main.removeEventListener('scroll', onScroll)
       cancelAnimationFrame(raf)
     }
-  }, [chapter])
+  }, [chapter, visibleSections])
 
   const toggleMenu = () => {
     if (narrow) setDrawer((v) => !v)
@@ -172,7 +182,15 @@ export default function ReaderPage() {
             next={next}
           />
           {chapter ? (
-            <ChapterView book={meta} chapter={chapter} lang={lang} noteCounts={counts} />
+            <ChapterView
+              book={meta}
+              chapter={chapter}
+              sections={visibleSections}
+              lang={lang}
+              display={display}
+              layout={small ? 'stack' : layout}
+              noteCounts={counts}
+            />
           ) : (
             <article className="sheet">
               <p className="loading">{loading ? (lang === 'zh' ? '載入中…' : 'Loading…') : t('notFound', lang)}</p>
@@ -180,7 +198,14 @@ export default function ReaderPage() {
           )}
         </main>
         {chapter && !narrow && (
-          <Rail bookId={meta.id} chapter={chapter} lang={lang} activeV={activeV} onJump={jump} />
+          <Rail
+            bookId={meta.id}
+            chapter={chapter}
+            sections={visibleSections}
+            lang={lang}
+            activeV={activeV}
+            onJump={jump}
+          />
         )}
       </div>
       <SearchPalette open={searchOpen} onClose={() => setSearchOpen(false)} lang={lang} />
@@ -196,7 +221,7 @@ export default function ReaderPage() {
               </div>
               <div className="notes-sheet-scroll">
                 <ul className="toc">
-                  {chapter.sections.map((s) => (
+                  {visibleSections.map((s) => (
                     <li key={s.v}>
                       <button
                         className={s.v === activeV ? 'on' : ''}
@@ -224,7 +249,7 @@ export default function ReaderPage() {
             <NotesPanel
               bookId={meta.id}
               chapter={chapter.n}
-              sections={chapter.sections}
+              sections={visibleSections}
               lang={lang}
               activeV={activeV}
               onJump={(v) => {
