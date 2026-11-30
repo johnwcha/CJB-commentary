@@ -862,3 +862,18 @@
 | 9:1 註 | `v. I` | 第 1 節 | 大寫 I 誤作 1 |
 | 9:21 註 | `phartnakeia` | *pharmakeia* | OCR 誤植 |
 | 9:21 註 | `1С 6:12-13` | 林前 6:12–13 | 西里爾 С 誤作數字 |
+
+## 啟示錄 第 10–12 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 11:1 註 | `Goyitn` | *Goyim* | OCR 誤植 |
+| 11:2 註 | `ll:26aN` | 11:26a 註 | 字母 l 誤作 1 |
+| 11:12 註 | `IC 2:14.4:20` | 林前 2:4，4:20 | OCR 誤植（西里爾 С） |
+| 11:7 註 | `Mashiach Ben-Yosef&nd` | *Mashiach Ben-Yosef* and | OCR 誤植 |
+| 11:10 註 | `Hainan` | Haman | OCR 誤植 |
+| 11:3 註 | `Eretz-hrael` | *Eretz-Israel* | OCR 誤植 |
+| 12:9 註 | `aphis` | *ophis* | OCR 誤植 |
+| 12:9 註 | `diaboios` | *diabolos* | OCR 誤植 |
+| 12:3 註 | `drako` | *drakōn* | 轉寫缺漏 |
+| 12:10 註 | `Jobi 40` | 伯 40 | OCR 誤植 |
