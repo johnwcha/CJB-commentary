@@ -916,3 +916,12 @@
 | 20:7 註 | `Pseude-pigrapha` | Pseudepigrapha | OCR 誤植 |
 | 21:10 註 | `New Yenishalayim` | New Yerushalayim | OCR 誤植 |
 | 21:8 註 | `w. 14-15` | 第 14–15 節 | OCR 誤植 |
+
+## 啟示錄 第 22 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 22:5 註 | `di em` | them | OCR 誤植 |
+| 22:7 註 | `New Yenishalayim` | New Yerushalayim | OCR 誤植 |
+| 22:12 註 | `1С 6:2-3` | 林前 6:2–3 | 西里爾 С 誤作數字 |
+| 22:15 註 | `kunes` | *kunes* | 保留轉寫 |
