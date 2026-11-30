@@ -849,3 +849,16 @@
 | 6:17 註 | `5.-5-6&NN` | 5:5–6 各註 | OCR 誤植 |
 | 4:4 註 | `Sh 'khinah` | *Sh'khinah* | 空格誤植 |
 | 6:9 註 | `Avot diRabbi Natan` | *Avot diRabbi Natan* | 保留原名 |
+
+## 啟示錄 第 7–9 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 7:4 註 | `Iheir trust` | their trust | OCR 誤植 |
+| 7:4 註 | `prepared tor transmission` | prepared for transmission | OCR 誤植 |
+| 7:8 註 | `lrenaeus` | Irenaeus | OCR 誤植（l/I） |
+| 7:8 註 | `w. 5-8` | 第 5–8 節 | OCR 誤植 |
+| 8:2 註 | `1С 15:52` | 林前 15:52 | 西里爾 С 誤作數字 |
+| 9:1 註 | `v. I` | 第 1 節 | 大寫 I 誤作 1 |
+| 9:21 註 | `phartnakeia` | *pharmakeia* | OCR 誤植 |
+| 9:21 註 | `1С 6:12-13` | 林前 6:12–13 | 西里爾 С 誤作數字 |
