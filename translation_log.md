@@ -773,3 +773,18 @@
 | 3:19 註 | `nefllim` | *nefilim* | OCR 誤植 |
 | 4:16 註 | `Christianas` | *Christianos* | 轉寫誤植 |
 | 5:12 註 | `Ac I5:22` | 徒 15:22 | 大寫 I 誤作 1 |
+
+## 彼得後書 第 1–3 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:16 註 | `Rood` | Flood | OCR 誤植 |
+| 1:15 註 | `I Ke 3:18` | 彼前 3:18 | 字母 I 誤作 1 |
+| 3:9 註 | `Toralv` | Torah | OCR 誤植 |
+| 3:12 註 | `work to hasten its coining` | coming | OCR 誤植 |
+| 3:15 註 | `Sha'ui` | Sha'ul | OCR 誤植 |
+| 3:10 註 | `Rv I:3N` | 啟 1:3 註 | 大寫 I 誤作 1 |
+| 3:10 註 | `1С 7:29` | 林前 7:29 | 西里爾 С 誤作數字 |
+| 3:10 註 | `Ro 2M4-16` | 羅 2:4–16 | OCR 誤植 |
+| 2:4 註 | `defi lement` | defilement | 空格誤植 |
+| 2:15 註 | `Bil 'am` | Bil'am | 空格誤植 |
