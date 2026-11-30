@@ -788,3 +788,20 @@
 | 3:10 註 | `Ro 2M4-16` | 羅 2:4–16 | OCR 誤植 |
 | 2:4 註 | `defi lement` | defilement | 空格誤植 |
 | 2:15 註 | `Bil 'am` | Bil'am | 空格誤植 |
+
+## 約翰一書 第 1–5 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:9 註 | `tnins action` | transaction | OCR 誤植 |
+| 1:5 註 | `yelzer ru'` | *yetzer ra'* | OCR 誤植 |
+| 1:10 註 | `thai he had kepi` | that he had kept | OCR 誤植 |
+| 1:9 註 | `kind ol eotlly` | kind of godly | OCR 誤植 |
+| 1:6 註 | `judgmenl` | judgment | OCR 誤植 |
+| 2:8 註 | `Rabbi Akiva` | 拉比亞基巴 | 保留音譯 |
+| 2:16 註 | `ftxxi` | food | OCR 誤植 |
+| 3:2 註 | `1С 15:35` | 林前 15:35 | 西里爾 С 誤作數字 |
+| 3:14 註 | `deain` | death | OCR 誤植 |
+| 4:1 註 | `or'having` | of having | OCR 誤植 |
+| 4:8 註 | `tht Blessed Trinity` | the Blessed Trinity | OCR 誤植 |
+| 4:8 註 | `ihey are` | they are | OCR 誤植 |
