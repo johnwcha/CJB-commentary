@@ -837,3 +837,15 @@
 | 2:10 註 | `I1:1-2N` | 11:1–2 註 | 字母 I 誤作 1 |
 | 3:7 註 | `HaKadosh the key of David` | *HaKadosh*, the one who has the key of David | 原文脫漏 |
 | 3:12 註 | `New Yenishalayim` | New Yerushalayim | OCR 誤植 |
+
+## 啟示錄 第 4–6 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 4:1 註 | `Daniel 11:26-27` | 但 9:26–27 | 章節誤植（七十個七） |
+| 5:6 註 | `1С5:6-8` | 林前 5:6–8 | 西里爾 С 誤作數字 |
+| 6:8 註 | `Leviticus 16:14-26` | 利 16:14–26 | 保留原文（贖罪日經文） |
+| 6:17 註 | `Lanib` | Lamb | OCR 誤植 |
+| 6:17 註 | `5.-5-6&NN` | 5:5–6 各註 | OCR 誤植 |
+| 4:4 註 | `Sh 'khinah` | *Sh'khinah* | 空格誤植 |
+| 6:9 註 | `Avot diRabbi Natan` | *Avot diRabbi Natan* | 保留原名 |
