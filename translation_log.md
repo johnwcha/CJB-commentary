@@ -757,3 +757,19 @@
 | 4:7 註 | `Dee from you` | flee from you | OCR 誤植 |
 | 5:3 註 | `neai` | near | OCR 誤植 |
 | 5:16 註 | `i had to wake up` | I had to wake up | OCR 誤植 |
+
+## 彼得前書 第 1–5 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:3 註 | `Bom again` | Born again | OCR 誤植 |
+| 1:5 註 | `Л deliverance` | A deliverance | OCR 誤植（西里爾字母） |
+| 1:1 | `Bythinia` | Bithynia | 地名拼寫 |
+| 1:22 註 | `1С 11:25` | 林前 11:25 | 西里爾 С 誤作數字 |
+| 2:9 註 | `Cod` | God | OCR 誤植 |
+| 2:17 註 | `Ro 13:l-7` | 羅 13:1–7 | 小寫 l 誤作 1 |
+| 2:24 註 | `Mt 1O:38N` | 太 10:38 註 | 字母 O 誤作 0 |
+| 2:25 註 | `KJ V` | KJV | 空格誤植 |
+| 3:19 註 | `nefllim` | *nefilim* | OCR 誤植 |
+| 4:16 註 | `Christianas` | *Christianos* | 轉寫誤植 |
+| 5:12 註 | `Ac I5:22` | 徒 15:22 | 大寫 I 誤作 1 |
