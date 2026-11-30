@@ -743,3 +743,17 @@
 | 13:11 註 | `v. U` | 第 11 節 | OCR 誤植 |
 | 13:14 註 | `w. 18-21` | 第 18–21 節 | OCR 誤植 |
 | 13:20 註 | `bom`、`Iike` | born、like | OCR 誤植 |
+
+## 雅各書 第 1–5 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:1 註 | `1 Kc 1:1` | 彼前 1:1 | 書卷縮寫誤植 |
+| 1:11 註 | `tin: sharav` | the *sharav* | OCR 誤植 |
+| 1:11 註 | `lews` | Jews | OCR 誤植 |
+| 1:25 註 | `per-% feet` | perfect | OCR 誤植 |
+| 2:2 註 | `sunaxoge` | *sunagōgē* | 轉寫誤植 |
+| 2:18 註 | `ray works` | my works | OCR 誤植 |
+| 4:7 註 | `Dee from you` | flee from you | OCR 誤植 |
+| 5:3 註 | `neai` | near | OCR 誤植 |
+| 5:16 註 | `i had to wake up` | I had to wake up | OCR 誤植 |
