@@ -688,3 +688,22 @@
 | 標題 | `Phelemon` | Philemon | 檔名與標題拼字誤植 |
 | 1:10 註 | `Shu'ul` | Sha'ul | OCR 誤植 |
 | 1:10 註 | `1С 4:15` | 林前 4:15 | 西里爾字母誤植 |
+
+## 希伯來書 第 1–5 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:1 註 | `1С 9:19-22` | 林前 9:19–22 | 西里爾字母誤植 |
+| 1:2 註 | `Adonui` | Adonai | OCR 誤植 |
+| 1:2 註 | `n the beginning` | In the beginning | 漏字 |
+| 1:8 註 | `О God` | O God | 西里爾字母誤植 |
+| 1:13 註 | `Le vitical` | Levitical | OCR 誤植 |
+| 2:1 註 | `heed lo` | heed to | OCR 誤植 |
+| 2:6 註 | `acohen` | a cohen | OCR 誤植 |
+| 2:8 註 | `Warn lurch` | olam hazeh | OCR 嚴重誤植 |
+| 2:11 註 | `1С 15:8` | 林前 15:8 | 西里爾字母誤植 |
+| 3:7 註 | `Romel` | Rome | OCR 誤植 |
+| 3:13 註 | `Yalkul`、`Shirn'oni` | Yalkut、Shim'oni | OCR 誤植 |
+| 4:9 註 | `SAdMwf`、`S/ia?fta/` | Shabbat | OCR 嚴重誤植 |
+| 4:14 註 | `1 Yn`、`Mt 4:1-1 l` | 約一、太 4:1–11 | OCR 誤植 |
+| 5:10 註 | `l:11N` | 7:11 註 | OCR 誤植 |

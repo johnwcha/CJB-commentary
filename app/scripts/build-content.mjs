@@ -29,7 +29,7 @@ const BOOKS = [
   { id: '2timothy', zh: '提摩太後書', en: '2 Timothy', abbr: '提後', group: 'pauline', order: 16, chapterCount: 4, first: 18, restStart: 211 },
   { id: 'titus', zh: '提多書', en: 'Titus', abbr: '多', group: 'pauline', order: 17, chapterCount: 3, first: 19, restStart: 214 },
   { id: 'philemon', zh: '腓利門書', en: 'Philemon', abbr: '門', group: 'pauline', order: 18, chapterCount: 1, first: 20 },
-  { id: 'hebrews', zh: '希伯來書', en: 'Hebrews', abbr: '來', group: 'general', order: 19, chapterCount: 13 },
+  { id: 'hebrews', zh: '希伯來書', en: 'Hebrews', abbr: '來', group: 'general', order: 19, chapterCount: 13, first: 21, restStart: 216 },
   { id: 'james', zh: '雅各書', en: 'James', abbr: '雅', group: 'general', order: 20, chapterCount: 5 },
   { id: '1peter', zh: '彼得前書', en: '1 Peter', abbr: '彼前', group: 'general', order: 21, chapterCount: 5 },
   { id: '2peter', zh: '彼得後書', en: '2 Peter', abbr: '彼後', group: 'general', order: 22, chapterCount: 3 },
