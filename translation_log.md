@@ -707,3 +707,22 @@
 | 4:9 註 | `SAdMwf`、`S/ia?fta/` | Shabbat | OCR 嚴重誤植 |
 | 4:14 註 | `1 Yn`、`Mt 4:1-1 l` | 約一、太 4:1–11 | OCR 誤植 |
 | 5:10 註 | `l:11N` | 7:11 註 | OCR 誤植 |
+
+## 希伯來書 第 6–10 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 6:2 註 | `сал be presented` | can be presented | OCR／西里爾字母誤植 |
+| 6:6 註 | `Son of Cod` | Son of God | OCR 誤植 |
+| 7:4 註 | `Ср. Деят. 20:35` | 徒 20:35 | 俄文誤植 |
+| 7:8 註 | `1,'vi`、`L'vi` | Levi、L'vi | OCR 誤植 |
+| 7:11 註 | `If it had been possible` 段 | 依上下文整理 | OCR 斷行 |
+| 8:4 註 | `УевЬш'9` | Yeshua's | OCR 嚴重誤植 |
+| 8:5 註 | `Teot of Meeting` | Tent of Meeting | OCR 誤植 |
+| 8:8 註 | `Не says` | He says | 西里爾字母誤植 |
+| 8:32 註 | `7V>ra/i-true` | Torah-true | OCR 嚴重誤植 |
+| 9:1 註 | `vahanut` | cahanut | OCR 誤植 |
+| 9:27 註 | `1 myself`、`1 am` | I myself、I am | OCR 誤植（數字 1） |
+| 10:3 註 | `1 Th 4:13` | 帖前 4:13 | 誤植 |
+| 10:26 註 | `w. 27`、`w. 24-25` | 第 27 節、第 24–25 節 | OCR 誤植 |
+| 10:37 註 | `Как и в Рим. 1:17` | 正如羅 1:17 | 俄文誤植 |
