@@ -877,3 +877,16 @@
 | 12:9 註 | `diaboios` | *diabolos* | OCR 誤植 |
 | 12:3 註 | `drako` | *drakōn* | 轉寫缺漏 |
 | 12:10 註 | `Jobi 40` | 伯 40 | OCR 誤植 |
+
+## 啟示錄 第 13–15 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 13:1 註 | `anli-Messiah` | anti-Messiah | OCR 誤植 |
+| 13:16 註 | `t''fillin` | *t'fillin* | 引號誤植 |
+| 13:18 註 | `Iesous` | *Iēsous* | 轉寫缺漏 |
+| 14:10 註 | `Pseudipegraphic` | Pseudepigraphic | OCR 誤植 |
+| 14:20 註 | `Jeremiah 61:33` | 耶 51:33 | 章節誤植 |
+| 14:13 註 | `1С 3:8-15` | 林前 3:8–15 | 西里爾 С 誤作數字 |
+| 15:5 註 | `к 'ruvim` | *k'ruvim* | 西里爾字母誤植 |
+| 15:3 註 | `w. 3b-4` | 第 3b–4 節 | OCR 誤植 |
