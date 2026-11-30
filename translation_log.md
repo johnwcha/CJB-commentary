@@ -805,3 +805,12 @@
 | 4:1 註 | `or'having` | of having | OCR 誤植 |
 | 4:8 註 | `tht Blessed Trinity` | the Blessed Trinity | OCR 誤植 |
 | 4:8 註 | `ihey are` | they are | OCR 誤植 |
+
+## 約翰二書 第 1 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 第 5 節註 | `1 Yn 2:3-1` | 約一 2:3–11 | OCR 誤植 |
+| 第 7 節註 | `2 Ke 2:1-25` | 彼後 2:1–22 | 章節範圍誤植 |
+| 第 7 節註 | `I Yn 4:2` | 約一 4:2 | 字母 I 誤作 1 |
+| 第 7 節註 | `Yeshua's Messiahship` | 耶穌的彌賽亞身分 | 依譯文語境改寫 |
