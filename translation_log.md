@@ -903,3 +903,16 @@
 | 17:16 註 | `lire` | fire | OCR 誤植 |
 | 18:12 註 | `1С 6:9-10` | 提前 6:9–10 | 書卷縮寫誤植 |
 | 18:21 註 | `Gat-Sh'manim` | *Gat-Sh'manim* | 保留原名 |
+
+## 啟示錄 第 19–21 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 19:16 註 | `baiah 13` | 賽 13 | OCR 誤植（Isaiah） |
+| 19:20 註 | `1С 15:25-28` | 林前 15:25–28 | 西里爾 С 誤作數字 |
+| 20:2 註 | `eternJ` | eternal | OCR 誤植 |
+| 20:7 註 | `С. Е.` | C.E. | 西里爾字母誤植 |
+| 20:7 註 | `longsu tiering` | longsuffering | 空格誤植 |
+| 20:7 註 | `Pseude-pigrapha` | Pseudepigrapha | OCR 誤植 |
+| 21:10 註 | `New Yenishalayim` | New Yerushalayim | OCR 誤植 |
+| 21:8 註 | `w. 14-15` | 第 14–15 節 | OCR 誤植 |
