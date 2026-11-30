@@ -823,3 +823,17 @@
 | 第 1 節註 | `limes` | times | OCR 誤植 |
 | 第 7 節註 | `lor` | for | OCR 誤植 |
 | 第 12 節註 | `claque` | 黨羽 | 法文借詞，依語境意譯 |
+
+## 啟示錄 第 1–3 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:1 註 | `Yochaflan` | Yochanan | OCR 誤植 |
+| 1:8 註 | `Tunakh` | Tanakh | OCR 誤植 |
+| 1:8 註 | `kunos о theos о pantokrator` | *kurios ho theos ho pantokratōr* | OCR 誤植 |
+| 1:7 註 | `gi` | *gē* | 轉寫缺漏 |
+| 2:4 註 | `reded i cation` | rededication | 空格誤植 |
+| 2:13 註 | `Мига/liturgy` | Martyrs' liturgy | OCR 誤植（西里爾字母） |
+| 2:10 註 | `I1:1-2N` | 11:1–2 註 | 字母 I 誤作 1 |
+| 3:7 註 | `HaKadosh the key of David` | *HaKadosh*, the one who has the key of David | 原文脫漏 |
+| 3:12 註 | `New Yenishalayim` | New Yerushalayim | OCR 誤植 |
