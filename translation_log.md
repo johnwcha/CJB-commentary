@@ -1105,3 +1105,18 @@
 | 7:42 註 | `1 Chronicles 7:11, 14`、`Nalzeret` | 代上 17:11、14、Natzeret | 大衛王室應許在第 17 章；地名 OCR 誤植 |
 | 8:5、11–12 註 | `Tarah`、`Brace MeUger`、`8: UN`、`menoruhs`、`wou Id`、`si nging` | Torah、Bruce Metzger、8:11 註、menorahs、would、singing | 修復詞形、專名與節號 |
 | 8:59 註 | 第 57、58 節的引頭位於第 59 節之後 | 保留來源錨點並標明各引頭的經節 | 兩則註釋都與第 59 節的反應相連 |
+
+## 約翰福音 第 9–12 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 9:6 註 | `but they must knead it`、`Lk 6:7N` | 卻不可揉拌、路 6:9 註 | [《米示拿・安息日》24:3](https://www.sefaria.org/Mishnah_Shabbat.24.3) 有否定詞；本庫路加福音安息日醫治的相關註在 6:9 |
+| 9:22 註 | `Fora family` | For a family | OCR 漏空格 |
+| 10:16 註 | `Mt 10:5`、`Mt 25:31^6` | 太 10:5–6、太 25:31–46 | 「以色列家迷失的羊」在 10:6；後一段末節 OCR 誤植 |
+| 10:16 註 | 聖經譯本及語言數量 | 保留原數字並標明為作者寫作時的資料 | 不將歷史統計當作現況 |
+| 10:18、22 註 | `perpretator`、`fulilller`、`oicohanim`、`Ac 6: IN`、`re.dedication` | perpetrator、fulfiller、of cohanim、徒 6:1 註、rededication | OCR 誤植 |
+| 10:22 註 | `reported in the book of 2 Maccabees` | 燈油神蹟見《塔木德・安息日》21b | [《安息日》21b](https://www.sefaria.org/Shabbat.21b.10) 記載燈油神蹟；[《馬加比二書》10:1–8](https://bible.usccb.org/bible/2maccabees/10) 記載重新奉獻聖殿及八日慶典 |
+| 10:22 註 | 聖誕時節自殺率最高 | 明確歸屬於作者，並補資料說明 | 美國[國家衛生統計中心](https://portugues.cdc.gov/nchs/blog/posts/2021/11/suicide-in-america-declined-during-the-pandemic.html) 的長期資料不支持這項說法 |
+| 11:2、4、20、24、39 註 | `Mirvani`、`El'uzar`、`tocomfort`、`sittingshiv'ah`、`Taruikh`、`P'ruxhim`、`fora period` | Miryam、El'azar、to comfort、sitting shiv'ah、Tanakh、P'rushim、for a period | 專名和詞形 OCR 誤植 |
+| 12:16、24–25 註 | `Mt 2 1: 1-11`、`1С`、`MJ 12:1` | 太 21:1–11、林前、來 12:2 | 「開創並成全信心」出自來 12:2 |
+| 12:41、43 註 | `mdn lilled`、`heavenly arums`、`Yesha'yibu`、`PYmMh`、`1>:22N` | train filled、heavenly armies、Yesha'yahu、P'rushim、9:22 註 | 以賽亞引文對照賽 6:1–3；逐出會堂見約 9:22 |
