@@ -1076,3 +1076,18 @@
 | 23:25、34 註 | `w. 14-16`、`claimed lo`、`1С`、`44 45`、`Lxird` | vv. 14–16、claimed to、林前、44–45、Lord | OCR 誤植 |
 | 24:13、19、27、46、53 註 | `taimidim`、`lalmidim`、`1С`、`Ac I:I` | talmidim、林前、徒 1:1 | OCR 誤植 |
 | 24:53 後 | `return to contents` | 省略 | 來源網頁的導覽連結 |
+
+## 約翰福音 第 1–4 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 1:1 註 | `Isaiah 55:11`、`Andseel9:17N` | 賽 55:10–11、另見 19:17 註 | 引文涵蓋兩節；修正節號及 OCR 黏字 |
+| 1:3–11 註 | `Anus`、`Immcrscr`、`Eretz-hrael` | Arius、Immerser、Eretz-Israel | OCR 誤植 |
+| 1:4 註 | 俄文「耶穌是世人的真光」 | 保留 1:9 註 | 俄文重複 1:9 的英文註 |
+| 1:14 註 | `Mt 24:37`、`fien-Yechiel`、`Sh'kliiiuih` | 太 24:36、ben-Yechiel、Sh'khinah | 引文在太 24:36；人名與術語 OCR 誤植 |
+| 1:16–19、29 註 | `charts`、`then`、`monogenis`、`.Indians`、`loudaioi`、`1С` | charis、chen、monogenēs、Judeans、Ioudaioi、林前 | 依詞義及上下文修復字形和轉寫 |
+| 2:5–6、22–23 註 | `GuneV`、`melritas`、`Mt 12:39^1`、`3:1 ft.I` | gynai、metrētas、太 12:39–41、3:1 起 | 呼格、容量單位及參照 OCR 誤植 |
+| 2:13、20 註 | 俄文段落 | 分別保留 2:13 和 2:21 的對應英文註譯文 | 俄文重複英文；第二聖殿的 46 年註在來源位於 2:21 |
+| 3:1–5、36 註 | `lcam`、`Sanhedhn`、`aJso`、`demising`、`trast` | learn、Sanhedrin、also、cleansing、trust | OCR 誤植 |
+| 4:9、19、26 註 | `!O:33N`、`supematurally`、`13:9` | 路 10:33 註、supernaturally、約 13:19 | OCR 誤植；「我是」在約 13:19 |
+| 4:27、44 註 | 第 27 節後的英文註及第 44 節後的俄文參照 | 合併置於 4:44 | 英文引頭出自 4:44；俄文重複同三處參照 |
