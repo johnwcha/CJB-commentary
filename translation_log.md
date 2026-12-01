@@ -1091,3 +1091,17 @@
 | 3:1–5、36 註 | `lcam`、`Sanhedhn`、`aJso`、`demising`、`trast` | learn、Sanhedrin、also、cleansing、trust | OCR 誤植 |
 | 4:9、19、26 註 | `!O:33N`、`supematurally`、`13:9` | 路 10:33 註、supernaturally、約 13:19 | OCR 誤植；「我是」在約 13:19 |
 | 4:27、44 註 | 第 27 節後的英文註及第 44 節後的俄文參照 | 合併置於 4:44 | 英文引頭出自 4:44；俄文重複同三處參照 |
+
+## 約翰福音 第 5–8 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 5:16、29、47 註 | `Shabbai`、`9:1-4]`、`Ac 24M5`、`v. 3t` | Shabbat、約 9:1–41、徒 24:15、第 31 節 | 依安息日醫治、復活及見證的上下文修復 OCR |
+| 5:37、39 註 | 第 37 節後的俄文註 | 保留第 39 節後的對應英文註譯文，標明引頭在第 37 節 | 俄文重複英文 |
+| 6:15、33、66 註 | `malting`、`Mk 6:32^4`、`'lie"`、`sanr`、`'amah` | making、可 6:32–44、He、sarx、'amalo | OCR 誤植；依上下文和傳 8:15 修復轉寫 |
+| 6:69 註 | 俄文註 | 保留相同的英文註譯文 | 俄文重複英文參照 |
+| 7:1–2、15、23、37 註 | `V'hudah`、`Yemshalayim`、`'am-ha 'areti`、`Shabbut`、`Hushana Kabbah` | Y'hudah、Yerushalayim、'am-ha'aretz、Shabbat、Hoshana Rabbah | 依上下文及同章其他拼法修復 OCR |
+| 7:8 註 | `Ac 2:17`、`2:4N` | 徒 12:17、約 2:4 | 徒 12:17 提及雅各；約 2:4 的相關註釋在本庫來源第 5 節後 |
+| 7:42 註 | `1 Chronicles 7:11, 14`、`Nalzeret` | 代上 17:11、14、Natzeret | 大衛王室應許在第 17 章；地名 OCR 誤植 |
+| 8:5、11–12 註 | `Tarah`、`Brace MeUger`、`8: UN`、`menoruhs`、`wou Id`、`si nging` | Torah、Bruce Metzger、8:11 註、menorahs、would、singing | 修復詞形、專名與節號 |
+| 8:59 註 | 第 57、58 節的引頭位於第 59 節之後 | 保留來源錨點並標明各引頭的經節 | 兩則註釋都與第 59 節的反應相連 |
