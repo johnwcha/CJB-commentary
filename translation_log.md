@@ -1160,3 +1160,15 @@
 | 3:13、23 註 | `Kcla`、`Yn 10:31`、`cohanhn`、`Mt 5:17-2()&NN` | Kefa、約 10:30、cohanim、太 5:17–20 及各註 | OCR 誤植；「我與父原為一」在約 10:30 |
 | 4:5、13、24、27、31 註 | `ToraA-teachers`、`HaKudesh`、`Boris И`、`JGod's]`、`Mt 14M-12`、`5:47N`、`Tilled` | Torah-teachers、HaKodesh、Boris II、[God's]、太 14:1–12、太 5:47 註、filled | OCR 誤植；關於 Goyim 的相應註明列於太 5:47 |
 | 5:30、34、37 註 | `Mt IO:38N`、`siavros`、`Rahbr`、`Rahban`、`toanend`、`Wanof the Jews` | 太 10:38、stavros、Rabbi、Rabban、to an end、Wars of the Jews | OCR 誤植及漏空格 |
+
+## 使徒行傳 第 6–10 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 6:1、7、14 註 | `Ellenistan`、`Ehmious`、`7z 'dukim`、`searching1`、`Pinch&s`、`Halakhoi`、`Tosafoi` | Hellēnistōn、Hebraiōn、Tz'dukim、searching、Pinchas、Halakhot、Tosafot | 希臘文、希伯來文轉寫及引文 OCR 誤植 |
+| 7:30、51–53、58 註 | 創 48:15、`Tamkh`、`TanaWs`、`VTT`、`eshdat tamo`、`Midrash Kabbah`、`TwaA-teachers`、利 24:24 | 創 48:15–16、Tanakh、VII、eshdat lamo、Midrash Rabbah、Torah-teachers、利 24:14 | 創 48:16 提到使者；利 24:14 是把咒詛者帶出營外的經文，後段引句亦標 24:14；其餘為 OCR 誤植 |
+| 8:26–28、33、35 註 | `'A/a`、`'/\/;i Road`、`bum`、`ips`、`lakes`、賽 52:11–53:12、賽 53:11、`p 'skat`、`3S&N` | 'Aza、'Aza Road、burn、ops、takes、賽 52:13–53:12、賽 53:10、p'shat、35 及註 | 僕人之歌從賽 52:13 開始；「看見後裔」見賽 53:10；其餘為 OCR 誤植 |
+| 8:39–40、9:32 註 | 港口城市數目、當時所知的彼拉多銘文及呂大人口 | 譯文標明為作者寫作時的資料 | 保留歷史敘述的時間範圍 |
+| 9:2、4、10、23、43 註 | `'4he Way`、`bai-kol`、`hulakhuhY`、`Chiinanyah`、`loudaioi`、`kind ofj` | the Way、bat-kol、halakhah、Chananyah、Ioudaioi、kind of | OCR 誤植 |
+| 10:14、19、21、29、41 註 | `ireif`、`kashrul`、`Неге`、`allnphuhs`、`1С` | treif、kashrut、Here、allophylos、林前 | OCR 誤植；10:29 註依來源保留錨點，引頭標明所論為第 28 節 |
+| 10:45 註 | `Ga2:12cN,Ti` | 保留現存參照，譯註標明缺文 | 本庫分章及合併版均在 `Ti` 截斷；上文已明引多 1:10 |
