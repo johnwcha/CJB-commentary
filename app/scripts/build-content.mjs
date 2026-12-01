@@ -36,7 +36,7 @@ const BOOKS = [
   { id: '1john', zh: '約翰一書', en: '1 John', abbr: '約一', group: 'general', order: 23, chapterCount: 5, first: 25, restStart: 238 },
   { id: '2john', zh: '約翰二書', en: '2 John', abbr: '約二', group: 'general', order: 24, chapterCount: 1, first: 26 },
   { id: '3john', zh: '約翰三書', en: '3 John', abbr: '約三', group: 'general', order: 25, chapterCount: 1, first: 27 },
-  { id: 'jude', zh: '猶大書', en: 'Jude', abbr: '猶', group: 'general', order: 26, chapterCount: 1 },
+  { id: 'jude', zh: '猶大書', en: 'Jude', abbr: '猶', group: 'general', order: 26, chapterCount: 1, first: 28 },
   { id: 'revelation', zh: '啟示錄', en: 'Revelation', abbr: '啟', group: 'apocalyptic', order: 27, chapterCount: 22, first: 29, restStart: 242 },
 ]
 

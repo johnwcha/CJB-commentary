@@ -925,3 +925,13 @@
 | 22:7 註 | `New Yenishalayim` | New Yerushalayim | OCR 誤植 |
 | 22:12 註 | `1С 6:2-3` | 林前 6:2–3 | 西里爾 С 誤作數字 |
 | 22:15 註 | `kunes` | *kunes* | 保留轉寫 |
+
+## 猶大書 第 1 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 第 1 節註 | `1С 9:5` | 林前 9:5 | 西里爾 С 誤作數字 |
+| 第 11 節註 | `nol` | not | OCR 誤植 |
+| 第 9 節註 | `Targum Yonalan` | *Targum Yonatan* | OCR 誤植 |
+| 第 9 節註 | `Mikha'el` | *Mikha'el* | 保留轉寫 |
+| 第 24 節註 | `Sh'khmah` | *Sh'khinah* | OCR 誤植 |
