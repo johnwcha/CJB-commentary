@@ -1146,3 +1146,17 @@
 | 19:39–40 註 | `acijuiring`、`К continues` | acquiring、It continues | OCR 誤植 |
 | 20:8、16、19、22、28 註 | `oilier tat in id`、`Rabhan`、`kilmidim`、`aleikheml`、`Ruuch`、`propositionaJ`、`14.28` | other talmid、Rabban、talmidim、aleikhem!、Ruach、propositional、14:28 | 字形、轉寫和章節標點 OCR 誤植 |
 | 21:25 註 | `Lk 2;52N` | 路 2:52 註 | 章節分隔符 OCR 誤植 |
+
+## 使徒行傳 第 1–5 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 1:1 註前 | 重複的 `In the first book, I wrote about everything Yeshua set out to do and teach,` | 僅譯註釋的引頭及其解說 | 原文重複第 1 節經文，依風格指南省略經文本身 |
+| 1:3、8、12、24 註 | `1С`、`Lk 24:47^9`、`2,0(X)`、`Mt 7:20&N` | 林前、路 24:47–49、2,000 肘、太 7:21 及註 | 修復 OCR；本庫關於「主」的相應來源註在太 7:21 |
+| 1:8 註 | 聖經已譯成約 2,000 種語言 | 保留原數字並標明為寫作當時資料 | 不將歷史統計當作現況 |
+| 2:1、13、24、42 註 | `SukkoV`、`Shavu'oi`、`Shabbai`、`leam`、`matzrei-Sh ЪГ`、`koinnnia`、`I4M9` | Sukkot、Shavu'ot、Shabbat、learn、matzrei-Sh'ol、koinōnia、徒 14:19 | 修復 OCR 字形及轉寫 |
+| 2:1、21、23、41–42、47 註 | `Jeremiah 31:32(31)`、`Mt 26:45`、`Mt 27:41`、`1:14`、`Lk 22:20`、`vv. 42-41` | 耶 31:32〔另一節號 31:33〕、太 27:45、太 27:40、徒 1:15、路 22:19、徒 2:42–47 | 按同註的另一參照及各引句所在節號更正 |
+| 3:1 註 | `B'rakhot 2bb` | 《祝禱》26b | [《祝禱》26b](https://www.sefaria.org/Berakhot.26b?lang2=en) 論三次禱告和每日聖殿獻祭的關係；聖殿被毀後取代獻祭是作者的說明 |
+| 3:13、23 註 | `Kcla`、`Yn 10:31`、`cohanhn`、`Mt 5:17-2()&NN` | Kefa、約 10:30、cohanim、太 5:17–20 及各註 | OCR 誤植；「我與父原為一」在約 10:30 |
+| 4:5、13、24、27、31 註 | `ToraA-teachers`、`HaKudesh`、`Boris И`、`JGod's]`、`Mt 14M-12`、`5:47N`、`Tilled` | Torah-teachers、HaKodesh、Boris II、[God's]、太 14:1–12、太 5:47 註、filled | OCR 誤植；關於 Goyim 的相應註明列於太 5:47 |
+| 5:30、34、37 註 | `Mt IO:38N`、`siavros`、`Rahbr`、`Rahban`、`toanend`、`Wanof the Jews` | 太 10:38、stavros、Rabbi、Rabban、to an end、Wars of the Jews | OCR 誤植及漏空格 |
