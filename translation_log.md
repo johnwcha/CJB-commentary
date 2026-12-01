@@ -1210,3 +1210,13 @@
 | 23:31 註 | 安提帕底的註只有俄文 | 中文據俄文譯出，標明所用語言 | 分章版、合併版和[來源網頁](https://kifakz.github.io/eng/bible/stern/stern_deyatelnost_23.html)均只有俄文註 |
 | 24:7–8 註 | 第 7 節的俄文註與第 8 節的英文註重複 | 分章來源保留第 8 節英文，中文據此譯一次 | 第 8 節引頭標明所論為第 6–8 節的異文 |
 | 24:15、21、24；25:11、13 註 | `1 Th4:12-17`、`vv. 6b, 14-16`、`12: IN`、`Ro 1:1O-15`、`12:3N` | 帖前 4:13–17、徒 24:5 下半、14–16 節、12:1 註、羅 1:10–15、徒 12:1 及註 | 復活的論述起於帖前 4:13；拿撒勒派在徒 24:5 下半；亞基帕一世生平的註在 12:1；其餘為 OCR 誤植 |
+
+## 使徒行傳 第 26–28 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 26:3、8–9、15–16、20、23、26、29 註 | `Uc 21:12-15`、`loudaioi`、`[proclamation!`、`thought il my duty`、`Mt 1:IN`、`1R:9-1O`、`metanoied and epixtrepho`、`-23`、`Sha HI`、`Chrisiianos`、`Christianas`、`Natzraiim` | 路 21:12–15、Ioudaioi、[proclamation]、thought it my duty、太 1:1 註、18:9–10、metanoeō、epistrephō、論第 22–23 節、Sha'ul、Christianos、Natzratim | OCR 及希臘文轉寫；保留來源錨點，標出所論經節 |
+| 26:20 註 | `Mt 23:3` | 太 4:17 | 耶穌呼籲人悔改見太 4:17；太 23:3 論文士和法利賽人 |
+| 27:9、14、41 註 | `oVkippur`、`tried lo`、`the stem was broken`、`which, 1 hope` | of kippur、tried to、the stern was broken、which, I hope | OCR 誤植；本節與「船頭」相對的部位是船尾 |
+| 28:8、23 註 | `Lk 12:13`、`Ac 14:5`；列舉「神的國」用語的句子 | 路 13:13、徒 14:22；改作舉例 | 耶穌按手醫治婦人見路 13:13；徒 14:22 提到「神的國」，20:25 和 28:31 等也有國度用語 |
+| 28:23、25、27–28、31 註 | `15: ION`、`miizvot`、`apisted`、`repealed`、`dot'shuvah`、`curlier`、`Roll:lff.`、`lime of freedom` | 15:10 註、mitzvot、apisteō、repeated、do t'shuvah、earlier、羅 11:1 以下、time of freedom | OCR 誤植及希臘文轉寫 |
