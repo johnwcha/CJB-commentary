@@ -1184,3 +1184,16 @@
 | 15:1–2、8、10、20–21 註 | `Galatians 2:1 Iff.`、`/' 'rit-milah`、`16M-3`、`Yerushalayint`、`Tartakh`、`Sh 'ma`、`sh'ckttah`、`Shabbai` | 加 2:11 以下、b'rit-milah、16:1–3、Yerushalayim、Tanakh、Sh'ma、sh'chitah、Shabbat | OCR 誤植 |
 | 15:11、18 註 | 第 11 節後是俄文註，同一註的英文在第 18 節後 | 分章來源將英文註移回 15:11，刪除重複的俄文；譯文只譯一次 | 所論是彼得講話的總結；第 18 節後關於雅各的註留在原處 |
 | 15:21、23 註 | `1С 10:31`；信函的寄件人、收件人及問候語 | 林前 10:31–32；將分章來源的信函開頭併入第 23 節經文行，雙語閱讀器即省略經文並保留註釋引頭 | 不使猶太人跌倒的勸勉見 10:32；依風格指南省略經文本身 |
+
+## 使徒行傳 第 16–20 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 16:1、3–4、13、31 註 | `Mt I:IN`、`i .entile`、`Torah-tme`、`leaching`、`ab'rit-milah`、`Torcih`、`prosevche`、`11:2O-23N` | 太 1:1 註、Gentile、Torah-true、teaching、a b'rit-milah、Torah、proseuchē、11:20–23 註 | OCR 誤植及希臘文轉寫 |
+| 17:3、5、12 註 | `1С 15:3-^&N`、`ad he.`、`somewtiabsimilar-sounding`、`Вегеа`、`Thessaloniea` | 林前 15:3–4 及註、ad loc.、somewhat similar-sounding、Berea、Thessalonica | OCR 誤植 |
+| 18:6 註 | `Ezekiel 18:16-19` | 結 3:18–19 | 警戒惡人和先知的責任見結 3:18–19（另參 33:8–9）；結 18:16–19 說的是兒子不因父親的罪受罰 |
+| 18:18、21、23–25 註 | `lime`、`Pnscilla`、`2I:23-24`、`Yn 5: IN`、`I4:26-28`、`Yochanan(Mt` | time、Priscilla、21:23–24、約 5:1 註、14:26–28、Yochanan (Mt | OCR 誤植 |
+| 19:10、13 註 | `-10`、`Tyrannus'sjtfsAivaA`、`shut`、`scholi`、`yeshivahlmidrashah`、`Slia'ul`、`the mm of K'far-Sechanyah`、`40d^la` | 引頭標明此註論第 8–10 節；Tyrannus's yeshivah、shul、scholē、yeshivah/midrashah、Sha'ul、the man of K'far-Sechanyah、40d–41a | 保留來源錨點；修復 OCR 誤植 |
+| 19:13、19 註 | `the present century`；五萬德拉克馬折合至少 200 萬美元 | 譯明二十世紀及作者寫作時的美元估算 | 保留作者當時的資料與推算 |
+| 20:3 註 | `4:lff.`、`2 l:27ff.`、`4:217` | 4:1 以下、21:27 以下、4:21 | 圖表節號 OCR 誤植 |
+| 20:7 註 | `the meeting in Ephesus`、`in this city` | 譯註區分特羅亞的聚會和以弗所的例子 | 徒 20:5–6 所載聚會地點是特羅亞；徒 19:8–9、17、20 論及以弗所 |
