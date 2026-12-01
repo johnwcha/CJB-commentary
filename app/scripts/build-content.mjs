@@ -13,7 +13,7 @@ marked.setOptions({ gfm: true, breaks: false })
 const BOOKS = [
   { id: 'matthew', zh: '馬太福音', en: 'Matthew', abbr: '太', group: 'gospels', order: 1, chapterCount: 28, first: 3, restStart: 30 },
   { id: 'mark', zh: '馬可福音', en: 'Mark', abbr: '可', group: 'gospels', order: 2, chapterCount: 16, first: 4, restStart: 57 },
-  { id: 'luke', zh: '路加福音', en: 'Luke', abbr: '路', group: 'gospels', order: 3, chapterCount: 24 },
+  { id: 'luke', zh: '路加福音', en: 'Luke', abbr: '路', group: 'gospels', order: 3, chapterCount: 24, first: 5, restStart: 72 },
   { id: 'john', zh: '約翰福音', en: 'John', abbr: '約', group: 'gospels', order: 4, chapterCount: 21 },
   { id: 'acts', zh: '使徒行傳', en: 'Acts', abbr: '徒', group: 'history', order: 5, chapterCount: 28 },
   { id: 'romans', zh: '羅馬書', en: 'Romans', abbr: '羅', group: 'pauline', order: 6, chapterCount: 16, first: 8, restStart: 142 },

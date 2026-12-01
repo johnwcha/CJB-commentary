@@ -976,3 +976,16 @@
 | 14:61 註 | 俄文註釋 | 譯為中文 | 來源混入俄文，內容為賽 53:7 解釋 |
 | 13:6 | `我是基督` | 我是彌賽亞 | 依全書術語統一 |
 | 16:18 註 | `snake-handlers` | 弄蛇者 | 意譯 |
+
+## 路加福音 第 1–4 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:7 註 | `i 00-year-old` | 100-year-old | OCR 誤植 |
+| 1:7 註 | `90-ycar-old` | 90-year-old | OCR 誤植 |
+| 2:11 註 | `sdter` | *sōtēr* | OCR 誤植 |
+| 2:32 註 | `govim` | *goyim* | OCR 誤植 |
+| 2:52 註 | `Ihe` | the | OCR 誤植 |
+| 3:23 註 | `Toledot-Ye.ihu` | *Toledot-Yeshu* | OCR 誤植 |
+| 3:23 註 | `Maltityahu` | Mattityahu | OCR 誤植 |
+| 4:25 註 | `year-and-a-half` | 三年半 | 早期版本錯誤，已更正 |
