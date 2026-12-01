@@ -3,3 +3,7 @@
 *.pid
 raw/
 archive/
+dist/
+node_modules/
+.sites-runtime/
+.sites-checkout/

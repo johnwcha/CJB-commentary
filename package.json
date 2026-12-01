@@ -1,0 +1,9 @@
+{
+  "name": "cjb-commentary-sites",
+  "private": true,
+  "scripts": {
+    "install:ci": "npm --prefix app ci",
+    "build": "npm --prefix app run build -- --mode sites && node scripts/copy-site-build.mjs",
+    "test": "npm --prefix app test"
+  }
+}
