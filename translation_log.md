@@ -1132,3 +1132,17 @@
 | 15:1–2、16 註 | `I7:5-«`、`whai grows`、`calls lo mind`、`an one hand` | 結 17:5–8、what grows、calls to mind、on one hand | 節號和字形 OCR 誤植 |
 | 15:23 註 | `См. 1 Йн. 2:22-23 и ком.` | 見約壹 2:22–23 及註 | 此處僅有俄文參照，直接譯出 |
 | 16:2、10、15 註 | `does noi`、`1 Yn 2:l`、`1С 12:8-10N` | does not、約壹 2:1、林前 12:8–10 註 | OCR 誤植及西里爾字母混入 |
+
+## 約翰福音 第 17–21 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 17:3、12、15、17、20、23 註 | `nol`、`ciled`、`1С`、`agiason`、`shlkhim`、`s tor`、`Nord`、`imong`、`someiimes`、`GtKl's` | not、cited、林前、hagiason、shlichim、is for、word、among、sometimes、God's | 修復字形及統一轉寫 |
+| 18:11 註 | `We are told that the "servant of the cohen hagadol"` | 譯出可見的文字並標明缺文 | 本庫兩份轉錄及[來源網頁](https://kifakz.github.io/eng/bible/stern/stern_yohanan_18.html) 均在同一處中斷；譯註所列僕人姓名出自 18:10 |
+| 18:22、24 註 | `hagadoH`、`Кал alii`、`Kayat'a` | hagadol?、Kayafa | 標點和專名 OCR 誤植 |
+| 18:36 註 | `16:27&N` | 14:27 及註 | 比較本庫註釋；14:27 說明彌賽亞的平安如何在信徒生命中實現，16:27 沒有對應註釋 |
+| 19:17、31、34 註 | `1 i ke`、`1: la`、`Shabbat HaGadot`、`/j'sfuu`、`Tlie Passover Plot` | like、1:1 上半節、Shabbat HaGadol、p'shat、The Passover Plot | 引文、節號和轉寫 OCR 誤植 |
+| 19:27、36、39 註 | `2:4&N`、`1С 5:8&N`、`1 Ke 3:16` | 約 2:4–5 及註、林前 5:7–8 及註、彼前 3:15–16 | 補足本庫對應註所在經節、逾越節羊羔所在經節及為信仰辯明的經節 |
+| 19:39–40 註 | `acijuiring`、`К continues` | acquiring、It continues | OCR 誤植 |
+| 20:8、16、19、22、28 註 | `oilier tat in id`、`Rabhan`、`kilmidim`、`aleikheml`、`Ruuch`、`propositionaJ`、`14.28` | other talmid、Rabban、talmidim、aleikhem!、Ruach、propositional、14:28 | 字形、轉寫和章節標點 OCR 誤植 |
+| 21:25 註 | `Lk 2;52N` | 路 2:52 註 | 章節分隔符 OCR 誤植 |
