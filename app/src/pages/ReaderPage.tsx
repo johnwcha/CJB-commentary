@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useLocation, useParams } from 'react-router-dom'
 import Sidebar from '../components/Sidebar'
 import TopBar from '../components/TopBar'
+import ChapterPicker from '../components/ChapterPicker'
 import Rail from '../components/Rail'
 import ChapterView from '../components/ChapterView'
 import SearchPalette from '../components/SearchPalette'
@@ -28,6 +29,7 @@ export default function ReaderPage() {
   const [searchOpen, setSearchOpen] = useState(false)
   const [notesOpen, setNotesOpen] = useState(false)
   const [tocOpen, setTocOpen] = useState(false)
+  const [pickerOpen, setPickerOpen] = useState(false)
   const [sideOpen, setSideOpen] = useState(() => {
     try {
       return localStorage.getItem('cjb.sidebar') !== '0'
@@ -94,7 +96,7 @@ export default function ReaderPage() {
     if (!main) return
     if (target) {
       const el = document.getElementById(target)
-      if (el) main.scrollTo({ top: Math.max(0, el.offsetTop - 28) })
+      if (el) main.scrollTo({ top: Math.max(0, el.offsetTop - (main.querySelector('.topbar')?.clientHeight ?? 60) - 16) })
     } else {
       main.scrollTo({ top: 0 })
     }
@@ -138,7 +140,7 @@ export default function ReaderPage() {
   const jump = (v: number) => {
     const main = mainRef.current
     const el = document.getElementById(`v-${v}`)
-    if (main && el) main.scrollTo({ top: Math.max(0, el.offsetTop - 28), behavior: 'smooth' })
+    if (main && el) main.scrollTo({ top: Math.max(0, el.offsetTop - (main.querySelector('.topbar')?.clientHeight ?? 60) - 16), behavior: 'smooth' })
   }
 
   if (!meta) {
@@ -175,6 +177,8 @@ export default function ReaderPage() {
         <main className="main" id="main-content" tabIndex={-1} ref={mainRef}>
           <TopBar
             lang={lang}
+            current={{ bookId, chapter: chapterNum, abbr: meta.abbr, zh: meta.zh, en: meta.en }}
+            onChapterPicker={() => setPickerOpen(true)}
             onSearch={() => setSearchOpen(true)}
             onMenu={toggleMenu}
             onToc={() => setTocOpen(true)}
@@ -209,6 +213,8 @@ export default function ReaderPage() {
         )}
       </div>
       <SearchPalette open={searchOpen} onClose={() => setSearchOpen(false)} lang={lang} />
+      {pickerOpen && <ChapterPicker bookId={bookId} chapter={chapterNum} lang={lang}
+        onClose={() => setPickerOpen(false)} onToc={() => setTocOpen(true)} />}
       {tocOpen && chapter && (
         <div className="sheet-wrap open" onClick={() => setTocOpen(false)}>
           <div className="sheet-panel" onClick={(e) => e.stopPropagation()}>

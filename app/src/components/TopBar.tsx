@@ -9,11 +9,13 @@ type Props = {
   onMenu: () => void
   onToc: () => void
   onSearch: () => void
+  current: NavTarget
+  onChapterPicker: () => void
   prev?: NavTarget
   next?: NavTarget
 }
 
-export default function TopBar({ lang, onMenu, onToc, onSearch, prev, next }: Props) {
+export default function TopBar({ lang, onMenu, onToc, onSearch, current, onChapterPicker, prev, next }: Props) {
   const name = (n: NavTarget) => (lang === 'zh' ? n.zh : n.en)
   const short = (n: NavTarget) => (lang === 'zh' ? n.abbr : n.en)
 
@@ -22,11 +24,18 @@ export default function TopBar({ lang, onMenu, onToc, onSearch, prev, next }: Pr
       <button className="iconbtn menu-btn" onClick={onMenu} aria-label={t('menu', lang)} title={t('menu', lang)}>
         ☰
       </button>
+      <button className="chapter-picker-trigger" onClick={onChapterPicker} aria-haspopup="dialog"
+        aria-label={`${lang === 'zh' ? '選擇書卷與章節' : 'Choose book and chapter'}: ${name(current)} ${current.chapter}`}>
+        <span>{name(current)}</span><span className="current-chapter">{current.chapter}</span><span aria-hidden>▾</span>
+      </button>
       <button className="tool toc-top" onClick={onToc} title={lang === 'zh' ? '本章導覽' : 'Contents'}>
         {lang === 'zh' ? '目錄' : 'Contents'}
       </button>
-      <button className="tool search-top" onClick={onSearch}>
-        ⌕ <span className="search-top-label">{t('search', lang)}</span> <kbd>⌘K</kbd>
+      <button className="tool search-top" onClick={onSearch} aria-label={t('search', lang)}>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" />
+        </svg>
+        <span className="search-top-label">{t('search', lang)}</span> <kbd>⌘K</kbd>
       </button>
       <div className="top-actions">
         <div className="pager" role="group" aria-label={lang === 'zh' ? '章節導覽' : 'Chapter navigation'}>

@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "test": "node --test scripts/search.test.mjs",
     "content": "node scripts/build-content.mjs",
     "predev": "npm run content",
     "dev": "vite",
