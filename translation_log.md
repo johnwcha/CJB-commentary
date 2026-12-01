@@ -1120,3 +1120,15 @@
 | 11:2、4、20、24、39 註 | `Mirvani`、`El'uzar`、`tocomfort`、`sittingshiv'ah`、`Taruikh`、`P'ruxhim`、`fora period` | Miryam、El'azar、to comfort、sitting shiv'ah、Tanakh、P'rushim、for a period | 專名和詞形 OCR 誤植 |
 | 12:16、24–25 註 | `Mt 2 1: 1-11`、`1С`、`MJ 12:1` | 太 21:1–11、林前、來 12:2 | 「開創並成全信心」出自來 12:2 |
 | 12:41、43 註 | `mdn lilled`、`heavenly arums`、`Yesha'yibu`、`PYmMh`、`1>:22N` | train filled、heavenly armies、Yesha'yahu、P'rushim、9:22 註 | 以賽亞引文對照賽 6:1–3；逐出會堂見約 9:22 |
+
+## 約翰福音 第 13–16 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 13:5、17、23、26、29、34–35 註 | `L'ucsis`、`lalmid`、`laliniilim`、`charosel`、`С. Н. Lenski`、`Y'huduh`、`Bzekiel`、`love tor` | guests、talmid、talmidim、charoset、R. C. H. Lenski、Y'hudah、Ezekiel、love for | OCR 誤植；Lenski 的姓名對照本庫西 2:17 註，charoset 對照太 26:23 註 |
+| 13:10 註 | `Exodus 30:20` | 出 30:19–21 | 引文的洗手洗腳、近壇事奉和免死涵蓋這三節 |
+| 14:6 註 | `Eugen Rosenslock`、`slate churches`、`Jewish ihing` | Eugen Rosenstock、state churches、Jewish thing | OCR 誤植 |
+| 14:14–15、26–27、31 註 | `earber`、`В 'rit Chadashah`、`актe`、`Me 10:12N`、`Gat-Sh'mantm` | earlier、B'rit Chadashah、alone、太 10:12 註、Gat-Sh'manim | OCR 誤植；太 10:12 註論 shalom，客西馬尼拼法參太 26:36 註 |
+| 15:1–2、16 註 | `I7:5-«`、`whai grows`、`calls lo mind`、`an one hand` | 結 17:5–8、what grows、calls to mind、on one hand | 節號和字形 OCR 誤植 |
+| 15:23 註 | `См. 1 Йн. 2:22-23 и ком.` | 見約壹 2:22–23 及註 | 此處僅有俄文參照，直接譯出 |
+| 16:2、10、15 註 | `does noi`、`1 Yn 2:l`、`1С 12:8-10N` | does not、約壹 2:1、林前 12:8–10 註 | OCR 誤植及西里爾字母混入 |
