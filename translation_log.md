@@ -1011,3 +1011,22 @@
 | 7:49 註 | `I, yes, 1` | 我，是我 | 數字 1 誤作英文 I |
 | 8:2 註 | `Mtryam` | Miryam | OCR 誤植 |
 | 8:13 註 | `Mt 13:18` | 太 13:21 | 所指「離棄／跌倒」的平行經節在 13:21；已對照本庫馬太福音第 13 章來源，13:18 是比喻解說的開頭 |
+
+## 路加福音 第 9–12 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 9:5 註 | `Ac 1O:28N` | 徒 10:28 註 | 字母 O 誤作數字 0 |
+| 9:25 註 | `the lite of a capital criminal` | 死囚的性命 | 判讀為 the life of a capital criminal |
+| 9:31、55、62 註 | `�` | 依上下文恢復引號、撇號或分隔標點 | 來源編碼損壞 |
+| 9:53 註 | `Yerushalayim Arab nations` | 耶路撒冷。今日阿拉伯國家…… | 兩句之間漏句點 |
+| 10:4 註 | `K.I V` | 英王欽定本 | 判讀為 KJV |
+| 10:15 註 | `p'shal`、`refers lo` | p'shat、refers to | 判讀 p'shat 時對照太 2:15 註 |
+| 10:19 註 | `Mk 16:17-J8` | 可 16:17–18 | OCR 誤植 |
+| 11:8 註 | `Л Greek-English Lexicon` | A Greek-English Lexicon | 西里爾字母 OCR 誤植 |
+| 11:13、12:49 註 | `1С` | 林前 | OCR 混入西里爾字母 |
+| 11:41 註 | `daldci` | 保留來源拼法並附譯註 | 無法確定原亞蘭文轉寫 |
+| 12:6 註 | `two assanons` | 兩個亞撒利翁（assaria） | 依同段單數 assarion 及經文語義判讀 |
+| 12:10、14 註 | `not lo be afraid`、`imDlicitlv` | 不要害怕、含蓄地 | 分別判讀為 not to be afraid 和 implicitly |
+| 12:27 註 | `1 Kings 10:47` | 王上 10:4–7 | 王上第 10 章無第 47 節；相應內容在 10:4–7 |
+| 12:50 註 | `Mt 3: IN` | 太 3:1 註 | OCR 誤植及多餘空格 |
