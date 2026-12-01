@@ -989,3 +989,25 @@
 | 3:23 註 | `Toledot-Ye.ihu` | *Toledot-Yeshu* | OCR 誤植 |
 | 3:23 註 | `Maltityahu` | Mattityahu | OCR 誤植 |
 | 4:25 註 | `year-and-a-half` | 三年半 | 早期版本錯誤，已更正 |
+
+## 路加福音 第 5–8 章
+
+本批依風格指南僅翻譯註釋，不收錄來源中的逐節經文；保留註釋引頭、所屬經節錨點及來源 metadata。第 6 章末的整段講論註釋涵蓋 20–49 節，依來源位置置於 `v49` 錨點。
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 5:8 註 | `Mt l:20N` | 太 1:20 註 | 小寫 l 誤作數字 1 |
+| 5:26 註 | `formulas foi ilo/.ens of blessings` | 數十種祝禱的固定用語 | OCR 亂碼，依上下文判讀為 formulas for dozens of blessings |
+| 5:26 註 | `today4 wording` | 今日的措辭 | OCR 誤植，判讀為 today's wording |
+| 5:26 註 | `ТогаЛ-reading` | 誦讀妥拉 | OCR 混入西里爾字母，判讀為 Torah-reading |
+| 5:26 註 | `as 1 see` | 在我心目中浮現 | 數字 1 誤作英文 I |
+| 5:27 註 | `Al Mk 2:14` | 可 2:14 | OCR 誤植，Al 應為 At |
+| 5:30 註 | `С грешниками. См. ком. к Мат. 9:10.` | 與英文「罪人：見太 9:10 註」合併，不重複翻譯 | 來源混入內容相同的俄文註釋 |
+| 6:9 註 | `Shabbatl` | Shabbat? | 問號 OCR 誤植 |
+| 6:9 註 | `wash il` | wash it | OCR 誤植；《米示拿》引文所附英文一併更正 |
+| 6:14 註 | `transliteralion` | transliteration | OCR 誤植 |
+| 7:11 註 | `Nuin` | Nain | 希臘文地名轉寫誤植；中文沿用拿因 |
+| 7:22 註 | `SeeMt` | 見太 | OCR 漏空格 |
+| 7:49 註 | `I, yes, 1` | 我，是我 | 數字 1 誤作英文 I |
+| 8:2 註 | `Mtryam` | Miryam | OCR 誤植 |
+| 8:13 註 | `Mt 13:18` | 太 13:21 | 所指「離棄／跌倒」的平行經節在 13:21；已對照本庫馬太福音第 13 章來源，13:18 是比喻解說的開頭 |
