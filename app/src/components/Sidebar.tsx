@@ -55,8 +55,8 @@ export default function Sidebar({
           <div
             className="seg brand-lang"
             role="group"
-            aria-label={lang === 'zh' ? '介面語言（註釋內容為中文）' : 'Interface language (commentary stays Chinese)'}
-            title={lang === 'zh' ? '切換介面語言；註釋內容為中文' : 'Switch interface language; commentary stays Chinese'}
+            aria-label={lang === 'zh' ? '選單語言' : 'Menu language'}
+            title={lang === 'zh' ? '切換選單語言' : 'Switch menu language'}
           >
             <button
               type="button"
@@ -87,10 +87,10 @@ export default function Sidebar({
           <button className="util" onClick={toggleTheme} title={t('theme', lang)} aria-label={t('theme', lang)}>
             ◐
           </button>
-          <button className="util" onClick={() => bumpSize(-1)} title={lang === 'zh' ? '縮小字級' : 'Smaller text'} aria-label="Smaller text">
+          <button className="util" onClick={() => bumpSize(-1)} title={lang === 'zh' ? '縮小字級' : 'Smaller text'} aria-label={lang === 'zh' ? '縮小字級' : 'Smaller text'}>
             A−
           </button>
-          <button className="util" onClick={() => bumpSize(1)} title={lang === 'zh' ? '放大字級' : 'Larger text'} aria-label="Larger text">
+          <button className="util" onClick={() => bumpSize(1)} title={lang === 'zh' ? '放大字級' : 'Larger text'} aria-label={lang === 'zh' ? '放大字級' : 'Larger text'}>
             A+
           </button>
           {currentBookId && currentChapter && (

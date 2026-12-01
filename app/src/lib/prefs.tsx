@@ -74,7 +74,10 @@ export function PrefsProvider({ children }: { children: ReactNode }) {
   }, [layout])
 
   const setLang = useCallback((l: Lang) => setLangState(l), [])
-  const setDisplay = useCallback((d: Display) => setDisplayState(d), [])
+  const setDisplay = useCallback((d: Display) => {
+    setDisplayState(d)
+    if (d !== 'both') setLangState(d)
+  }, [])
   const setLayout = useCallback((l: Layout) => setLayoutState(l), [])
   const toggleTheme = useCallback(() => setTheme((v) => (v === 'dark' ? 'light' : 'dark')), [])
   const bumpSize = useCallback(
