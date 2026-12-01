@@ -9,7 +9,8 @@ export default defineConfig(({ mode }) => ({
     VitePWA({
       registerType: 'prompt',
       useCredentials: true,
-      includeAssets: ['favicon-32.png', 'apple-touch-icon.png'],
+      manifestFilename: 'manifest-cjb-v2.webmanifest',
+      includeAssets: ['favicon-cjb-v2.png', 'apple-touch-icon-cjb-v2.png'],
       manifest: {
         name: 'CJB 註釋',
         short_name: 'CJB 註釋',
@@ -22,9 +23,9 @@ export default defineConfig(({ mode }) => ({
         background_color: '#f6f2e9',
         theme_color: '#9d3a2b',
         icons: [
-          { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
-          { src: 'icon-512.png', sizes: '512x512', type: 'image/png' },
-          { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          { src: 'cjb-icon-192-v2.png', sizes: '192x192', type: 'image/png' },
+          { src: 'cjb-icon-512-v2.png', sizes: '512x512', type: 'image/png' },
+          { src: 'cjb-icon-512-v2.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
       workbox: {

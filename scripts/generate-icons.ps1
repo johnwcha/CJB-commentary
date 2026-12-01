@@ -12,7 +12,7 @@ $format.Alignment = [System.Drawing.StringAlignment]::Center
 $format.LineAlignment = [System.Drawing.StringAlignment]::Center
 # Keep all lettering inside the central maskable-icon safe area.
 $graphics.DrawString('CJB', $font, $brush, [System.Drawing.RectangleF]::new(0, 0, 512, 512), $format)
-foreach ($item in @(@('icon-512.png',512), @('icon-192.png',192), @('apple-touch-icon.png',180), @('favicon-32.png',32))) {
+foreach ($item in @(@('icon-512.png',512), @('icon-192.png',192), @('apple-touch-icon.png',180), @('favicon-32.png',32), @('cjb-icon-512-v2.png',512), @('cjb-icon-192-v2.png',192), @('apple-touch-icon-cjb-v2.png',180), @('favicon-cjb-v2.png',32))) {
   $bitmap = [System.Drawing.Bitmap]::new([int]$item[1], [int]$item[1])
   $target = [System.Drawing.Graphics]::FromImage($bitmap)
   $target.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic

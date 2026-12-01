@@ -12,7 +12,8 @@ const base = new URL('.', new URL(manifestHref, 'https://pwa.test')).pathname
 assert.equal(base, process.argv[3] || '/', 'Build must match its hosting base path')
 const origin = 'https://pwa.test'
 const manifestUrl = new URL(manifestHref, origin)
-const manifest = JSON.parse(readFileSync(path.join(directory, 'manifest.webmanifest'), 'utf8'))
+assert.match(manifestHref, /manifest-cjb-v2\.webmanifest$/, 'The icon refresh must use a new manifest URL')
+const manifest = JSON.parse(readFileSync(path.join(directory, path.posix.basename(manifestUrl.pathname)), 'utf8'))
 assert.ok(manifest.name && manifest.short_name)
 assert.equal(manifest.display, 'standalone')
 assert.equal(new URL(manifest.id, manifestUrl).pathname, base)
@@ -22,7 +23,12 @@ for (const size of [192, 512]) {
   assert.ok(manifest.icons.some((icon) => icon.sizes === `${size}x${size}` && icon.purpose !== 'maskable'))
 }
 assert.ok(manifest.icons.some((icon) => icon.purpose?.includes('maskable')))
-for (const icon of [...manifest.icons, { src: 'apple-touch-icon.png', sizes: '180x180' }, { src: 'favicon-32.png', sizes: '32x32' }]) {
+for (const icon of manifest.icons) assert.match(icon.src, /^cjb-icon-\d+-v2\.png$/, 'Installed app icons must use the refreshed URLs')
+const appleLink = html.match(/<link[^>]+rel="apple-touch-icon"[^>]*>/)?.[0]
+assert.match(appleLink || '', /sizes="180x180"/)
+assert.match(appleLink || '', /apple-touch-icon-cjb-v2\.png/)
+assert.match(html, /favicon-cjb-v2\.png/)
+for (const icon of [...manifest.icons, { src: 'apple-touch-icon-cjb-v2.png', sizes: '180x180' }, { src: 'favicon-cjb-v2.png', sizes: '32x32' }]) {
   const png = readFileSync(path.join(directory, icon.src))
   const [width, height] = icon.sizes.split('x').map(Number)
   assert.equal(png.readUInt32BE(16), width, icon.src)
