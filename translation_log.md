@@ -1059,3 +1059,20 @@
 | 20:18 註 | `Heaven forbid!` | 補明引頭出自第 16 節 | 原註在第 18 節之後，保留該位置 |
 | 20:18 註 | `he will he crushed` | he will be crushed | OCR 誤植 |
 | 20:46 註 | `Mk 21:38N` | 可 12:38 註 | 可無第 21 章，已對照本庫第 12 章平行經文 |
+
+## 路加福音 第 21–24 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 21:23 註 | `Deuteronomy 32:35`、`Deuteronomy 22:43` | 申 32:35–36、申 32:43 | 第 35 節提及報應，第 36 節述及審判百姓；末段引文在 32:43 |
+| 21:23 註 | `90 C.E.I! was`、`M&chazan`、`;ind`、`oi'minut`、`aguinsl` | 恢復祝禱引文及相關段落的斷句及字詞 | 依上下文判讀 OCR |
+| 21:24 註 | `June 8, 1967` | 1967 年 6 月 7 日 | 以色列軍隊進入舊城及抵達西牆的日期，見[以色列國防軍影像紀錄](https://www.idf.il/en/mini-sites/wars-and-operations/6-photos-from-the-6-day-war-youve-never-seen-before/) |
+| 21:24 註 | `bul`、`Batlles`、`40()`、`Na/i`、`mn its course` | but、Battles、400、Nazi、run its course | OCR 誤植 |
+| 21:24 註 | `own the pettiest`、`wi nim`、`ben 111 I`、`lime`、`Adonal` | 修復《公會》98a 引文中的斷字 | 對照[《公會》98a 原文](https://www.sefaria.org/Sanhedrin.98a)，並保留 Stern 引文的譯法 |
+| 21:24 註 | `VCfM`、`Messianii l( WI`、`Dorflingei`、`nuke aliyah`、`a lew` 等 | 依上下文復原有關多夫林格案與猶太復國運動的段落 | 判決引文依本庫受損英文轉錄判讀，未另據法院原文校訂 |
+| 22:3、16–20、22、32、42、51、69–70 註 | `Mt 4: IN`、`Greekplerosai`、`1 am`、`frakhah`、`aflkoman`、`31:3O`、`Cod's`、`I'shuvah`、`Co the will`、`resistance|`、`Sec`、`iikkIiiii Knglish` 等 | 恢復節號、詞形及標點 | OCR 誤植 |
+| 22:38 註 | 重複 22:37 的以賽亞書引文與兩種譯法 | 保留於 22:37 註 | 同一英文註釋重複出現 |
+| 23:7 註 | 俄文段落 | 保留 23:3 註的對應內容，以及 23:7 的希律註 | 俄文重複 23:3 註後半 |
+| 23:25、34 註 | `w. 14-16`、`claimed lo`、`1С`、`44 45`、`Lxird` | vv. 14–16、claimed to、林前、44–45、Lord | OCR 誤植 |
+| 24:13、19、27、46、53 註 | `taimidim`、`lalmidim`、`1С`、`Ac I:I` | talmidim、林前、徒 1:1 | OCR 誤植 |
+| 24:53 後 | `return to contents` | 省略 | 來源網頁的導覽連結 |
