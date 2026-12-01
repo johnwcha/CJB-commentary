@@ -7,13 +7,15 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
+      useCredentials: true,
       includeAssets: ['favicon-32.png', 'apple-touch-icon.png'],
       manifest: {
         name: 'CJB 註釋',
         short_name: 'CJB 註釋',
         description: 'Jewish New Testament Commentary 繁體中文閱讀器',
         lang: 'zh-Hant',
+        id: './',
         start_url: './',
         scope: './',
         display: 'standalone',
@@ -29,7 +31,7 @@ export default defineConfig(({ mode }) => ({
         globPatterns: ['**/*.{js,css,html,json,png,svg}'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         cleanupOutdatedCaches: true,
-        skipWaiting: true,
+        skipWaiting: false,
         clientsClaim: true,
       },
     }),

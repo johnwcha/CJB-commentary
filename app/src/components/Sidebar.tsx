@@ -4,6 +4,7 @@ import { groups } from '../lib/content'
 import { t } from '../lib/i18n'
 import { isBookmarked, noteCounts, toggleBookmark, useStore } from '../lib/store'
 import { usePrefs } from '../lib/prefs'
+import PwaPanel from './PwaPanel'
 import type { Lang } from '../lib/prefs'
 
 type Props = {
@@ -234,6 +235,7 @@ export default function Sidebar({
             )
           })}
         </div>
+        <PwaPanel />
         <div className="side-foot">
           <span>
             {contentStats()} <span>{lang === 'zh' ? '章' : 'ch.'}</span>

@@ -177,6 +177,37 @@ a {
   .topbar .top-actions { margin-left: 0; flex-shrink: 0; }
 }
 
+.pwa-panel {
+  flex-shrink: 0;
+  padding: 12px 16px;
+  border-top: 1px solid var(--rule);
+  font-size: 0.875rem;
+  color: var(--ink-2);
+}
+.pwa-panel summary { cursor: pointer; min-height: 24px; }
+.pwa-panel p { font-size: 0.8rem; line-height: 1.6; margin: 8px 0; }
+.pwa-panel .btn { min-height: 44px; font-size: 0.875rem; }
+.pwa-update {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(620px, calc(100% - 24px));
+  padding: 16px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  font-size: 0.875rem;
+}
+.pwa-update .btn { min-height: 44px; flex-shrink: 0; }
+@media (max-width: 600px) { .pwa-update { flex-direction: column; align-items: stretch; } }
+@media print { .pwa-panel, .pwa-update { display: none !important; } }
+
 /* sidebar */
 .side {
   border-right: 1px solid var(--rule);

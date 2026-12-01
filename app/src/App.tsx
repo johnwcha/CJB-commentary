@@ -4,6 +4,7 @@ import GlossaryPage from './pages/GlossaryPage'
 import { PrefsProvider } from './lib/prefs'
 import { bookById } from './lib/content'
 import { useStore } from './lib/store'
+import { PwaUpdateNotice } from './components/PwaPanel'
 
 function Home() {
   const store = useStore()
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </HashRouter>
+      <PwaUpdateNotice />
     </PrefsProvider>
   )
 }

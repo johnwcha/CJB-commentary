@@ -9,7 +9,8 @@
     "predev": "npm run content",
     "dev": "vite",
     "prebuild": "npm run content",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/verify-pwa.mjs dist /CJB-commentary/",
+    "build:sites": "tsc --noEmit && vite build --mode sites && node scripts/verify-pwa.mjs dist /",
     "preview": "vite preview"
   },
   "dependencies": {
