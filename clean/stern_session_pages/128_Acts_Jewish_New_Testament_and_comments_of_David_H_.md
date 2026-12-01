@@ -71,7 +71,7 @@ In this mishna the term "yoke" does not imply an oppressive burden any more than
 So then, if the "yoke of the commandments" is not burdensome, what is Kefa talking about? He is speaking here of the detailed mechanical rule-keeping, regardless of heart attitude, that some (but not all!) P'rushim, including, apparently, the ones mentioned in v. 5, held to be the essence of Judaism. This was not the "yoke of the mitzvot" prescribed by God, but a yoke of legalism prescribed by men! The yoke of legalism is indeed unbearable, but the yoke of the mitzvot has always required, first of all (Mk 12:28-34), love of God and neighbor; and it now implies love toward Yeshua the Messiah. But love can neverbe legalistic! Sha'ul too spoke of legalism as a "yoke of slavery" (Ga 5:1&N); see his detailed exposition of the subject in Romans 1-11, and seeGa2:16bN. ﻿  
   
 11. No, it is through the love and kindness of the Lord Yeshua that we trust and are delivered — and it’s the same with them.”  
-Этот стих суммирует всё сказанное Кефой; евреи и язычники равны перед Богом. Возникает следующий вопрос: неужели он смог преступить свои принципы в Галатии (Гал. 2:11 и далее)? Если инцидент в Галатии произошел до Иерусалимского совета (см. ком. к ст. 1 о «некоторых людях... из Иегуды»), тогда речь Кефы отражает перемену, произошедшую в нём после обличения Шаулем. Если недоразумение в Галатии произошло после Иерусалимского совета, это в очередной раз свидетельствует о слабости Кефы в применении доктрины к собственной жизни (ср. Map. 14:27-31, 66-72). ﻿  
+This verse sums up Kefa's speech: equality of Jews and Gentiles before God. The question arises, did he fail to live up to his principles in Galatia (Ga 2:11ff.)? If the Galatian incident occurred before the Jerusalem Council (see v. 1N on "some men... from Y'hudah"), then Kefa's speech here reflects his change after Sha'ul's chastening. If the confrontation in Galatia occurred after the Jerusalem Council, it illustrates once more Kefa's weakness in applying his doctrine to his own personal life (compare Mk 14:27-31, 66-72).
   
 12. Then the whole assembly kept still as they listened to Bar-Nabba and Sha’ul tell what signs and miracles God had done through them among the Gentiles.   
 13. Ya‘akov broke the silence to reply. “Brothers,” he said, “hear what I have to say.   
@@ -82,8 +82,6 @@ So then, if the "yoke of the commandments" is not burdensome, what is Kefa talki
 16. '**"After this, I will return; and I will rebuild the fallen tent of David. I will rebuild its ruins, I will restore it,**   
 17. **so that the rest of mankind may seek the Lord, that is, all the Goyim who have been called by my name"** ,-  
 18. **says Adonai, who is doing these things.** ' _(Amos 9:11–12)_. All this has been known for ages.  
-This verse sums up Kefa's speech: equality of Jews and Gentiles before God. The question arises, did he fail to live up to his principles in Galatia (Ga 2:11ff.)? If the Galatian incident occurred before the Jerusalem Council (see v. IN on "some men... from Y'hudah"), then Kefa's speech here reflects his change after Sha'ul's chastening. If the confrontation in Galatia occurred after the Jerusalem Council, it illustrates once more Kefa's weakness in applying his doctrine to his own personal life (compare Mk 14:27-31, 66-72).  
-  
 Ya'akov, the half-brother of Yeshua the Messiah; see 12:17N.  
 Ya'akov's contribution is to point out that God decided in ages past not only to have Israel as his people, but also to take from among the Goyim a people to bear his name (v. 14), that is, to be identified with him and to honor him. The Greek word "laos" ("people") refers to a people elected by God. Although at 10:2 and 10:42 it refers to the Jewish people (see notes there), here the implication is that Gentiles do not have to become Jews in order to be included in the laos, because God is now doing something new for the rest of mankind (v. 17).  
   
@@ -138,10 +136,7 @@ This is a difficult verse. Of the following possible meanings a good case can be
 Y'hudah Bar-Sabba, perhaps related to Yosef Bar-Sabba (1:23&N).  
 Sila, referred to in English translations as Silas and Silvanus, was a prophet (v. 32, 11:27N) and a companion of Sha'ul on his second journey (15:40-18:22). Sha'ul mentions him in three of his letters; he is also mentioned at 1 Ke 5:12. ﻿  
   
-23. with the following letter:  
-From: The emissaries and the elders, your brothers  
-To: The brothers from among the Gentiles throughout Antioch, Syria and Cilicia  
-Greetings!   
+23. with the following letter: From: The emissaries and the elders, your brothers. To: The brothers from among the Gentiles throughout Antioch, Syria and Cilicia. Greetings!
 To: The brothers from among the Gentiles. Again, the decision does not affect Messianic Jews, who presumably were themselves faithfully keeping the Law (see v. 1N. paragraph on "you").  
 Throughout Antioch, Syria and Cilicia, the areas where Sha'ul had ministered (13:4-14:27) and taught the Gentiles they need not keep the Law of Moses as Jews observe it. ﻿  
   

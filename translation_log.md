@@ -1172,3 +1172,15 @@
 | 9:2、4、10、23、43 註 | `'4he Way`、`bai-kol`、`hulakhuhY`、`Chiinanyah`、`loudaioi`、`kind ofj` | the Way、bat-kol、halakhah、Chananyah、Ioudaioi、kind of | OCR 誤植 |
 | 10:14、19、21、29、41 註 | `ireif`、`kashrul`、`Неге`、`allnphuhs`、`1С` | treif、kashrut、Here、allophylos、林前 | OCR 誤植；10:29 註依來源保留錨點，引頭標明所論為第 28 節 |
 | 10:45 註 | `Ga2:12cN,Ti` | 保留現存參照，譯註標明缺文 | 本庫分章及合併版均在 `Ti` 截斷；上文已明引多 1:10 |
+
+## 使徒行傳 第 11–15 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 11:8、23、26–27 註 | `7bra/i-observant`、`Torah-tiue`、`Ycshua`、`48^t9`、`Ckristianoi`、`Christianor`、`I Ke 4M6&N`、`Against Apian` | Torah-observant、Torah-true、Yeshua、48–49、Christianoi、彼前 4:16 及註、Against Apion | OCR 誤植 |
+| 12:5、17、23 註 | `MI 11:6`、`Mk 6:33`、`Mt 1 ;25N`、`1:14`、`thai`、`Alter five days` | 來 11:6、可 6:3、太 1:25 註、徒 1:14–15、that、After five days | 120 人的數目見徒 1:15；雅各是耶穌兄弟見可 6:3；其餘為 OCR 誤植 |
+| 13:1、9、13、15、23、29、39 註 | `foTihem`、`2I:21N`、`15.39N`、`Shabbut`、`sdter`、`2.-22-23N`、`tree to act`、`Ya 2:10-1 IN` | for them、21:21 註、15:39 註、Shabbat、sōtēr、2:22–23 註、free to act、雅 2:10–11 註 | OCR 誤植 |
+| 14:7、20、23 註 | `Ваг-Nabba`、`Gosrjel`、`9-.22-23N`、`1 Ti`、`1 Ke` | Bar-Nabba、Gospel、9:22–23 註、提前、彼前 | OCR 誤植及書卷縮寫標準化 |
+| 15:1–2、8、10、20–21 註 | `Galatians 2:1 Iff.`、`/' 'rit-milah`、`16M-3`、`Yerushalayint`、`Tartakh`、`Sh 'ma`、`sh'ckttah`、`Shabbai` | 加 2:11 以下、b'rit-milah、16:1–3、Yerushalayim、Tanakh、Sh'ma、sh'chitah、Shabbat | OCR 誤植 |
+| 15:11、18 註 | 第 11 節後是俄文註，同一註的英文在第 18 節後 | 分章來源將英文註移回 15:11，刪除重複的俄文；譯文只譯一次 | 所論是彼得講話的總結；第 18 節後關於雅各的註留在原處 |
+| 15:21、23 註 | `1С 10:31`；信函的寄件人、收件人及問候語 | 林前 10:31–32；將分章來源的信函開頭併入第 23 節經文行，雙語閱讀器即省略經文並保留註釋引頭 | 不使猶太人跌倒的勸勉見 10:32；依風格指南省略經文本身 |
