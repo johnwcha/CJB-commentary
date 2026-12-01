@@ -956,3 +956,14 @@
 | 7:6 註 | `Isaiah 29:3` | 賽 29:13 | 章節誤植 |
 | 7:1 註 | `filth` | fifth | OCR 誤植 |
 | 5:41 註 | `РОВ 7103` | 出版地郵遞區號 | 保留原資料 |
+
+## 馬可福音 第 9–12 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 9:12 註 | `SeeMt ll:10-14` | 見太 11:10–14 | OCR 誤植 |
+| 9:43 註 | `Gei-Hinnom` | *Gey-Hinnom* | 轉寫不一致 |
+| 10:39 註 | `7oraA-teacher` | Torah-teacher | OCR 誤植 |
+| 12:38 註 | `Toreft-teachers` | Torah-teachers | OCR 誤植 |
+| 12:38 註 | `ГогаЛ-teaehers` | Torah-teachers | OCR 誤植（西里爾字母） |
+| 12:38 註 | `7bra/i-teachers` | Torah-teachers | OCR 誤植 |
