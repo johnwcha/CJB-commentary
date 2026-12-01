@@ -1030,3 +1030,17 @@
 | 12:10、14 註 | `not lo be afraid`、`imDlicitlv` | 不要害怕、含蓄地 | 分別判讀為 not to be afraid 和 implicitly |
 | 12:27 註 | `1 Kings 10:47` | 王上 10:4–7 | 王上第 10 章無第 47 節；相應內容在 10:4–7 |
 | 12:50 註 | `Mt 3: IN` | 太 3:1 註 | OCR 誤植及多餘空格 |
+
+## 路加福音 第 13–16 章
+
+| 位置 | 原文 | 更正或處理 | 說明 |
+|---|---|---|---|
+| 13:1、28、35 註 | `I6-24`、`Ro 1 l:26aN`、`lhat`、`Mt 14: IN`、`lmmerser` | 太 27:16–24、羅 11:26 上半註、that、太 14:1 註、Immerser | OCR 誤植 |
+| 14:28 註 | `MJ 11:24` | 來 11:25 | 「罪中短暫的享樂」在第 25 節 |
+| 14:28 註 | `benefits)`、`benefitj`、`fat most`、`benefit|` | 恢復腓 3:7–8 引文中的編者方括號 | OCR 混淆括號及字母 |
+| 14:35 註 | `lalmidim` | talmidim | OCR 誤植 |
+| 15:3 註 | `ba 'al-t 'shuvah`、`[Orthodox!`、`[evil ] i inpulse` | ba'al-t'shuvah、[Orthodox]、[evil] impulse | 整理 OCR 斷字、標點及引文 |
+| 15:7 註 | `'/ЪгаЛ-teachers` | 妥拉教師 | OCR 混入西里爾字母 |
+| 15:7 註 | `Метафорический образ овцы напоминает Книгу Иезекииля 34.` | 與英文「羊的比喻呼應結 34 章」合併 | 重複的俄文註釋 |
+| 15:15 註 | `Adonui`、`1 will be`、`Exodus 34:7` | 阿多奈、I will be、出 6:7 | OCR 誤植；「我要以你們為我的百姓」出自出 6:7 |
+| 16:16、18 註 | `thai`、`Ro3:2l`、`16and3l` | that、羅 3:21、第 16 和 31 節 | OCR 誤植 |
