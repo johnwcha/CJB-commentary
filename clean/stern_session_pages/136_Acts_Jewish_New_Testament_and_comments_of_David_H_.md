@@ -65,13 +65,11 @@ Felix the governor, or, more exactly, the procurator of Judea. He was governor o
 25. And the commander wrote the following letter:  
 The following letter, literally, "a letter having this form." Luke must have had access to the document itself in order to quote it exactly. ﻿  
   
-26. From: Claudius Lysias  
-To: His Excellency, Governor Felix:  
-Greetings!  
+26. From: Claudius Lysias. To: His Excellency, Governor Felix. Greetings!
 27. This man was seized by the Judeans and was about to be killed by them, when I came on the scene with my troops and rescued him. After learning that he was a Roman citizen,  
 28. I wanted to understand exactly what they were charging him with; so I brought him down to their “Sanhedrin.”  
 29. I found that he was charged in connection with questions of their “Torah” but that there was no charge deserving death or prison.  
-30.But when I was informed of a plot against the man, I immediately sent him to you and also ordered his accusers to state their case against him before you.  
+30. But when I was informed of a plot against the man, I immediately sent him to you and also ordered his accusers to state their case against him before you.
 I immediately sent him to you and ordered his accusers to state their case against him before you. Claudius Lysias knows that these accusers have nothing against Sha'ul worthy of judgment in a Roman court (compare 18:12-16,25:19&N) — he has already learned that and just said so (vv. 28-29). But he wants to extricate himself from a bad situation which he has already bungled several times. ﻿  
   
 31. So the soldiers, following their orders, took Sha’ul during the night and brought him to Antipatris,   

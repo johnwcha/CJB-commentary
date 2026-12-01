@@ -30,8 +30,6 @@ He tried to profane the Temple. The Asian Jews thought he had actually done so (
   
 7. Some manuscripts include verses We wanted to try him under our own law, but Lysias the commander intervened. He took him out of our hands by force and ordered his accuser to appear before you.  
   
-Даже в тех рукописях, которые содержат дополнительную информацию, Тертулл уклоняется от объяснения того, почему вмешался командующий Лисий. Он не говорит, что тот хотел спасти Шауля от заговорщиков, грозивших убить его (23:12-24).﻿  
-  
 8. By questioning this man yourself, you will be able to learn all about the things of which we are accusing him.”  
 Even in the manuscripts which provide this additional information Tertullus avoids mentioning why Lysias the commander intervened, namely, to save Sha'ul from the plot on his life (23:12-24). ﻿  
   
