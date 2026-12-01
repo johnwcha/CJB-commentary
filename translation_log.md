@@ -935,3 +935,14 @@
 | 第 9 節註 | `Targum Yonalan` | *Targum Yonatan* | OCR 誤植 |
 | 第 9 節註 | `Mikha'el` | *Mikha'el* | 保留轉寫 |
 | 第 24 節註 | `Sh'khmah` | *Sh'khinah* | OCR 誤植 |
+
+## 馬可福音 第 1–4 章
+
+| 位置 | 原文 | 更正 | 說明 |
+|---|---|---|---|
+| 1:22 註 | `ГогаЛ-teachers` | Torah-teachers | OCR 誤植（西里爾字母） |
+| 1:22 註 | `от posek` | or posek | OCR 誤植（西里爾字母） |
+| 2:24 註 | `ViolaUng` | violating | OCR 誤植 |
+| 2:15 註 | `Taimidim` | *talmidim* | OCR 誤植 |
+| 4:8 註 | `diis` | this | OCR 誤植 |
+| 1:5 | `Yarden` | 約旦河 | 保留音譯 |
